@@ -198,6 +198,10 @@ const RevealOnScroll: React.FC<{
 function heroImageUrl(url: string | null | undefined): string | null {
   if (!url || !url.trim()) return null;
   if (url.startsWith("http://") || url.startsWith("https://")) return url;
+  // Assets statiques du frontend dans public/ (ex: /images/..., /icons/...)
+  if (!url.startsWith("/uploads") && !url.startsWith("uploads/")) {
+    return url.startsWith("/") ? url : `/${url}`;
+  }
   if (!API_URL || API_URL === "") {
     return url.startsWith("/") ? url : `/${url}`;
   }

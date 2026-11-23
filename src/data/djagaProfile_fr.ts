@@ -35,7 +35,7 @@ Je possède aujourd'hui une double compétence : je comprends les systèmes tech
   linkedin_url: "https://www.linkedin.com/in/djagam/",
   github_url: "https://github.com/djaga91",
   portfolio_url: "",
-  profile_picture_url: "",
+  profile_picture_url: "/images/profile.jpg",
   completeness: 100,
   created_at: new Date().toISOString(),
   updated_at: new Date().toISOString()

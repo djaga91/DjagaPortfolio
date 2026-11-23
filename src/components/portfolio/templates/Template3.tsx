@@ -53,10 +53,13 @@ import * as LucideIcons from "lucide-react";
 import { DragAndDropList } from "../DragAndDropList";
 import { applyItemOrder, getItemOrder } from "../../../utils/itemOrder";
 
+/** Construit l'URL absolue pour une image (ex: /uploads/... → API_URL + path) */
 function heroImageUrl(url: string | null | undefined): string | null {
   if (!url || !url.trim()) return null;
   if (url.startsWith("http://") || url.startsWith("https://")) return url;
-  // Si API_URL est vide (proxy Vite), utiliser l'URL relative telle quelle
+  if (!url.startsWith("/uploads") && !url.startsWith("uploads/")) {
+    return url.startsWith("/") ? url : `/${url}`;
+  }
   if (!API_URL || API_URL === "") {
     return url.startsWith("/") ? url : `/${url}`;
   }

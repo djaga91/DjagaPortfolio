@@ -56,6 +56,7 @@ import { SkillIcon } from "./SkillIcon";
 import { HeroEditHint } from "./HeroEditHint";
 import { ProjectImageIconEditor } from "../ProjectImageIconEditor";
 import { CVButton } from "../CVButton";
+import { ProjectsMap } from "../ProjectsMap";
 import { HeroBackgroundLayer } from "../HeroBackgroundLayer";
 import * as LucideIcons from "lucide-react";
 import { API_URL } from "../../../services/api";
@@ -1933,6 +1934,10 @@ export const Template1: React.FC<Template1Props> = ({
                     )}
                   </div>
                 )}
+
+                <RevealOnScroll>
+                  <ProjectsMap isDark={isDark} lang={lang === "en" ? "en" : "fr"} />
+                </RevealOnScroll>
               </div>
 
               {/* Modal projet : description complète + liens */}

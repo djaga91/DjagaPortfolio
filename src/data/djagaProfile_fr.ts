@@ -183,7 +183,7 @@ DevOps et business : pipelines CI/CD (Jenkins, GitLab), gestion de projet, négo
     school: "Université Paris 1 Panthéon-Sorbonne",
     field_of_study: "Mathématiques, Informatique et Sciences sociales",
     start_date: "2020-09-01",
-    end_date: "2023-06-30",
+    end_date: "2022-06-30",
     is_current: false,
     location: "Paris, France",
     description: `Deux années validées de licence MIASHS avant l'intégration du cycle ingénieur de l'Efrei Paris en septembre 2023.

@@ -183,7 +183,7 @@ DevOps and business: CI/CD pipelines (Jenkins, GitLab), project management, nego
     school: "Université Paris 1 Panthéon-Sorbonne",
     field_of_study: "Mathematics, Computer Science and Social Sciences",
     start_date: "2020-09-01",
-    end_date: "2023-06-30",
+    end_date: "2022-06-30",
     is_current: false,
     location: "Paris, France",
     description: `Two completed years of the MIASHS Bachelor's program before joining the engineering program at Efrei Paris in September 2023.

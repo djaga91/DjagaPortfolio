@@ -18,13 +18,11 @@ export const djagaUserFR: User = {
 export const djagaProfileFR: Profile = {
   id: "profile-djaga",
   user_id: "user-djaga",
-  bio: `Ingénieur en cybersécurité diplômé de l'Efrei Paris, j'associe des compétences techniques à une approche structurée de gestion de projet.
+  bio: `Ingénieur en cybersécurité (Efrei Paris), je fais le lien entre les équipes techniques et les exigences de gouvernance, de risque et de conformité.
 
-Pendant mes trois années d'alternance chez Thales LAS, j'ai intégré une équipe DevOps. J'ai pris en charge les sujets de sécurité et assuré le lien quotidien entre les développeurs, l'architecte et la division Cybersécurité. Ce rôle m'a permis d'aligner les exigences de sécurité du groupe avec les contraintes opérationnelles de l'équipe.
+Trois ans d'alternance chez Thales LAS m'ont appris à aligner les exigences de sécurité du groupe avec les contraintes d'une équipe DevOps, des pipelines GitLab CI/CD aux analyses d'écarts ISO 27001.
 
-J'aime piloter un projet de l'idée initiale jusqu'à la livraison. En parallèle de mon alternance, j'ai coordonné l'audit fonctionnel de la plateforme SaaS Portfolia.fr et dirigé la conception de l'outil d'investigation souverain Mimirian. J'ai également effectué un stage de recherche en Malaisie sur la gouvernance de l'intelligence artificielle, conclu par une publication scientifique à la conférence ICONI 2025.
-
-Enfin, mes expériences en gestion de boutique et de projets entrepreneuriaux m'ont appris à suivre un budget et à comprendre les priorités économiques d'une entreprise. En dehors du travail, mon rôle de capitaine d'une équipe de football à 5 me permet de pratiquer la coordination de groupe et la prise de décision rapide.`,
+J'aime piloter un projet de l'idée à la livraison et traduire des failles techniques en risques sur lesquels la direction peut arbitrer, comme sur l'audit de Portfolia.fr, le projet Mimirian ou la recherche sur la gouvernance de l'IA publiée à ICONI 2025.`,
   title: "Ingénieur en Cybersécurité",
   location: "Paris, France",
   phone: "",
@@ -49,36 +47,36 @@ export const djagaExperiencesFR: Experience[] = [
     is_current: false,
     description: `Sécurité, Gouvernance et Conformité (GRC)
 
-- Conduite d'analyses d'écarts (Gap Analysis) sur les thèmes A.5 et A.8 de la norme ISO 27001 avec un ingénieur senior : réalisation d'entretiens techniques, évaluation sur échelle de maturité et collecte des preuves d'audit.
+- Gap Analysis ISO 27001 (A.5 et A.8) : analyses d'écarts menées avec un ingénieur senior, avec entretiens techniques, évaluation sur échelle de maturité et collecte des preuves d'audit.
 
-- Modélisation des scénarios d'attaque sur les outils de l'équipe avec le logiciel Agile Risk Manager, selon les méthodes EBIOS RM et MITRE ATT&CK.
+- Analyse de risques EBIOS RM / MITRE ATT&CK : modélisation des scénarios d'attaque sur les outils de l'équipe dans Agile Risk Manager.
 
-- Automatisation du durcissement de machines virtuelles Linux avec OpenSCAP et Ansible, en appliquant des référentiels stricts comme le DISA STIG.
+- Hardening Linux automatisé : durcissement de machines virtuelles avec OpenSCAP et Ansible selon des référentiels stricts comme le DISA STIG.
 
-- Modélisation des flux d'authentification (SSO / Active Directory) sur les schémas d'architecture de Confluence et SonarQube pour appuyer leur validation auprès de la DSI.
+- Flux d'authentification SSO / Active Directory : modélisation sur les schémas d'architecture de Confluence et SonarQube pour appuyer leur validation par la DSI.
 
 
 DevSecOps et Sécurisation des Pipelines
 
-- Conception de « Faulty Projects », un pipeline GitLab CI/CD de contrôle qualité destiné à vérifier la fiabilité des scanners de sécurité (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) et à prévenir les faux positifs et faux négatifs.
+- Faulty Projects : pipeline GitLab CI/CD de contrôle qualité qui vérifie la fiabilité des scanners de sécurité (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) et limite les faux positifs et faux négatifs.
 
-- Mise en place d'un Secure Runner dédié et isolé sur Kubernetes pour exécuter sans risque du code vulnérable (Python et Java) classé sur trois niveaux de gravité (clean, normal, élevé), avec envoi des rapports vers DefectDojo.
+- Secure Runner isolé sur Kubernetes : exécution sans risque de code vulnérable (Python et Java) classé sur trois niveaux de gravité (clean, normal, élevé), avec envoi des rapports vers DefectDojo.
 
-- Déploiement en binôme de DefectDojo via GitLab CI/CD pour centraliser les alertes de sécurité et permettre aux équipes DevOps et Cyber de prioriser la correction des failles critiques et élevées.
+- DefectDojo : déploiement en binôme via GitLab CI/CD pour centraliser les alertes de sécurité et aider les équipes DevOps et Cyber à prioriser les failles critiques et élevées.
 
 
 Cloud, Automatisation et Revue d'accès
 
-- Développement d'un pipeline Python exécuté à la demande (API Azure ARM et MS Graph) générant un tableau de bord sur GitLab Pages pour lister les ressources Cloud, suivre les coûts FinOps et fournir les preuves d'inventaire aux audits ISO.
+- Inventaire Azure à la demande : pipeline Python (API Azure ARM et MS Graph) qui génère un tableau de bord GitLab Pages (ressources Cloud, coûts FinOps) et fournit les preuves d'inventaire aux audits ISO.
 
-- Création d'un script Python listant la centaine de tokens d'accès GitLab de l'équipe dans un fichier Excel (créateur, groupe d'origine, dates de validité) pour faciliter les revues d'habilitations et supprimer les accès inutilisés.
+- Revue des accès GitLab : script Python qui exporte la centaine de tokens d'accès de l'équipe vers Excel (créateur, groupe d'origine, dates de validité) pour faciliter les revues d'habilitations et supprimer les accès inutilisés.
 
 
 Gestion de projet Agile
 
-- Pilotage de mes projets menés de A à Z (Faulty Projects, inventaire Azure) selon le rythme Agile de l'équipe en sprints de deux semaines.
+- Pilotage de bout en bout : Faulty Projects et inventaire Azure menés en sprints de deux semaines, selon le rythme Agile de l'équipe.
 
-- Rédaction des Epics et User Stories sur Jira et mise à jour régulière de la documentation technique sur Confluence.`,
+- Documentation : Epics et User Stories rédigés sur Jira, documentation technique tenue à jour sur Confluence.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -94,13 +92,13 @@ Gestion de projet Agile
     start_date: "2025-07-01",
     end_date: "2025-10-31",
     is_current: false,
-    description: `- Co-rédaction d'un cadre théorique de 12 critères pour évaluer la qualité, la sécurité et la fiabilité du futur modèle de langage malaisien Al Warisan.
+    description: `- Cadre d'évaluation de 12 critères : co-rédaction d'un cadre théorique pour évaluer la qualité, la sécurité et la fiabilité du futur modèle de langage malaisien Al Warisan.
 
-- Structuration de la grille d'évaluation autour de quatre axes (capacités de base, sécurité et alignement, transparence, performance opérationnelle) en s'appuyant sur les normes ISO 42001 et NIST AI RMF.
+- Grille en quatre axes : capacités de base, sécurité et alignement, transparence, performance opérationnelle, appuyée sur les normes ISO 42001 et NIST AI RMF.
 
-- Définition des méthodes de test de sécurité (Red Teaming, résistance aux injections de prompts, audit des API) en collaboration en anglais avec une équipe de chercheurs locaux.
+- Tests de sécurité : Red Teaming, résistance aux injections de prompts et audit des API, définis en anglais avec une équipe de chercheurs locaux.
 
-- Publication de ces travaux en tant que co-auteur dans les actes de la conférence internationale ICONI 2025 (Okinawa, Japon).`,
+- Publication : co-auteur dans les actes de la conférence internationale ICONI 2025 (Okinawa, Japon).`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/ukm.png",
@@ -116,11 +114,7 @@ Gestion de projet Agile
     start_date: "2023-06-01",
     end_date: "2023-08-31",
     is_current: false,
-    description: `- Pilotage de l'activité commerciale quotidienne : suivi du chiffre d'affaires, gestion de la caisse et adaptation des offres en rayon.
-
-- Organisation des plannings de l'équipe et gestion des stocks pour limiter les ruptures de produits.
-
-- Surveillance active de l'espace de vente et du comportement des clients pour prévenir les incidents.`,
+    description: `- Gestion de la boutique au quotidien : suivi du chiffre d'affaires, caisse, plannings d'équipe et stocks pour limiter les ruptures, avec surveillance de l'espace de vente.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/pallavi.webp",
@@ -136,11 +130,7 @@ Gestion de projet Agile
     start_date: "2022-06-01",
     end_date: "2022-09-30",
     is_current: false,
-    description: `- Contrôle de conformité documentaire sur plus de 1 000 dossiers d'assurance : vérification systématique des signatures, des dates et des pièces justificatives.
-
-- Relance des clients par email et téléphone pour obtenir les pièces manquantes et régulariser les dossiers.
-
-- Appui administratif aux opérations courantes des ressources humaines dans un environnement réglementé.`,
+    description: `- Contrôle de conformité documentaire sur plus de 1 000 dossiers d'assurance : vérification des signatures, des dates et des pièces justificatives, avec relance des clients pour régulariser les dossiers.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/mutex.jpg",
@@ -156,9 +146,7 @@ Gestion de projet Agile
     start_date: "2020-06-01",
     end_date: "2021-08-31",
     is_current: false,
-    description: `- Organisation complète d'événements municipaux pour enfants : planification logistique, coordination des intervenants et respect du budget alloué.
-
-- Conception et animation d'ateliers thématiques adaptés aux différents groupes d'âge.`,
+    description: `- Organisation d'événements municipaux pour enfants : logistique, coordination des intervenants, respect du budget alloué et animation d'ateliers thématiques.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/amandier.jpg",
@@ -178,13 +166,11 @@ export const djagaEducationsFR: Education[] = [
     end_date: "2026-06-30",
     is_current: false,
     location: "Villejuif, France",
-    description: `Cybersécurité et conformité : audit et gestion des risques selon les normes ISO, architecture sécurisée, analyse de vulnérabilités, cyber défense et attaque, sécurité cloud, sécurité réseau, pentest, ethical hacking et cryptographie moderne appliquée.
+    description: `Cybersécurité et conformité : audit et gestion des risques ISO, architecture sécurisée, pentest, sécurité cloud et réseau.
 
-Systèmes, infrastructures et cloud : déploiement sur AWS (sous-réseaux, VLAN multi-zones, S3), architectures sécurisées d'entreprise (DNS, LDAP, Apache, DHCP), administration Linux et Windows, supervision et qualité de service, virtualisation, bases de données, et orchestration de conteneurs (Docker, Kubernetes).
+Systèmes et cloud : AWS, architectures d'entreprise (DNS, LDAP, DHCP), Linux et Windows, Docker et Kubernetes.
 
-DevOps et développement : pipelines CI/CD complets (Jenkins, GitLab), delivery management, programmation multitâches, développement en C/C++ et web.
-
-Soft skills et culture business : management, négociation, communication interpersonnelle pour chefs de projet, storytelling et rhétorique, innovation et marketing, sciences politiques, anglais professionnel (Public Speaking, Business Communication, Debating).`,
+DevOps et business : pipelines CI/CD (Jenkins, GitLab), gestion de projet, négociation, marketing, anglais professionnel.`,
     grade: null,
     logo_url: "images/logos/efrei.jpg",
     created_at: new Date().toISOString(),
@@ -200,13 +186,9 @@ Soft skills et culture business : management, négociation, communication interp
     end_date: "2023-06-30",
     is_current: false,
     location: "Paris, France",
-    description: `Deux années validées de licence MIASHS à l'Université Paris 1 Panthéon-Sorbonne, avant intégration du cycle ingénieur de l'Efrei Paris en septembre 2023.
+    description: `Deux années validées de licence MIASHS avant l'intégration du cycle ingénieur de l'Efrei Paris en septembre 2023.
 
-Mathématiques appliquées : cryptographie mathématique, probabilités et statistiques.
-
-Algèbre et calcul numérique : manipulation de données, calcul vectoriel et résolution de systèmes complexes.
-
-Économie et analyse : étude des théories macroéconomiques (Keynes, Adam Smith) et rédaction d'analyses sur les dynamiques de marché.`,
+Mathématiques appliquées (cryptographie, probabilités, statistiques), algèbre et calcul numérique, économie et analyse des dynamiques de marché.`,
     grade: null,
     logo_url: "images/logos/paris1.jpg",
     created_at: new Date().toISOString(),
@@ -286,7 +268,7 @@ export const djagaProjectsFR: Project[] = [
     user_id: "user-djaga",
     name: "Entrepreneuriat & Commerce Digital · 2019 & 2022",
     description: `→ Création et gestion autonome de deux activités commerciales : une boutique de bijoux en ligne (500 € de chiffre d'affaires) et le service de restauration à la demande Vel Express (1 000 € de chiffre d'affaires).
-→ Pilotage complet du budget, des approvisionnements, de la logistique et de la relation client.`,
+→ Ce que j'en retiens : suivre un budget, gérer approvisionnements et logistique, tenir la relation client.`,
     url_demo: "/docs/projects/menu-vel-express.pdf",
     url_github: null,
     url_image: null,
@@ -302,7 +284,6 @@ export const djagaProjectsFR: Project[] = [
 export const djagaSkillsFR: Skill[] = [
   // 🛡️ Cybersécurité et Gouvernance
   { id: "skill-1", user_id: "user-djaga", name: "Gouvernance, Risques et Conformité (GRC)", category: "Cybersécurité et Gouvernance" },
-  { id: "skill-2", user_id: "user-djaga", name: "Cybersécurité", category: "Cybersécurité et Gouvernance" },
   { id: "skill-3", user_id: "user-djaga", name: "ISO 27001 / 27017", category: "Cybersécurité et Gouvernance" },
   { id: "skill-4", user_id: "user-djaga", name: "OWASP ASVS", category: "Cybersécurité et Gouvernance" },
   { id: "skill-5", user_id: "user-djaga", name: "MITRE ATT&CK", category: "Cybersécurité et Gouvernance" },
@@ -312,7 +293,6 @@ export const djagaSkillsFR: Skill[] = [
   { id: "skill-9", user_id: "user-djaga", name: "Analyse de malware (sandbox)", category: "Cybersécurité et Gouvernance" },
 
   // ⚙️ DevSecOps et Pipelines
-  { id: "skill-10", user_id: "user-djaga", name: "DevSecOps", category: "DevSecOps et Pipelines" },
   { id: "skill-11", user_id: "user-djaga", name: "GitLab CI/CD", category: "DevSecOps et Pipelines" },
   { id: "skill-12", user_id: "user-djaga", name: "DefectDojo", category: "DevSecOps et Pipelines" },
   { id: "skill-13", user_id: "user-djaga", name: "Semgrep", category: "DevSecOps et Pipelines" },
@@ -340,12 +320,9 @@ export const djagaSkillsFR: Skill[] = [
   { id: "skill-pm-2", user_id: "user-djaga", name: "Jira", category: "Agile & Gestion de projet" },
   { id: "skill-pm-3", user_id: "user-djaga", name: "Sprint Planning & Gestion du backlog", category: "Agile & Gestion de projet" },
   { id: "skill-pm-4", user_id: "user-djaga", name: "Rédaction de User Stories & Epics", category: "Agile & Gestion de projet" },
-  { id: "skill-pm-5", user_id: "user-djaga", name: "Pilotage par jalons", category: "Agile & Gestion de projet" },
-  { id: "skill-pm-6", user_id: "user-djaga", name: "Respect des délais & Maîtrise du périmètre", category: "Agile & Gestion de projet" },
   { id: "skill-pm-7", user_id: "user-djaga", name: "Confluence (Documentation)", category: "Agile & Gestion de projet" },
 
   // 🎯 Soft Skills
-  { id: "skill-30", user_id: "user-djaga", name: "Gestion de projet", category: "Pilotage et Soft Skills" },
   { id: "skill-32", user_id: "user-djaga", name: "Vulgarisation technique", category: "Pilotage et Soft Skills" },
   { id: "skill-33", user_id: "user-djaga", name: "Intelligence relationnelle", category: "Pilotage et Soft Skills" },
   { id: "skill-34", user_id: "user-djaga", name: "Adaptabilité interculturelle", category: "Pilotage et Soft Skills" },
@@ -374,7 +351,7 @@ export const djagaCertificationsFR: Certification[] = [
   {
     id: "cert-2",
     user_id: "user-djaga",
-    name: "TOEIC Listening and Reading",
+    name: "TOEIC Listening and Reading (870/990)",
     issuer: "ETS",
     date_obtained: "2024",
     url: "/docs/certifications/TOEIC-2024.pdf",
@@ -470,5 +447,15 @@ export const djagaConfigFR: PortfolioConfig = {
     { id: "interests", type: "interests", visible: true, order: 8 },
     { id: "contact", type: "contact", visible: true, order: 9 }
   ],
-  metadata: { version: 1 }
+  metadata: { version: 1 },
+  templateOverrides: {
+    hero_bio: "DevSecOps, GRC et pilotage de projet. Je traduis les risques techniques en décisions business.",
+    hero_badge_visible: true,
+    hero_badge_text: "Disponible pour un CDI · Conseil GRC & avant-vente",
+    about_headline: "Là où la sécurité technique rencontre la décision business",
+    hero_stats: [
+      { value: "3", label: "Ans en alternance", sublabel: "Thales LAS" },
+      { value: "20", label: "Failles identifiées" }
+    ]
+  }
 };

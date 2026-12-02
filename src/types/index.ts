@@ -584,6 +584,12 @@ export interface TemplateOverrides {
   hero_bio?: string | null;
   hero_badge_text?: string | null;
   hero_badge_visible?: boolean;
+  /** Deux preuves chiffrées affichées autour de la photo du hero */
+  hero_stats?: Array<{ value: string; label: string; sublabel?: string }> | null;
+  /** URL d'un CV PDF (dans /public) : affiche le bouton « Télécharger mon CV » */
+  cv_url?: string | null;
+  /** Titre en tête de la carte « À propos » */
+  about_headline?: string | null;
   /** Section "À propos" personnalisée */
   about_use_custom?: boolean;
   about_text?: string | null;

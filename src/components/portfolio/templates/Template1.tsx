@@ -541,18 +541,23 @@ export const Template1: React.FC<Template1Props> = ({
         }
         /* Masonry + 3D hover (Minimal Futuriste) */
         .portfolio-masonry {
-          display: grid;
-          grid-template-columns: 1fr;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
           gap: 1.5rem;
         }
+        .portfolio-masonry > * {
+          flex: 1 1 100%;
+          min-width: 0;
+        }
         @media (min-width: 640px) {
-          .portfolio-masonry {
-            grid-template-columns: repeat(2, 1fr);
+          .portfolio-masonry > * {
+            flex: 0 1 calc((100% - 1.5rem) / 2);
           }
         }
         @media (min-width: 1024px) {
-          .portfolio-masonry {
-            grid-template-columns: repeat(3, 1fr);
+          .portfolio-masonry > * {
+            flex: 0 1 calc((100% - 3rem) / 3);
           }
         }
         .portfolio-card-project {
@@ -778,20 +783,11 @@ export const Template1: React.FC<Template1Props> = ({
         id="home"
         className={`relative min-h-screen flex flex-col justify-center pt-20 sm:pt-24 pb-12 sm:pb-16 overflow-hidden ${isDark ? "bg-[#0b0f1a]" : "bg-slate-50"}`}
       >
-        {/* Background GIF/Video Layer */}
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="w-full h-full object-cover opacity-50 md:opacity-60"
-          >
-            <source src="https://media.tenor.com/_YljgR4MJOkAAAPo/chill.mp4" type="video/mp4" />
-          </video>
-          {/* Subtle Overlay to ensure readability */}
-          <div className={`absolute inset-0 ${isDark ? "bg-[#0b0f1a]/50" : "bg-white/30"}`} />
-        </div>
+        {/* Fond du hero : dégradé sobre (plus de vidéo externe) */}
+        <div
+          className={`absolute inset-0 pointer-events-none bg-gradient-to-br ${isDark ? "from-[#0b0f1a] via-[#0f172a] to-[#0b0f1a]" : "from-slate-50 via-white to-slate-100"}`}
+          aria-hidden
+        />
 
         {/* Glow Blobs Background */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-50">
@@ -809,6 +805,18 @@ export const Template1: React.FC<Template1Props> = ({
               className="animate-fade-in-up hero-delay-100 overflow-visible flex flex-col"
               style={{ gap: "12px" }}
             >
+              {templateOverrides?.hero_badge_visible !== false &&
+                templateOverrides?.hero_badge_text && (
+                  <div
+                    className={`inline-flex items-center gap-2 self-center md:self-start rounded-full border px-3 py-1 text-xs sm:text-sm font-medium ${isDark ? "border-emerald-400/30 bg-emerald-400/10 text-emerald-300" : "border-emerald-600/30 bg-emerald-50 text-emerald-700"}`}
+                  >
+                    <span className="relative flex h-2 w-2">
+                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                      <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+                    </span>
+                    {templateOverrides.hero_badge_text}
+                  </div>
+                )}
               <div className="relative group/hero-subtitle">
                 <HeroEditHint
                   show={isEditable && !!onHeroOverridesChange}
@@ -884,7 +892,7 @@ export const Template1: React.FC<Template1Props> = ({
                     title={isEditable ? (lang === "en" ? "Click to edit" : "Cliquer pour modifier") : undefined}
                     aria-live="polite"
                   >
-                    <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white via-blue-400 to-indigo-500 drop-shadow-sm">
+                    <span className={`block text-transparent bg-clip-text bg-gradient-to-r drop-shadow-sm ${isDark ? "from-white via-blue-400 to-indigo-500" : "from-slate-900 via-blue-600 to-indigo-600"}`}>
                       {editingField === "title" ? heroTitle : typedTitle}
                       {editingField !== "title" &&
                         typedTitle.length < heroTitle.length && (
@@ -1000,39 +1008,44 @@ export const Template1: React.FC<Template1Props> = ({
 
               <div
                 onClick={() => scrollTo("experiences")}
-                className={`absolute -bottom-4 sm:-bottom-8 -left-4 sm:-left-8 glass-premium p-2 sm:p-4 rounded-xl sm:rounded-2xl shadow-2xl flex items-center gap-2 sm:gap-4 animate-float hover-glow group cursor-pointer max-w-[140px] sm:max-w-none`}
+                className={`absolute -bottom-4 sm:-bottom-8 -left-4 sm:-left-8 glass-premium ${isDark ? "" : "!bg-white/95"} p-2 sm:p-4 rounded-xl sm:rounded-2xl shadow-2xl flex items-center gap-2 sm:gap-4 animate-float hover-glow group cursor-pointer max-w-[140px] sm:max-w-none`}
               >
                 <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-xs sm:text-sm font-black text-white shadow-lg group-hover:scale-110 transition-transform flex-shrink-0">
-                  {experiences.length > 0 ? `${experiences.length}+` : "0"}
+                  {templateOverrides?.hero_stats?.[0]?.value ??
+                    (experiences.length > 0 ? `${experiences.length}+` : "0")}
                 </div>
                 <div className="text-left min-w-0">
                   <p
                     className={`text-[9px] sm:text-[10px] uppercase font-bold tracking-[0.15em] sm:tracking-[0.2em] ${isDark ? "text-blue-400/80" : "text-blue-600/80"} truncate`}
                   >
-                    {lang === "en" ? "Professional" : "Expériences"}
+                    {templateOverrides?.hero_stats?.[0]?.label ??
+                      (lang === "en" ? "Professional" : "Expériences")}
                   </p>
                   <p
                     className={`text-xs sm:text-sm font-bold ${isDark ? "text-white" : "text-slate-900"} truncate`}
                   >
-                    {lang === "en" ? "Experience" : "Pro"}
+                    {templateOverrides?.hero_stats?.[0]?.sublabel ??
+                      (lang === "en" ? "Experience" : "Pro")}
                   </p>
                 </div>
               </div>
 
               <div
                 onClick={() => scrollTo("projects")}
-                className={`absolute -top-3 sm:-top-6 -right-4 sm:-right-10 glass-premium p-2 sm:p-4 rounded-xl sm:rounded-2xl shadow-2xl flex items-center gap-2 sm:gap-4 animate-float hero-delay-700 hover-glow group cursor-pointer`}
+                className={`absolute -top-3 sm:-top-6 -right-4 sm:-right-10 glass-premium ${isDark ? "" : "!bg-white/95"} p-2 sm:p-4 rounded-xl sm:rounded-2xl shadow-2xl flex items-center gap-2 sm:gap-4 animate-float hero-delay-700 hover-glow group cursor-pointer`}
               >
                 <div className="text-left">
                   <p
                     className={`text-base sm:text-lg font-black bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-indigo-500`}
                   >
-                    {projects.length > 0 ? projects.length : "0"}+
+                    {templateOverrides?.hero_stats?.[1]?.value ??
+                      `${projects.length > 0 ? projects.length : "0"}+`}
                   </p>
                   <p
                     className={`text-[9px] sm:text-[10px] uppercase font-bold tracking-[0.15em] sm:tracking-[0.2em] ${isDark ? "text-slate-400" : "text-slate-500"}`}
                   >
-                    {lang === "en" ? "Projects" : "Projets"}
+                    {templateOverrides?.hero_stats?.[1]?.label ??
+                      (lang === "en" ? "Projects" : "Projets")}
                   </p>
                 </div>
               </div>
@@ -1059,6 +1072,18 @@ export const Template1: React.FC<Template1Props> = ({
             >
               {lang === "en" ? "Contact me" : "Me contacter"}
             </button>
+            {templateOverrides?.cv_url && (
+              <a
+                href={templateOverrides.cv_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+                className={`w-full sm:w-auto px-6 sm:px-10 py-3 sm:py-5 rounded-full font-bold text-base sm:text-lg transition-all hover:scale-105 active:scale-95 border inline-flex items-center justify-center gap-3 ${isDark ? "border-blue-400/40 text-blue-300 hover:bg-blue-500/10" : "border-blue-600/40 text-blue-700 hover:bg-blue-50"}`}
+              >
+                <LucideIcons.Download className="w-5 h-5" />
+                {lang === "en" ? "Download my CV" : "Télécharger mon CV"}
+              </a>
+            )}
           </div>
           <div
             onClick={() => scrollTo("about")}
@@ -1206,9 +1231,10 @@ export const Template1: React.FC<Template1Props> = ({
                             <div className={`glass-premium p-8 sm:p-10 rounded-3xl relative overflow-hidden group animate-fade-in-up hover-glow`}>
                               <div className="absolute -top-24 -right-24 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl group-hover:bg-blue-500/20 transition-all duration-700" />
                               <h3 className={`text-xl sm:text-2xl font-bold mb-6 ${isDark ? "text-white" : "text-slate-900"}`}>
-                                {lang === "en"
-                                  ? "No matter where I am, I will find a way to thrive !"
-                                  : "Peu importe où je me retrouve, je trouverai comment prospérer"}
+                                {templateOverrides?.about_headline ||
+                                  (lang === "en"
+                                    ? "Where technical security meets business decisions"
+                                    : "Là où la sécurité technique rencontre la décision business")}
                               </h3>
                               <p className={`text-lg leading-relaxed ${isDark ? "text-slate-400" : "text-slate-600"} font-light whitespace-pre-line`}>
                                 {aboutText || (useCustomAbout ? "" : bio)}
@@ -1855,7 +1881,7 @@ export const Template1: React.FC<Template1Props> = ({
                       .replace(/\n-\s+/g, "\n→ ")}
                   </p>
                   <span
-                    className={`text-sm font-medium mt-auto ${isDark ? "text-blue-400" : "text-blue-600"}`}
+                    className={`mt-auto inline-flex w-fit items-center rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${isDark ? "border-blue-400/40 text-blue-300 group-hover:bg-blue-500/15" : "border-blue-600/40 text-blue-700 group-hover:bg-blue-50"}`}
                   >
                     {lang === "en" ? "View project →" : "Voir le projet →"}
                   </span>
@@ -2080,9 +2106,11 @@ export const Template1: React.FC<Template1Props> = ({
                             {/* Nœud timeline : bulle avec icône + date en dessous */}
                             <div className="relative z-10 flex-shrink-0 flex flex-col items-center gap-2 sm:gap-3 min-w-[56px] sm:min-w-[80px] md:min-w-[100px]">
                               <div
-                                className={`w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 rounded-xl sm:rounded-2xl flex items-center justify-center transition-all duration-500 group-hover:scale-110 shadow-lg ${isDark
-                                    ? "bg-slate-800/80 border border-white/10 text-blue-400 group-hover:border-blue-500/50"
-                                    : "bg-white border border-slate-200 text-blue-600 group-hover:border-blue-400"
+                                className={`w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 rounded-xl sm:rounded-2xl flex items-center justify-center transition-all duration-500 group-hover:scale-110 shadow-lg ${exp.logo_url
+                                    ? "bg-white border border-slate-200 p-1.5 group-hover:border-blue-400"
+                                    : isDark
+                                      ? "bg-slate-800/80 border border-white/10 text-blue-400 group-hover:border-blue-500/50"
+                                      : "bg-white border border-slate-200 text-blue-600 group-hover:border-blue-400"
                                   }`}
                               >
                                 {exp.logo_url ? (
@@ -2959,7 +2987,7 @@ export const Template1: React.FC<Template1Props> = ({
           className={`${isDark ? "text-slate-500" : "text-slate-400"} text-xs sm:text-sm flex items-center justify-center gap-2`}
         >
           {fullName}
-          <img src="/favicon-saiyan.png" alt="Saiyan" className="w-6 h-6 object-contain" />
+          <img src="/favicon-saiyan.png" alt="" aria-hidden="true" className="w-6 h-6 object-contain" />
         </p>
         {email && (
           <p

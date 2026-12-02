@@ -442,6 +442,7 @@ export const djagaConfigEN: PortfolioConfig = {
   templateOverrides: {
     hero_bio: "DevSecOps, GRC and project leadership. I turn technical risk into business decisions.",
     hero_badge_visible: true,
+    cv_url: "/cv/CV_Djaganadane_Mourougayane_EN.pdf",
     hero_badge_text: "Open to full-time roles · GRC consulting & pre-sales",
     about_headline: "Where technical security meets business decisions",
     hero_stats: [

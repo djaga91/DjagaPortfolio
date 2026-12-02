@@ -443,6 +443,7 @@ export const djagaConfigFR: PortfolioConfig = {
   templateOverrides: {
     hero_bio: "DevSecOps, GRC et pilotage de projet. Je traduis les risques techniques en décisions business.",
     hero_badge_visible: true,
+    cv_url: "/cv/CV_Djaganadane_Mourougayane_FR.pdf",
     hero_badge_text: "Disponible pour un CDI · Conseil GRC & avant-vente",
     about_headline: "Là où la sécurité technique rencontre la décision business",
     hero_stats: [

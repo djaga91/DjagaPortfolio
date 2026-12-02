@@ -18,17 +18,13 @@ export const djagaUserEN: User = {
 export const djagaProfileEN: Profile = {
   id: "profile-djaga",
   user_id: "user-djaga",
-  bio: `A Cybersecurity Engineer graduated from Efrei Paris, I bring a hybrid profile bridging technical depth and business strategy.
+  bio: `I am a Cybersecurity Engineer graduated from Efrei Paris. I combine hands-on technical skills with structured project management.
 
-During my three years of apprenticeship at Thales LAS, I initially joined a DevOps team. I quickly identified an unmet need on the security side of our operations and took the initiative to make it my expertise — becoming the direct interface between the DevOps teams and the Cybersecurity division. This evolution allowed me to align complex technological requirements with real-world operational constraints.
+During my three-year work-study program at Thales LAS, I joined a DevOps team. I took ownership of security topics and served as the main point of contact between developers, the solutions architect, and the Cybersecurity Division. This role allowed me to align corporate security policies with the team's daily operational needs.
 
-Through these projects, I confirmed that my true strengths lie in project management and strategic analysis. I excel at feasibility analysis, cost optimization, and selecting solutions that offer the best value-to-cost ratio. My goal is to turn technical architectures into useful, business-ready solutions.
+I enjoy leading projects from the initial idea to final delivery. Alongside my role at Thales, I coordinated the functional security audit of the SaaS platform Portfolia.fr and led the product design of Mimirian, a sovereign digital investigation tool. I also completed an AI governance research internship in Malaysia, which resulted in a published paper at the ICONI 2025 conference.
 
-I love building a project from the first idea all the way through to execution. It is this drive that pushes me to multiply hands-on experiences. On the technical side, I audited the security of the SaaS platform Portfolia and designed the digital investigation platform Mimirian. To challenge my vision on an international scale, I went on a placement in Malaysia, where I co-authored an AI research framework presented at the ICONI 2025 conference. Finally, to understand market realities firsthand, I founded and ran two businesses: an online jewelry store and a dark kitchen concept (Vel Express). From logistics to marketing, these experiences taught me how to drive a business project from A to Z.
-
-Outside of tech, my role as captain of an amateur 5-a-side football team taught me how to rally a group, manage people, and make fast decisions under pressure.
-
-I now hold a dual competency: I understand technological systems in depth, and I know how to bridge the gap with teams to make them perform and deliver real business value.`,
+Finally, managing a retail store and running my own small businesses taught me how to track budgets and understand core business priorities. Outside of work, captaining a 5-a-side football team improves my team coordination and quick decision-making.`,
   title: "Cybersecurity Engineer",
   location: "Paris, France",
   phone: "",
@@ -45,50 +41,44 @@ export const djagaExperiencesEN: Experience[] = [
   {
     id: "exp-1",
     user_id: "user-djaga",
-    title: "Cybersecurity Engineer (Apprentice)",
+    title: "Cybersecurity Engineer (Work-Study)",
     company: "Thales LAS France",
     location: "Rungis, France",
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `Agile methodology & Project management
+    description: `Governance, Risk, and Compliance (GRC)
 
-- Worked in Agile (Scrum) methodology for 3 years: organized work in 2-week sprints, took part in sprint planning, daily stand-ups, sprint reviews and retrospectives.
+- Conducted ISO 27001 gap analyses (Annex A.5 and A.8) alongside a senior engineer by interviewing technical staff, scoring maturity levels, and gathering audit evidence.
 
-- Managed all personal projects end-to-end on Jira: wrote User Stories and Epics from scratch, defined acceptance criteria, tracked backlog progress and adjusted priorities sprint after sprint.
+- Modeled attack scenarios for team tools in Agile Risk Manager using EBIOS RM and MITRE ATT&CK frameworks.
 
-- Operated with milestone-driven delivery: broke large initiatives into concrete milestones, met every agreed deadline, and maintained full traceability from requirement to delivered feature.
+- Automated Linux virtual machine hardening with OpenSCAP and Ansible based on strict security baselines such as DISA STIG.
 
-- Produced and maintained technical documentation in Confluence alongside each sprint, ensuring transparency across the team and the Cybersecurity division.
-
-
-Security and compliance
-
-- Co-led with a senior engineer compliance with ISO 27001 and 27007 standards across about ten controls: production of audit evidence, formalization of documentation, and certification preparation.
-
-- Built attack scenarios using EBIOS, Cyber Kill Chain, and MITRE ATT&CK frameworks for each tool used by the team, identifying attack vectors early and proving to the Cybersecurity division that the environment operates at low risk.
-
-- Hardened several Linux virtual machines using OpenSCAP, in line with the team's security baselines.
-
-- Applied the IT department's internal security requirements within the team's deliverables to meet corporate standards.
-
-- Created detailed architecture diagrams for Confluence and SonarQube. Presented this technical documentation to the team architect, who used it to validate these infrastructures with the IT department.
+- Mapped authentication flows (SSO / Active Directory) on Confluence and SonarQube architecture diagrams to support security approval by Corporate IT.
 
 
-DevSecOps
+DevSecOps & Pipeline Security
 
-- Design and orchestration of a DevSecOps validation pipeline (Faulty Projects) : automated reliability testing of security scanners (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV). Injection of intentionally vulnerable code (Python/Java) graduated across 3 levels (clean, normal, aggressive) with centralized and deduplicated reporting in DefectDojo. Secured infrastructure by isolating processing in a dedicated Secure Runner on a Kubernetes cluster (network/application defense-in-depth). This pipeline certified that our security tools were fully functional. Managerial and technical success: project praised and validated by the Cybersecurity division (leading to new projects).
+- Built "Faulty Projects," a quality-assurance GitLab CI/CD pipeline designed to test the reliability of security scanners (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) and prevent false positives and false negatives.
 
-- Pair-creation of a GitLab CI/CD pipeline to deploy DefectDojo, an open-source tool requested by the cybersecurity division to centralize vulnerability management. It provides a single unified view across all projects, showing scan history and reported vulnerabilities—eliminating the need to consult each scan report individually. This deployment automation guarantees rapid production rollouts, and the team still relies on this infrastructure daily.
+- Deployed an isolated Secure Runner on Kubernetes to safely test intentionally vulnerable Python and Java code across three severity tiers (clean, standard, high), forwarding scan results to DefectDojo.
+
+- Co-deployed DefectDojo via GitLab CI/CD to centralize security alerts, enabling DevOps and InfoSec teams to prioritize critical and high-severity vulnerabilities.
 
 
-Infrastructure and cloud
+Cloud, Automation & Access Reviews
 
-- Cloud Inventory Automation (Azure / Active Directory) : developed an automated Python pipeline (via GitLab CI) querying Azure ARM and MS Graph APIs to inventory all VMs, clusters (AKS), users and their roles (RBAC), deployed COTS software (versions, vendors), and associated costs, generating an interactive web dashboard on GitLab Pages. This solution replaces manual inventories and reduces collection time from several days to 5 minutes. It serves as a central repository for cost optimization (FinOps) and cybersecurity compliance validation (ISO audits).
+- Developed an on-demand Python pipeline (using Azure ARM and MS Graph APIs) that generates a GitLab Pages dashboard to inventory cloud assets, track FinOps costs, and provide audit evidence for ISO compliance.
 
-- Developed a Python script listing all GitLab access tokens (projects and groups) across the global environment, covering multiple teams, identifying their origin and generating an Excel report usable for security audits and compliance.
+- Created a Python script that exports the team's 100+ GitLab access tokens into an Excel report (listing owner, origin group, and expiration dates) to simplify access reviews and revoke unused credentials.
 
-- Created and configured virtual machines on Azure to meet team-specific needs. Managed application deployments to Kubernetes clusters via GitLab. Set up a dedicated GitLab Runner in an isolated cluster to execute security analyses for Faulty Projects.`,
+
+Agile Project Management
+
+- Delivered end-to-end projects (Faulty Projects, Azure inventory) following the team's two-week Agile Scrum sprints.
+
+- Wrote Epics and User Stories in Jira and maintained up-to-date technical documentation in Confluence.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -98,19 +88,19 @@ Infrastructure and cloud
   {
     id: "exp-ukm",
     user_id: "user-djaga",
-    title: "Artificial Intelligence Research Assistant",
+    title: "AI Research Assistant",
     company: "Universiti Kebangsaan Malaysia (UKM)",
     location: "Bangi, Malaysia",
     start_date: "2025-07-01",
     end_date: "2025-10-31",
     is_current: false,
-    description: `Co-authored the theoretical framework of the Al Warisan project, a Malaysian-native AI dedicated to preserving and promoting the country's intangible cultural heritage (regional languages, oral traditions, cultural knowledge).
+    description: `- Co-authored a 12-criterion theoretical framework to evaluate the quality, security, and reliability of AI-Warisan, a sovereign Malay large language model.
 
-Work officially published as co-author in the proceedings of the international ICONI 2025 conference (Okinawa, Japan), a recognized forum on innovation and emerging technologies.
+- Structured the evaluation grid across four core dimensions (Core Capabilities, Safety & Alignment, Transparency & Monitoring, and Operational Performance) using ISO/IEC 42001 and NIST AI RMF standards.
 
-Worked directly with a team of Malaysian researchers in a fully English-speaking environment on issues of ethics, governance and technological sovereignty applied to AI.
+- Defined security testing methods—including Red Teaming, prompt injection resistance, and API security audits—while collaborating in English with local researchers.
 
-Brought a European perspective on regulatory frameworks and methodological approaches to AI research.`,
+- Published these findings as a co-author in the proceedings of the ICONI 2025 international conference in Okinawa, Japan.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/ukm.png",
@@ -126,13 +116,11 @@ Brought a European perspective on regulatory frameworks and methodological appro
     start_date: "2023-06-01",
     end_date: "2023-08-31",
     is_current: false,
-    description: `Managed commercial performance: daily revenue tracking, design of targeted promotional offers and tailoring of the merchandising to customer profiles.
+    description: `- Managed daily store operations, including revenue tracking, cash register reconciliation, and in-store promotions.
 
-Team management: shift planning, task allocation and hands-on support during peak hours.
+- Scheduled staff shifts and managed inventory levels to prevent stockouts.
 
-Financial management: budget oversight, cash-flow monitoring and daily till reconciliation.
-
-Supply chain: full ownership of inventory and replenishment across a varied product mix, with product rotation optimization to minimize stock-outs.`,
+- Monitored the sales floor and customer behavior to prevent security incidents and ensure smooth operations.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/pallavi.webp",
@@ -148,13 +136,11 @@ Supply chain: full ownership of inventory and replenishment across a varied prod
     start_date: "2022-06-01",
     end_date: "2022-09-30",
     is_current: false,
-    description: `Processed and validated over 1,000 insurance files during the assignment, with systematic compliance checks (signatures, dates, supporting documents).
+    description: `- Audited over 1,000 insurance files for documentary compliance by systematically verifying signatures, dates, and supporting records.
 
-Handled client relations by phone and email to bring non-compliant files into order: follow-ups, regulatory clarifications and guidance on completing missing documentation.
+- Followed up with policyholders via email and phone to collect missing documents and resolve non-compliant files.
 
-Supported payroll operations and various administrative HR tasks.
-
-Built strong operational rigor in a regulated environment (insurance) and a zero-defect attention to detail.`,
+- Supported daily HR administration and payroll operations in a strictly regulated environment.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/mutex.jpg",
@@ -164,21 +150,15 @@ Built strong operational rigor in a regulated environment (insurance) and a zero
   {
     id: "exp-4",
     user_id: "user-djaga",
-    title: "Event Coordinator and Youth Activity Leader",
+    title: "Event Coordinator and Youth Leader",
     company: "Centre Social l'Amandier",
     location: "Vigneux-sur-Seine, France",
     start_date: "2020-06-01",
     end_date: "2021-08-31",
     is_current: false,
-    description: `Event project management: full organization of municipal celebrations for children (planning, logistics, coordination of contributors).
+    description: `- Organized municipal events for children from end to end, managing logistics, vendor coordination, and allocated budgets.
 
-Daily supervision of children and teenagers: developed a pedagogical approach grounded in active listening, patience and understanding of individual needs.
-
-Budget management: activity planning within the budgets allocated by the local authority.
-
-Design and delivery of custom-built thematic workshops, from research to hands-on implementation.
-
-Coordination of multidisciplinary teams during key events.`,
+- Designed and led educational workshops tailored to different age groups.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/amandier.jpg",
@@ -238,11 +218,10 @@ export const djagaProjectsEN: Project[] = [
   {
     id: "proj-faulty-thales",
     user_id: "user-djaga",
-    name: "DevSecOps Initiative - Faulty Projects (Thales) · January - August 2026",
-    description: `Independently led, using Agile methodology (User Stories, Epics), a testing pipeline designed to validate the reliability of the cyber team's security tools.
-→ The pipeline embeds deliberately vulnerable code, runs the scans of Semgrep, SonarQube, Grype, GitLab DepScan and ClamAV, then feeds the results into DefectDojo, the team's vulnerability manager.
-→ Multi-language coverage (Python, Java) across 3 severity levels (clean, normal, aggressive) to measure each tool's real capacity to detect expected flaws.
-→ Outcome: a quality-control asset still in use by the team today to keep its detection chain reliable across all its projects.`,
+    name: "DevSecOps Initiative - Faulty Projects (Thales) · January – August 2026",
+    description: `→ Led an Agile test pipeline (Jira, two-week sprints) from end to end to verify the accuracy of the team's security scanners.
+→ Isolated test runs inside a dedicated Kubernetes Secure Runner to evaluate Python and Java code across three vulnerability tiers (clean, standard, high).
+→ Triggered parallel scans (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) and centralized results in DefectDojo to eliminate false positives and false negatives.`,
     url_demo: null,
     url_github: null,
     url_image: null,
@@ -256,17 +235,16 @@ export const djagaProjectsEN: Project[] = [
   {
     id: "proj-portfolia",
     user_id: "user-djaga",
-    name: "Functional Auditor & GRC - Portfolia.fr Project · January - March 2026",
-    description: `Cybersecurity audit of the Portfolia.fr SaaS platform, conducted under the ISO 27017 (cloud security) and OWASP ASVS (application security) standards.
-→ Led a 5-person team as functional auditor and direct interlocutor with management: conducted interviews, assessed security governance, and presented findings.
-→ Identified 20 total vulnerabilities, including 8 critical ones the client was unaware of: no MFA, insecure JWT token storage, no SAST/DAST controls. Built a risk map to make them readable by non-technical decision-makers.
-→ Delivered prioritized strategic recommendations to fix application flaws and harden the cloud infrastructure, turning a security blind spot into a concrete action plan.`,
+    name: "Functional & GRC Auditor - Portfolia.fr · January – March 2026",
+    description: `→ Coordinated a five-person team to audit the SaaS platform Portfolia.fr against ISO 27017 and OWASP ASVS standards.
+→ Led executive interviews, verified compliance evidence, and consolidated 20 security findings, including 8 critical vulnerabilities.
+→ Delivered an executive readout to leadership, translating technical flaws (such as missing MFA and insecure JWT storage) into concrete legal and financial business risks.`,
     url_demo: "https://portfolia.fr",
     url_github: null,
     url_image: null,
     project_icon: "ClipboardCheck",
     order: 2,
-    technologies: ["GRC", "Security Audit", "ISO 27017", "OWASP ASVS", "Cloud Security"],
+    technologies: ["GRC", "Security Audit", "ISO 27017", "OWASP ASVS"],
     features: ["Risk Mapping", "Functional Audit", "Infra Recommendations"],
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString(),
@@ -274,16 +252,15 @@ export const djagaProjectsEN: Project[] = [
   {
     id: "proj-mimirian",
     user_id: "user-djaga",
-    name: "Project Manager - Mimirian Platform · October 2025 - February 2026",
-    description: `As project manager, led an ambitious student project: the design of Mimirian, a sovereign digital investigation platform for law enforcement services, conceived as a French alternative to Palantir.
-→ Defined the product vision, built the go-to-market strategy, and reached out to institutional partners.
-→ Outcome: a project recognized by the jury for its quality, carried from the initial vision through to the final defense and official presentation video.`,
+    name: "Project Manager - Mimirian Platform · October 2025 – February 2026",
+    description: `→ Led the product design of Mimirian, a platform built to centralize investigation data for law enforcement as a French alternative to Palantir.
+→ Defined the product roadmap around digital sovereignty (protecting sensitive data from extraterritorial laws), go-to-market strategy, and institutional partnerships.`,
     url_demo: null,
     url_github: null,
     url_image: null,
     project_icon: "Shield",
     order: 3,
-    technologies: ["Management", "Strategy", "Innovation", "Digital Sovereignty"],
+    technologies: ["Management", "Strategy", "Digital Sovereignty"],
     features: ["Project Management", "Blind Alert Design", "Launch Strategy"],
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString(),
@@ -291,17 +268,15 @@ export const djagaProjectsEN: Project[] = [
   {
     id: "proj-al-warisan",
     user_id: "user-djaga",
-    name: "Co-author & Research Assistant - AI Project 'AL WARISAN' · July - October 2025",
-    description: `Co-authored the theoretical framework of the Al Warisan project, a sovereign artificial intelligence commissioned by the Malaysian state to preserve the country's intangible cultural heritage.
-→ International research collaboration between Universiti Kebangsaan Malaysia (the country's second-ranked national university) and Efrei Paris.
-→ Official co-author of the scientific paper "Testing Criteria for AI Models: A Case Study of Al Warisan Project", published in the proceedings of the 17th international ICONI 2025 conference in Okinawa, Japan.
-→ Work focused on governance, ethics and evaluation criteria applied to sovereign AI models.`,
+    name: "Co-Author and Research Assistant - \"AI-Warisan\" Project · July – October 2025",
+    description: `→ Designed a 12-criterion evaluation framework for a sovereign Malaysian LLM using ISO/IEC 42001 and NIST AI RMF standards.
+→ Defined robustness and cybersecurity testing protocols (Red Teaming, prompt injection) and co-published the research paper at the ICONI 2025 conference.`,
     url_demo: "https://iconi.org/program_book",
     url_github: "/docs/projects/iconi2025-program.pdf",
     url_image: null,
     project_icon: "Brain",
     order: 4,
-    technologies: ["AI", "Research", "Theoretical Framework", "Data Science"],
+    technologies: ["AI", "Research", "Governance", "ISO 42001"],
     features: ["Scientific Writing", "International Collaboration", "ICONI 2025 Presentation"],
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString(),
@@ -309,24 +284,15 @@ export const djagaProjectsEN: Project[] = [
   {
     id: "proj-entrepreneuriat",
     user_id: "user-djaga",
-    name: "Entrepreneurship & Digital Commerce",
-    description: `Independently launched and managed two commercial ventures, from concept to operational delivery.
-
-Online jewelry store · 2019
-→ Built and ran an end-to-end e-commerce store.
-→ Grew a customer base and crafted a digital marketing strategy.
-→ Revenue generated: €500.
-
-Vel Express — Digital food service · 2022
-→ Launched a made-to-order Indian food preparation and delivery business.
-→ Managed operations, logistics and customer relationships.
-→ Revenue generated: €1,000.`,
+    name: "Entrepreneurship & Digital Commerce · 2019 & 2022",
+    description: `→ Launched and managed two independent businesses: an online jewelry store (€500 revenue) and Vel Express, an on-demand food delivery service (€1,000 revenue).
+→ Handled budgeting, supply sourcing, daily logistics, and customer relations from end to end.`,
     url_demo: "/docs/projects/menu-vel-express.pdf",
     url_github: null,
     url_image: null,
     project_icon: "Briefcase",
     order: 5,
-    technologies: ["Entrepreneurship", "Digital Commerce", "Operations Management", "Marketing"],
+    technologies: ["Operations", "Marketing", "Budgeting"],
     features: ["Business Creation", "Sales Management", "Digital Marketing"],
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString(),

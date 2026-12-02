@@ -2146,7 +2146,7 @@ export const Template1: React.FC<Template1Props> = ({
                                 )}
                               </div>
                               <span
-                                className={`text-[8px] sm:text-[10px] font-bold uppercase tracking-tight sm:tracking-widest text-center leading-tight w-full px-0.5 ${isDark ? "text-slate-500 group-hover:text-blue-400" : "text-slate-400 group-hover:text-blue-600"} transition-colors duration-500`}
+                                className={`text-[8px] sm:text-[10px] font-bold uppercase tracking-tight sm:tracking-widest text-center leading-tight w-full px-0.5 ${isDark ? "text-slate-500 group-hover:text-blue-400" : "text-slate-600 group-hover:text-blue-600"} transition-colors duration-500`}
                               >
                                 {dateStr}
                               </span>

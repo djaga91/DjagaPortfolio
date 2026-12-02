@@ -1936,7 +1936,21 @@ export const Template1: React.FC<Template1Props> = ({
                 )}
 
                 <RevealOnScroll>
-                  <ProjectsMap isDark={isDark} lang={lang === "en" ? "en" : "fr"} />
+                  <ProjectsMap
+                    isDark={isDark}
+                    lang={lang === "en" ? "en" : "fr"}
+                    onOpenProject={(re) => {
+                      const pr: any = formattedProjects.find((x: any) => re.test(`${x.title} ${x.name || ""}`));
+                      if (pr)
+                        setProjectModal({
+                          title: pr.title,
+                          category: pr.category,
+                          description: pr.description || (lang === "en" ? "No description available." : "Aucune description."),
+                          link: pr.link,
+                          github: pr.github,
+                        });
+                    }}
+                  />
                 </RevealOnScroll>
               </div>
 

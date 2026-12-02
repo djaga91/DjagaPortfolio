@@ -23,15 +23,15 @@ const THEMES: Record<string, L10n> = {
   biz: { fr: "Stratégie et business", en: "Strategy and business" },
 };
 
-const PROJECTS: Record<string, { name: L10n; themes: string[] }> = {
+const PROJECTS: Record<string, { name: L10n; themes: string[]; match?: RegExp }> = {
   gap: { name: { fr: "Missions GRC", en: "GRC missions" }, themes: ["grc"] },
-  audit: { name: { fr: "Audit Portfolia.fr", en: "Portfolia.fr audit" }, themes: ["grc", "mgmt"] },
-  faulty: { name: { fr: "Faulty Projects", en: "Faulty Projects" }, themes: ["dev", "cloud"] },
+  audit: { name: { fr: "Audit Portfolia.fr", en: "Portfolia.fr audit" }, themes: ["grc", "mgmt"], match: /portfolia/i },
+  faulty: { name: { fr: "Faulty Projects", en: "Faulty Projects" }, themes: ["dev", "cloud"], match: /faulty/i },
   dojo: { name: { fr: "Déploiement DefectDojo", en: "DefectDojo rollout" }, themes: ["dev"] },
   azure: { name: { fr: "Inventaire Azure", en: "Azure inventory" }, themes: ["cloud", "grc"] },
-  warisan: { name: { fr: "IA « Al Warisan »", en: "AI “Al Warisan”" }, themes: ["ia", "grc"] },
-  mimirian: { name: { fr: "Plateforme Mimirian", en: "Mimirian platform" }, themes: ["biz", "mgmt"] },
-  vel: { name: { fr: "Vel Express", en: "Vel Express" }, themes: ["biz"] },
+  warisan: { name: { fr: "IA « Al Warisan »", en: "AI “Al Warisan”" }, themes: ["ia", "grc"], match: /warisan/i },
+  mimirian: { name: { fr: "Plateforme Mimirian", en: "Mimirian platform" }, themes: ["biz", "mgmt"], match: /mimirian/i },
+  vel: { name: { fr: "Vel Express", en: "Vel Express" }, themes: ["biz"], match: /entrepreneur/i },
 };
 
 type Tool = { id: string; n: string | L10n; p: string[] };
@@ -304,12 +304,16 @@ const CSS = `
 export interface ProjectsMapProps {
   isDark: boolean;
   lang?: Lang;
+  /** Appelé au clic sur un projet qui a une fiche : reçoit un motif à retrouver dans le titre. */
+  onOpenProject?: (match: RegExp) => void;
 }
 
-export const ProjectsMap: React.FC<ProjectsMapProps> = ({ isDark, lang = "fr" }) => {
+export const ProjectsMap: React.FC<ProjectsMapProps> = ({ isDark, lang = "fr", onOpenProject }) => {
   const fr = lang === "fr";
   const boxRef = useRef<HTMLDivElement>(null);
   const svg = useMemo(() => buildSvg(lang), [lang]);
+  const openRef = useRef(onOpenProject);
+  openRef.current = onOpenProject;
   const [info, setInfo] = useState<{ name: string; parts: [string, string][] } | null>(null);
 
   const vars = (isDark
@@ -366,15 +370,26 @@ export const ProjectsMap: React.FC<ProjectsMapProps> = ({ isDark, lang = "fr" })
     const cleanups = nodes.map((n) => {
       const id = n.getAttribute("data-id") || "";
       const on = () => { clear(); focus(id); };
+      const key = (e: Event) => {
+        const k = (e as KeyboardEvent).key;
+        if (k === "Enter" || k === " ") { e.preventDefault(); click(); }
+      };
       n.addEventListener("mouseenter", on);
       n.addEventListener("focus", on);
-      n.addEventListener("click", on);
+      const click = () => {
+        on();
+        const m = id.charAt(0) === "p" ? PROJECTS[id.slice(2)]?.match : undefined;
+        if (m) openRef.current?.(m);
+      };
+      n.addEventListener("click", click);
+      n.addEventListener("keydown", key);
       n.addEventListener("mouseleave", clear);
       n.addEventListener("blur", clear);
       return () => {
         n.removeEventListener("mouseenter", on);
         n.removeEventListener("focus", on);
-        n.removeEventListener("click", on);
+        n.removeEventListener("click", click);
+        n.removeEventListener("keydown", key);
         n.removeEventListener("mouseleave", clear);
         n.removeEventListener("blur", clear);
       };
@@ -428,7 +443,7 @@ export const ProjectsMap: React.FC<ProjectsMapProps> = ({ isDark, lang = "fr" })
               {" — "}
               {info.parts.map((p) => `${p[0]}${fr ? " : " : ": "}${p[1]}`).join(" — ")}
             </>
-          ) : fr ? "Survolez ou touchez un lieu pour voir ses liens." : "Hover or tap a place to see its links."}
+          ) : fr ? "Survolez un lieu pour voir ses liens ; cliquez sur un projet pour ouvrir sa fiche." : "Hover a place to see its links; click a project to open its page."}
         </p>
       </div>
     </div>

@@ -286,20 +286,15 @@ export const djagaSkillsEN: Skill[] = [
   { id: "skill-1", user_id: "user-djaga", name: "Governance, Risk and Compliance (GRC)", category: "Cybersecurity and Governance" },
   { id: "skill-3", user_id: "user-djaga", name: "ISO 27001 / 27017", category: "Cybersecurity and Governance" },
   { id: "skill-4", user_id: "user-djaga", name: "OWASP ASVS", category: "Cybersecurity and Governance" },
-  { id: "skill-5", user_id: "user-djaga", name: "MITRE ATT&CK", category: "Cybersecurity and Governance" },
-  { id: "skill-6", user_id: "user-djaga", name: "Cyber Kill Chain", category: "Cybersecurity and Governance" },
-  { id: "skill-7", user_id: "user-djaga", name: "Threat Modeling", category: "Cybersecurity and Governance" },
+  { id: "skill-5", user_id: "user-djaga", name: "MITRE ATT&CK · Cyber Kill Chain · Threat Modeling", category: "Cybersecurity and Governance" },
   { id: "skill-8", user_id: "user-djaga", name: "Linux Hardening (OpenSCAP)", category: "Cybersecurity and Governance" },
   { id: "skill-9", user_id: "user-djaga", name: "Malware Analysis (Sandbox)", category: "Cybersecurity and Governance" },
 
   // ⚙️ DevSecOps and Pipelines
   { id: "skill-11", user_id: "user-djaga", name: "GitLab CI/CD", category: "DevSecOps and Pipelines" },
   { id: "skill-12", user_id: "user-djaga", name: "DefectDojo", category: "DevSecOps and Pipelines" },
-  { id: "skill-13", user_id: "user-djaga", name: "Semgrep", category: "DevSecOps and Pipelines" },
-  { id: "skill-14", user_id: "user-djaga", name: "SonarQube", category: "DevSecOps and Pipelines" },
-  { id: "skill-15", user_id: "user-djaga", name: "Grype", category: "DevSecOps and Pipelines" },
-  { id: "skill-16", user_id: "user-djaga", name: "GitLab DepScan", category: "DevSecOps and Pipelines" },
-  { id: "skill-17", user_id: "user-djaga", name: "ClamAV", category: "DevSecOps and Pipelines" },
+  { id: "skill-13", user_id: "user-djaga", name: "Semgrep · SonarQube", category: "DevSecOps and Pipelines" },
+  { id: "skill-15", user_id: "user-djaga", name: "Grype · GitLab DepScan · ClamAV", category: "DevSecOps and Pipelines" },
 
   // ☁️ Cloud and Infrastructure
   { id: "skill-18", user_id: "user-djaga", name: "AWS", category: "Cloud and Infrastructure" },
@@ -310,16 +305,13 @@ export const djagaSkillsEN: Skill[] = [
 
   // 💻 Development and Data
   { id: "skill-24", user_id: "user-djaga", name: "Python", category: "Development and Data" },
-  { id: "skill-25", user_id: "user-djaga", name: "Bash", category: "Development and Data" },
-  { id: "skill-26", user_id: "user-djaga", name: "YAML", category: "Development and Data" },
-  { id: "skill-28", user_id: "user-djaga", name: "AI and Machine Learning Foundations", category: "Development and Data" },
-  { id: "skill-29", user_id: "user-djaga", name: "Prompt Engineering and AI-augmented Development", category: "Development and Data" },
+  { id: "skill-25", user_id: "user-djaga", name: "Bash · YAML", category: "Development and Data" },
+  { id: "skill-28", user_id: "user-djaga", name: "Applied AI (ML, prompt engineering)", category: "Development and Data" },
 
   // 🗂️ Agile & Project Management
   { id: "skill-pm-1", user_id: "user-djaga", name: "Agile / Scrum", category: "Agile & Project Management" },
   { id: "skill-pm-2", user_id: "user-djaga", name: "Jira", category: "Agile & Project Management" },
-  { id: "skill-pm-3", user_id: "user-djaga", name: "Sprint Planning & Backlog Management", category: "Agile & Project Management" },
-  { id: "skill-pm-4", user_id: "user-djaga", name: "User Stories & Epics Authoring", category: "Agile & Project Management" },
+  { id: "skill-pm-3", user_id: "user-djaga", name: "Sprint planning · backlog · user stories", category: "Agile & Project Management" },
   { id: "skill-pm-7", user_id: "user-djaga", name: "Confluence (Documentation)", category: "Agile & Project Management" },
 
   // 🎯 Soft Skills
@@ -385,7 +377,7 @@ export const djagaInterestsEN = [
     user_id: "user-djaga",
     icon: "🌍",
     name: "History, Geography and Geopolitics",
-    description: "A real obsession. I like to pull on the thread. Learning that Alaska went from Russia to the United States for 7.2 million dollars, and I am off for a two-hour deep dive into the territorial reshuffles of the 19th century. That curiosity shapes how I approach almost any subject: trace the causes before judging the effects.",
+    description: "A real obsession. I like to pull on the thread: learning that Alaska went from Russia to the United States for $7.2 million sends me into two hours of reading. It taught me to look for causes before judging effects.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   },
@@ -394,7 +386,7 @@ export const djagaInterestsEN = [
     user_id: "user-djaga",
     icon: "✈️",
     name: "Travel and Cultural Discovery",
-    description: "Over twenty countries so far, with one clear goal: setting foot on every continent. Travel is my favorite way of learning. Understanding a culture from within, through conversations, food, scents. Far more telling than any book.",
+    description: "Over twenty countries so far, with the goal of setting foot on every continent. Travel is my favorite way to learn: understanding a culture from the inside, through conversations and food.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   },
@@ -403,7 +395,7 @@ export const djagaInterestsEN = [
     user_id: "user-djaga",
     icon: "🚀",
     name: "Entrepreneurship and Digital Marketing",
-    description: "I love building things, launching projects, seeing if they take off. Two ventures already (online store, on-demand food service), with their wins and their hard lessons. I am now upskilling in digital marketing to build something more solid next time.",
+    description: "I like building projects and seeing if they take off. Two ventures launched (online shop, on-demand catering), with their wins and their struggles. I am now training in digital marketing.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   },
@@ -412,7 +404,7 @@ export const djagaInterestsEN = [
     user_id: "user-djaga",
     icon: "⚽",
     name: "Football",
-    description: "Captain of a 5-a-side team, I play every week. It is my own time, but it is also where I practice very concrete things: organizing, motivating, making a call in two seconds when everything is moving fast. What works on the pitch tends to work in the office too.",
+    description: "Captain of a 5-a-side team, I play every week. It is where I practice organizing, motivating and deciding fast. What works on the pitch often works at the office.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   },
@@ -421,7 +413,7 @@ export const djagaInterestsEN = [
     user_id: "user-djaga",
     icon: "🚗",
     name: "Cars and Perfumery",
-    description: "Two worlds I am discovering through their aesthetics. The design of a car, its lines, the way it occupies space. The bottle of a fragrance, its olfactive composition, the balance between a top note and a base. These are worlds where beauty is built with real craftsmanship, and that is what draws me in.",
+    description: "Two worlds I approach through their aesthetics: the lines of a car, the balance of top and base notes in a perfume. Beauty there demands real rigor, and that is what draws me.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   }

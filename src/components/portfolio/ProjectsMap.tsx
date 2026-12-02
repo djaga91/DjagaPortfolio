@@ -24,6 +24,7 @@ const THEMES: Record<string, L10n> = {
 };
 
 const PROJECTS: Record<string, { name: L10n; themes: string[]; match?: RegExp }> = {
+  tok: { name: { fr: "Tokens GitLab", en: "GitLab tokens" }, themes: ["dev", "grc"] },
   gap: { name: { fr: "Missions GRC", en: "GRC missions" }, themes: ["grc"] },
   audit: { name: { fr: "Audit Portfolia.fr", en: "Portfolia.fr audit" }, themes: ["grc", "mgmt"], match: /portfolia/i },
   faulty: { name: { fr: "Faulty Projects", en: "Faulty Projects" }, themes: ["dev", "cloud"], match: /faulty/i },
@@ -36,7 +37,7 @@ const PROJECTS: Record<string, { name: L10n; themes: string[]; match?: RegExp }>
 
 type Tool = { id: string; n: string | L10n; p: string[] };
 const TOOLS: Tool[] = [
-  { id: "gitlab", n: "GitLab CI/CD", p: ["faulty", "dojo", "azure"] },
+  { id: "gitlab", n: "GitLab CI/CD", p: ["faulty", "dojo", "azure", "tok"] },
   { id: "k8s", n: "Kubernetes", p: ["faulty"] },
   { id: "semgrep", n: "Semgrep · SonarQube", p: ["faulty"] },
   { id: "grype", n: "Grype · ClamAV", p: ["faulty"] },
@@ -52,6 +53,8 @@ const TOOLS: Tool[] = [
   { id: "iso42", n: "ISO 42001 · NIST AI RMF", p: ["warisan"] },
   { id: "red", n: "Red Teaming LLM", p: ["warisan"] },
   { id: "sov", n: { fr: "Souveraineté numérique", en: "Digital sovereignty" }, p: ["mimirian"] },
+  { id: "aws", n: "AWS", p: [] },
+  { id: "storm", n: "Stormshield", p: [] },
   { id: "mkt", n: { fr: "Marketing · Logistique", en: "Marketing · Logistics" }, p: ["vel"] },
 ];
 
@@ -69,7 +72,7 @@ const GEO = {
   } as Record<string, number[]>,
   tint: { grc: 0, dev: 1, cloud: 2, mgmt: 2, ia: 3, biz: 0 } as Record<string, number>,
   city: {
-    gap: [195, 205, "r"], audit: [225, 338, "r"], faulty: [560, 262, "r"],
+    gap: [195, 205, "r"], tok: [350, 160, "r"], audit: [225, 338, "r"], faulty: [560, 262, "r"],
     dojo: [290, 238, "r"], azure: [690, 312, "r"], warisan: [480, 400, "r"],
     mimirian: [600, 470, "l"], vel: [790, 455, "l"],
   } as Record<string, [number, number, Side]>,
@@ -79,7 +82,7 @@ const GEO = {
     py: [640, 345, "r"], finops: [770, 350, "r"], iso: [300, 285, "l"],
     ebios: [150, 258, "r"], oscap: [140, 152, "r"], asvs: [120, 385, "r"],
     jira: [400, 332, "r"], iso42: [420, 448, "l"], red: [540, 352, "l"],
-    sov: [700, 505, "l"], mkt: [800, 410, "l"],
+    sov: [700, 505, "l"], aws: [715, 172, "r"], storm: [725, 214, "r"], mkt: [800, 410, "l"],
   } as Record<string, [number, number, Side]>,
 };
 
@@ -217,7 +220,7 @@ function buildSvg(lang: Lang): string {
   // Cartouche.
   s += `<g class="deco"><rect class="cart" x="22" y="22" width="262" height="62"/><rect class="cart-in" x="26" y="26" width="254" height="54"/>`;
   s += `<text class="cart-t" x="153" y="52" text-anchor="middle">${fr ? "Carte des compétences" : "Map of my skills"}</text>`;
-  s += `<text class="cart-s" x="153" y="70" text-anchor="middle">D. MOUROUGAYANE · MMXXVI</text></g>`;
+  s += `<text class="cart-s" x="153" y="70" text-anchor="middle">DJAGANADANE MOUROUGAYANE · MMXXVI</text></g>`;
 
   // Rose des vents.
   const ccx = 892, ccy = 92, star: number[][] = [];
@@ -290,7 +293,7 @@ const CSS = `
 .pmap .cart{fill:var(--pm-paper);stroke:var(--pm-ink);stroke-width:.9}
 .pmap .cart-in{fill:none;stroke:var(--pm-line);stroke-width:.8}
 .pmap .cart-t{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:21px;fill:var(--pm-ink)}
-.pmap .cart-s,.pmap .scale-l{font-family:'Space Mono',monospace;font-size:9.5px;letter-spacing:.12em;fill:var(--pm-muted)}
+.pmap .cart-s,.pmap .scale-l{font-family:'Space Mono',monospace;font-size:8.6px;letter-spacing:.12em;fill:var(--pm-muted)}
 .pmap .leg{font-family:'Space Mono',monospace;font-size:10.5px;fill:var(--pm-ink)}
 .pmap .rose{fill:var(--pm-paper);stroke:var(--pm-ink);stroke-width:.9;stroke-linejoin:round}
 .pmap .rose-n{fill:var(--pm-accent)}

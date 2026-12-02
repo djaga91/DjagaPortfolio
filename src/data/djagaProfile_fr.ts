@@ -286,20 +286,15 @@ export const djagaSkillsFR: Skill[] = [
   { id: "skill-1", user_id: "user-djaga", name: "Gouvernance, Risques et Conformité (GRC)", category: "Cybersécurité et Gouvernance" },
   { id: "skill-3", user_id: "user-djaga", name: "ISO 27001 / 27017", category: "Cybersécurité et Gouvernance" },
   { id: "skill-4", user_id: "user-djaga", name: "OWASP ASVS", category: "Cybersécurité et Gouvernance" },
-  { id: "skill-5", user_id: "user-djaga", name: "MITRE ATT&CK", category: "Cybersécurité et Gouvernance" },
-  { id: "skill-6", user_id: "user-djaga", name: "Cyber Kill Chain", category: "Cybersécurité et Gouvernance" },
-  { id: "skill-7", user_id: "user-djaga", name: "Threat Modeling", category: "Cybersécurité et Gouvernance" },
+  { id: "skill-5", user_id: "user-djaga", name: "MITRE ATT&CK · Cyber Kill Chain · Threat Modeling", category: "Cybersécurité et Gouvernance" },
   { id: "skill-8", user_id: "user-djaga", name: "Hardening Linux (OpenSCAP)", category: "Cybersécurité et Gouvernance" },
   { id: "skill-9", user_id: "user-djaga", name: "Analyse de malware (sandbox)", category: "Cybersécurité et Gouvernance" },
 
   // ⚙️ DevSecOps et Pipelines
   { id: "skill-11", user_id: "user-djaga", name: "GitLab CI/CD", category: "DevSecOps et Pipelines" },
   { id: "skill-12", user_id: "user-djaga", name: "DefectDojo", category: "DevSecOps et Pipelines" },
-  { id: "skill-13", user_id: "user-djaga", name: "Semgrep", category: "DevSecOps et Pipelines" },
-  { id: "skill-14", user_id: "user-djaga", name: "SonarQube", category: "DevSecOps et Pipelines" },
-  { id: "skill-15", user_id: "user-djaga", name: "Grype", category: "DevSecOps et Pipelines" },
-  { id: "skill-16", user_id: "user-djaga", name: "GitLab DepScan", category: "DevSecOps et Pipelines" },
-  { id: "skill-17", user_id: "user-djaga", name: "ClamAV", category: "DevSecOps et Pipelines" },
+  { id: "skill-13", user_id: "user-djaga", name: "Semgrep · SonarQube", category: "DevSecOps et Pipelines" },
+  { id: "skill-15", user_id: "user-djaga", name: "Grype · GitLab DepScan · ClamAV", category: "DevSecOps et Pipelines" },
 
   // ☁️ Cloud et Infrastructure
   { id: "skill-18", user_id: "user-djaga", name: "AWS", category: "Cloud et Infrastructure" },
@@ -310,16 +305,13 @@ export const djagaSkillsFR: Skill[] = [
 
   // 💻 Développement et Data
   { id: "skill-24", user_id: "user-djaga", name: "Python", category: "Développement et Data" },
-  { id: "skill-25", user_id: "user-djaga", name: "Bash", category: "Développement et Data" },
-  { id: "skill-26", user_id: "user-djaga", name: "YAML", category: "Développement et Data" },
-  { id: "skill-28", user_id: "user-djaga", name: "Notions IA et Machine Learning", category: "Développement et Data" },
-  { id: "skill-29", user_id: "user-djaga", name: "Prompt Engineering et IA appliquée au développement", category: "Développement et Data" },
+  { id: "skill-25", user_id: "user-djaga", name: "Bash · YAML", category: "Développement et Data" },
+  { id: "skill-28", user_id: "user-djaga", name: "IA appliquée (ML, prompt engineering)", category: "Développement et Data" },
 
   // 🗂️ Agile & Gestion de projet
   { id: "skill-pm-1", user_id: "user-djaga", name: "Agile / Scrum", category: "Agile & Gestion de projet" },
   { id: "skill-pm-2", user_id: "user-djaga", name: "Jira", category: "Agile & Gestion de projet" },
-  { id: "skill-pm-3", user_id: "user-djaga", name: "Sprint Planning & Gestion du backlog", category: "Agile & Gestion de projet" },
-  { id: "skill-pm-4", user_id: "user-djaga", name: "Rédaction de User Stories & Epics", category: "Agile & Gestion de projet" },
+  { id: "skill-pm-3", user_id: "user-djaga", name: "Sprint planning · backlog · user stories", category: "Agile & Gestion de projet" },
   { id: "skill-pm-7", user_id: "user-djaga", name: "Confluence (Documentation)", category: "Agile & Gestion de projet" },
 
   // 🎯 Soft Skills
@@ -386,7 +378,7 @@ export const djagaInterestsFR = [
     user_id: "user-djaga",
     icon: "🌍",
     name: "Histoire, géographie et géopolitique",
-    description: "Une vraie obsession. J'aime tirer le fil. Apprendre que l'Alaska est passé de la Russie aux États-Unis pour 7,2 millions de dollars, et c'est parti pour deux heures de lecture sur les recompositions territoriales du XIXe siècle. Cette curiosité nourrit ma façon d'aborder n'importe quel sujet : remonter aux causes avant de juger les effets.",
+    description: "Une vraie obsession. J'aime tirer le fil : apprendre que l'Alaska est passé de la Russie aux États-Unis pour 7,2 millions de dollars, et c'est parti pour deux heures de lecture. Ça m'a appris à remonter aux causes avant de juger les effets.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   },
@@ -395,7 +387,7 @@ export const djagaInterestsFR = [
     user_id: "user-djaga",
     icon: "✈️",
     name: "Voyages et découverte culturelle",
-    description: "Plus d'une vingtaine de pays au compteur, et un objectif clair : poser le pied sur chaque continent. Voyager, c'est ma façon préférée d'apprendre. Comprendre une culture de l'intérieur, par les conversations, la nourriture, les odeurs. Bien plus parlant qu'un livre.",
+    description: "Plus d'une vingtaine de pays au compteur, et l'objectif de poser le pied sur chaque continent. Voyager est ma façon préférée d'apprendre : comprendre une culture de l'intérieur, par les conversations et la nourriture.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   },
@@ -404,7 +396,7 @@ export const djagaInterestsFR = [
     user_id: "user-djaga",
     icon: "🚀",
     name: "Entrepreneuriat et marketing digital",
-    description: "J'aime créer des choses, monter des projets, voir si ça prend. Deux ventures déjà lancées (boutique en ligne, restauration à la demande), avec leurs réussites et leurs galères. Aujourd'hui je me forme au marketing digital pour bâtir un projet plus solide la prochaine fois.",
+    description: "J'aime monter des projets et voir si ça prend. Deux ventures lancées (boutique en ligne, restauration à la demande), avec leurs réussites et leurs galères. Je me forme aujourd'hui au marketing digital.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   },
@@ -413,7 +405,7 @@ export const djagaInterestsFR = [
     user_id: "user-djaga",
     icon: "⚽",
     name: "Football",
-    description: "Capitaine d'une équipe en 5 contre 5, je joue chaque semaine. C'est mon moment à moi, mais c'est aussi là que je travaille des trucs très concrets : organiser, motiver, prendre une décision en deux secondes quand tout va vite. Ce qui fonctionne sur le terrain fonctionne souvent au bureau.",
+    description: "Capitaine d'une équipe de foot à 5, je joue chaque semaine. C'est là que je travaille organiser, motiver et décider vite. Ce qui marche sur le terrain marche souvent au bureau.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   },
@@ -422,7 +414,7 @@ export const djagaInterestsFR = [
     user_id: "user-djaga",
     icon: "🚗",
     name: "Automobile et parfumerie",
-    description: "Deux univers que je découvre par leur esthétique. Le design d'une voiture, ses lignes, la manière dont elle occupe l'espace. Le flacon d'un parfum, sa composition olfactive, l'équilibre d'une note de tête et d'un fond. Ce sont des univers où la beauté se construit avec une vraie exigence, et c'est ça qui m'attire.",
+    description: "Deux univers que j'aborde par leur esthétique : les lignes d'une voiture, l'équilibre d'une note de tête et d'un fond dans un parfum. La beauté y demande une vraie exigence, et c'est ce qui m'attire.",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   }

@@ -444,8 +444,8 @@ export const djagaConfigEN: PortfolioConfig = {
     hero_badge_text: "Open to full-time roles · DevSecOps & Cloud Security",
     about_headline: "Where technical security meets project delivery",
     hero_stats: [
-      { value: "3", label: "Years work-study", sublabel: "Thales LAS" },
-      { value: "11", label: "Control points audited", sublabel: "Portfolia.fr" }
+      { value: "3", label: "Years at Thales LAS", sublabel: "Work-study" },
+      { value: "1", label: "International publication", sublabel: "ICONI 2025" }
     ]
   }
 };

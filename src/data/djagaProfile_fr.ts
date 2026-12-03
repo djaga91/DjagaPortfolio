@@ -445,8 +445,8 @@ export const djagaConfigFR: PortfolioConfig = {
     hero_badge_text: "Disponible pour un CDI · DevSecOps & Sécurité Cloud",
     about_headline: "Là où la sécurité technique rencontre la livraison de projet",
     hero_stats: [
-      { value: "3", label: "Ans en alternance", sublabel: "Thales LAS" },
-      { value: "11", label: "Points de contrôle audités", sublabel: "Portfolia.fr" }
+      { value: "3", label: "Ans chez Thales LAS", sublabel: "Alternance" },
+      { value: "1", label: "Publication internationale", sublabel: "ICONI 2025" }
     ]
   }
 };

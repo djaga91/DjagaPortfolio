@@ -54,7 +54,7 @@ DevSecOps et pipelines de sécurité
 
 - Conçu « Faulty Projects », un pipeline GitLab CI/CD qui vérifie la fiabilité des scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV). Il les lance en parallèle sur du code volontairement vulnérable (Python et Java), classé en trois niveaux (clean, normal, élevé), pour voir s'ils laissent passer de vraies failles ou lèvent de fausses alertes.
 
-- Mis en place un runner GitLab dédié sur Kubernetes, séparé des autres pipelines de l'équipe, pour exécuter ce code vulnérable sans risque. Je suis parti d'un modèle de runner existant que j'ai adapté.
+- Mis en place un runner GitLab dédié sur Kubernetes, séparé des autres pipelines de l'équipe, pour exécuter ce code vulnérable sans risque. J'ai déployé cette infrastructure dans Azure avec Terraform, en partant d'un modèle de runner existant que j'ai adapté, et les images nécessaires sont récupérées depuis Artifactory.
 
 - Déployé DefectDojo en binôme via GitLab CI/CD. Chaque analyse y est enregistrée avec son nom et sa date, et les équipes Cyber et DevOps y trient les failles critiques et élevées en premier.
 
@@ -213,14 +213,14 @@ export const djagaProjectsFR: Project[] = [
     user_id: "user-djaga",
     name: "Initiative DevSecOps - Faulty Projects (Thales) · Janvier - Août 2026",
     description: `→ Conçu un pipeline GitLab qui lance en parallèle les scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV) sur du code Python et Java volontairement vulnérable, classé en trois niveaux (clean, normal, élevé), pour vérifier qu'ils détectent les vraies failles sans fausses alertes.
-→ Mis en place un runner Kubernetes dédié pour exécuter ce code sans risque, séparé des autres pipelines.
+→ Mis en place un runner Kubernetes dédié, déployé dans Azure avec Terraform, pour exécuter ce code sans risque, séparé des autres pipelines ; les images sont récupérées depuis Artifactory.
 → Centralisé les rapports dans DefectDojo, avec le nom et la date de chaque analyse, à l'usage des équipes Cyber et DevOps.`,
     url_demo: null,
     url_github: null,
     url_image: null,
     project_icon: "ShieldAlert",
     order: 1,
-    technologies: ["DevSecOps", "Agile", "Kubernetes", "GitLab CI"],
+    technologies: ["DevSecOps", "Agile", "Kubernetes", "Terraform", "Artifactory", "GitLab CI"],
     features: ["Automatisation des scans", "Orchestration", "Environnement isolé"],
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString(),

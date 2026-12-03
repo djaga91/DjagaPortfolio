@@ -54,7 +54,7 @@ DevSecOps and security pipelines
 
 - Designed "Faulty Projects," a GitLab CI/CD pipeline that checks how reliable the team's security scanners are (Semgrep, SonarQube, Grype, DepScan, ClamAV). It runs them in parallel on intentionally vulnerable code (Python and Java), sorted into three tiers (clean, standard, high), to see whether they miss real flaws or raise false alarms.
 
-- Set up a dedicated GitLab runner on Kubernetes, separate from the team's other pipelines, to run that vulnerable code safely. I started from an existing runner template and adapted it.
+- Set up a dedicated GitLab runner on Kubernetes, separate from the team's other pipelines, to run that vulnerable code safely. I deployed this infrastructure in Azure with Terraform, starting from an existing runner template that I adapted, and the required images are pulled from Artifactory.
 
 - Co-deployed DefectDojo through GitLab CI/CD. Each scan is recorded with its name and date, and the Cyber and DevOps teams triage critical and high-severity findings first.
 
@@ -213,14 +213,14 @@ export const djagaProjectsEN: Project[] = [
     user_id: "user-djaga",
     name: "DevSecOps Initiative - Faulty Projects (Thales) · January – August 2026",
     description: `→ Designed a GitLab pipeline that runs the team's security scanners (Semgrep, SonarQube, Grype, DepScan, ClamAV) in parallel on intentionally vulnerable Python and Java code sorted into three tiers (clean, standard, high), to check that they catch real flaws without false alarms.
-→ Set up a dedicated Kubernetes runner to run that code safely, separate from the other pipelines.
+→ Set up a dedicated Kubernetes runner, deployed in Azure with Terraform, to run that code safely, separate from the other pipelines. Images are pulled from Artifactory.
 → Centralized the reports in DefectDojo, with the name and date of each scan, for the Cyber and DevOps teams.`,
     url_demo: null,
     url_github: null,
     url_image: null,
     project_icon: "ShieldAlert",
     order: 1,
-    technologies: ["DevSecOps", "Agile", "Kubernetes", "GitLab CI"],
+    technologies: ["DevSecOps", "Agile", "Kubernetes", "Terraform", "Artifactory", "GitLab CI"],
     features: ["Automated Scanning", "Orchestration", "Isolated Environment"],
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString(),

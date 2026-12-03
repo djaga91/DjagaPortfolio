@@ -22,7 +22,7 @@ export const djagaProfileEN: Profile = {
 
 During my three-year work-study program at Thales LAS, I joined a DevOps team. I took ownership of security topics and served as the daily link between developers, the solutions architect and the Cybersecurity Division, aligning the group's security requirements with the team's operational needs.
 
-I enjoy leading projects from the initial idea to final delivery. Alongside my work-study, I coordinated the functional audit of the Portfolia.fr platform and led the design of Mimirian, a sovereign digital investigation tool. I also completed an AI governance research internship in Malaysia, which resulted in a paper at the ICONI 2025 conference.`,
+I enjoy leading projects from the initial idea to final delivery. Alongside my work-study, I took part, as functional auditor, in the audit of the Portfolia.fr platform and led the design of Mimirian, a sovereign digital investigation tool. I also completed an AI governance research internship in Malaysia, which resulted in a paper at the ICONI 2025 conference.`,
   title: "Cybersecurity Engineer",
   location: "Paris, France",
   phone: "",
@@ -217,10 +217,9 @@ export const djagaProjectsEN: Project[] = [
   {
     id: "proj-portfolia",
     user_id: "user-djaga",
-    name: "Functional & GRC Auditor - Portfolia.fr · January – March 2026",
-    description: `→ Coordinated a five-person team to audit the SaaS platform Portfolia.fr against ISO 27017 and OWASP ASVS standards.
-→ Led executive interviews, verified compliance evidence, and consolidated 20 security findings, including 8 critical vulnerabilities.
-→ Delivered an executive readout to leadership, translating technical flaws (such as missing MFA and insecure JWT storage) into concrete legal and financial business risks.`,
+    name: "Functional Auditor - Portfolia.fr · January – March 2026",
+    description: `→ Audited the SaaS platform Portfolia.fr in a team of five students across 11 control points (ISO 27017 and OWASP ASVS). As functional auditor, I ran the interviews with the platform owner and wrote up the field findings.
+→ Key findings: 3 critical vulnerabilities (no MFA on admin accounts, JWT stored in localStorage, no login rate limiting) and 3 high-severity ones (CI/CD pipeline without security scans, outdated dependencies, no centralized logs).`,
     url_demo: "https://portfolia.fr",
     url_github: null,
     url_image: null,
@@ -446,7 +445,7 @@ export const djagaConfigEN: PortfolioConfig = {
     about_headline: "Where technical security meets project delivery",
     hero_stats: [
       { value: "3", label: "Years work-study", sublabel: "Thales LAS" },
-      { value: "20", label: "Flaws found" }
+      { value: "11", label: "Control points audited", sublabel: "Portfolia.fr" }
     ]
   }
 };

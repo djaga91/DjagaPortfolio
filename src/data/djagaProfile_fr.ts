@@ -22,7 +22,7 @@ export const djagaProfileFR: Profile = {
 
 Pendant mes trois années d'alternance chez Thales LAS, j'ai intégré une équipe DevOps. J'ai pris en charge les sujets de sécurité et assuré le lien quotidien entre les développeurs, l'architecte et la division Cybersécurité, pour aligner les exigences de sécurité du groupe avec les contraintes opérationnelles de l'équipe.
 
-J'aime piloter un projet de l'idée initiale jusqu'à la livraison. En parallèle de mon alternance, j'ai coordonné l'audit fonctionnel de la plateforme Portfolia.fr et dirigé la conception de l'outil d'investigation souverain Mimirian. J'ai aussi effectué un stage de recherche en Malaisie sur la gouvernance de l'IA, conclu par une publication à la conférence ICONI 2025.`,
+J'aime piloter un projet de l'idée initiale jusqu'à la livraison. En parallèle de mon alternance, j'ai participé, comme auditeur fonctionnel, à l'audit de la plateforme Portfolia.fr et dirigé la conception de l'outil d'investigation souverain Mimirian. J'ai aussi effectué un stage de recherche en Malaisie sur la gouvernance de l'IA, conclu par une publication à la conférence ICONI 2025.`,
   title: "Ingénieur en Cybersécurité",
   location: "Paris, France",
   phone: "",
@@ -217,10 +217,9 @@ export const djagaProjectsFR: Project[] = [
   {
     id: "proj-portfolia",
     user_id: "user-djaga",
-    name: "Auditeur Fonctionnel et GRC - Projet Portfolia.fr · Janvier - Mars 2026",
-    description: `→ Coordination d'une équipe de 5 personnes pour réaliser l'audit de sécurité de la plateforme SaaS Portfolia.fr selon les référentiels ISO 27017 et OWASP ASVS.
-→ Conduite des entretiens avec la direction, vérification des preuves de conformité et consolidation des 20 vulnérabilités identifiées (dont 8 critiques).
-→ Restitution des résultats aux dirigeants en traduisant les failles techniques (absence de MFA, stockage non sécurisé des tokens JWT) en risques juridiques et financiers concrets.`,
+    name: "Auditeur Fonctionnel - Projet Portfolia.fr · Janvier - Mars 2026",
+    description: `→ Audit de la plateforme SaaS Portfolia.fr en équipe de 5 étudiants, sur 11 points de contrôle (ISO 27017 et OWASP ASVS). Mon rôle d'auditeur fonctionnel : conduire les entretiens avec le responsable de la plateforme et formuler les constats de terrain.
+→ Principaux constats : 3 vulnérabilités critiques (absence de MFA sur les accès administrateur, jetons JWT stockés dans le localStorage, absence de limitation des tentatives de connexion) et 3 élevées (pipeline CI/CD sans scan de sécurité, dépendances obsolètes, journaux non centralisés).`,
     url_demo: "https://portfolia.fr",
     url_github: null,
     url_image: null,
@@ -447,7 +446,7 @@ export const djagaConfigFR: PortfolioConfig = {
     about_headline: "Là où la sécurité technique rencontre la livraison de projet",
     hero_stats: [
       { value: "3", label: "Ans en alternance", sublabel: "Thales LAS" },
-      { value: "20", label: "Failles identifiées" }
+      { value: "11", label: "Points de contrôle audités", sublabel: "Portfolia.fr" }
     ]
   }
 };

@@ -45,38 +45,49 @@ export const djagaExperiencesFR: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `DevSecOps et pipelines de sécurité
+    description: `Sécurité de l'environnement de l'équipe
 
-- Faulty Projects : j'ai conçu un pipeline GitLab CI/CD qui teste la fiabilité des scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV). Il les lance en parallèle sur du code volontairement vulnérable, en Python et en Java, classé sur trois niveaux (clean, normal, élevé), pour repérer les faux positifs et les faux négatifs.
+- Pris en charge la sécurité de l'équipe DevOps, dont les alertes de supervision, la sécurisation des pipelines, les homologations et tout sujet qui touchait de près ou de loin à la sécurité.
 
-- Environnement isolé : les tests tournent sur un runner dédié sur Kubernetes, à l'écart du réseau interne. Je suis parti d'un modèle existant que j'ai adapté.
 
-- DefectDojo : déployé en binôme via GitLab CI/CD. Les rapports y arrivent avec le nom et la date de chaque analyse, et les équipes Cyber et DevOps y repèrent en priorité les failles critiques et élevées.
+DevSecOps et pipelines de sécurité
+
+- Conçu « Faulty Projects », un pipeline GitLab CI/CD qui vérifie la fiabilité des scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV). Il les lance en parallèle sur du code volontairement vulnérable (Python et Java), classé en trois niveaux (clean, normal, élevé), pour voir s'ils laissent passer de vraies failles ou lèvent de fausses alertes.
+
+- Mis en place un runner GitLab dédié sur Kubernetes, séparé des autres pipelines de l'équipe, pour exécuter ce code vulnérable sans risque. Je suis parti d'un modèle de runner existant que j'ai adapté.
+
+- Déployé DefectDojo en binôme via GitLab CI/CD. Chaque analyse y est enregistrée avec son nom et sa date, et les équipes Cyber et DevOps y trient les failles critiques et élevées en premier.
+
+- Automatisé l'analyse antivirus d'un dépôt Artifactory avec un pipeline GitLab qui liste et télécharge les fichiers, les scanne avec ClamAV, puis envoie le rapport dans DefectDojo.
+
+- Configuré des alertes Grafana par e-mail sur les sauvegardes Velero des clusters Kubernetes de l'équipe (contrôleur arrêté, sauvegardes en échec ou partielles), pour répondre à une exigence ISO 27001.
 
 
 Cloud et revue d'accès
 
-- Inventaire Azure à la demande : j'ai conçu un pipeline qui interroge Azure (API ARM et MS Graph) et publie un tableau de bord sur GitLab Pages. Il sert à suivre les coûts (FinOps) et à prouver quels actifs existent lors des audits de sécurité.
+- Conçu un pipeline Python lancé à la demande qui interroge Azure (API ARM et MS Graph) et publie sur GitLab Pages un inventaire consultable (ressources, utilisateurs, groupes, bases de données DBaaS, clusters et landing zones). Il sert au suivi des coûts (FinOps) et fournit les preuves d'inventaire aux audits de sécurité.
 
-- Revue des tokens GitLab : un script exporte la centaine de tokens de l'équipe vers Excel (créateur, groupe d'origine, dates de création et de péremption) pour savoir d'où ils viennent et s'ils servent encore.
+- Conçu un pipeline Python qui recense la centaine de tokens d'accès GitLab de l'équipe et les exporte vers Excel (créateur, groupe d'origine, dates de création et de péremption), pour savoir d'où ils viennent et s'ils servent encore.
 
 
 Sécurité et conformité
 
-- Gap analysis ISO 27001 (A.5 et A.8) : menée avec un ingénieur senior, avec des entretiens techniques, une échelle de maturité et la collecte de preuves d'audit.
+- Mené des analyses d'écarts ISO 27001 sur les mesures A.5 (organisationnelles) et A.8 (technologiques) avec un ingénieur senior. J'ai conduit des entretiens techniques avec les équipes, noté chaque mesure sur une échelle de maturité et collecté les preuves d'audit.
 
-- Analyse de risques : scénarios d'attaque des outils de l'équipe modélisés dans Agile Risk Manager (EBIOS RM, MITRE ATT&CK).
+- Modélisé les scénarios d'attaque contre les outils de l'équipe dans Agile Risk Manager, avec la méthode EBIOS RM et le référentiel MITRE ATT&CK pour décrire les techniques des attaquants.
 
-- Durcissement Linux : machines virtuelles sécurisées avec OpenSCAP et Ansible, selon le référentiel DISA STIG.
+- Durci des machines virtuelles Linux avec OpenSCAP. J'ai choisi un profil du référentiel DISA STIG, mesuré l'écart avec la configuration réelle, puis appliqué automatiquement les corrections avec Ansible.
 
-- Authentification : flux SSO / Active Directory représentés sur les schémas d'architecture de Confluence et SonarQube, que l'architecte a présentés à la DSI.
+- Représenté les flux d'authentification SSO / Active Directory (utilisateur, application, annuaire) sur les schémas d'architecture de Confluence et SonarQube. L'architecte s'en est servi pour faire valider les accès par la DSI.
+
+- Aidé l'équipe dans ses démarches d'homologation de sécurité.
 
 
 Gestion de projet Agile
 
-- De A à Z : Faulty Projects et l'inventaire Azure menés en autonomie, en sprints de deux semaines comme le reste de l'équipe.
+- Mené Faulty Projects et l'inventaire Azure de A à Z, de l'idée à la mise en service.
 
-- Suivi : Epics et User Stories dans Jira, documentation tenue à jour dans Confluence.`,
+- Découpé chaque projet en Epics et User Stories dans Jira, suivis au rythme des sprints de l'équipe, et tenu la documentation à jour dans Confluence.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -201,9 +212,9 @@ export const djagaProjectsFR: Project[] = [
     id: "proj-faulty-thales",
     user_id: "user-djaga",
     name: "Initiative DevSecOps - Faulty Projects (Thales) · Janvier - Août 2026",
-    description: `→ Le besoin : prouver à la division Cybersécurité que les scanners de l'équipe détectent les vraies failles sans fausses alertes.
-→ Ma réponse : un pipeline GitLab qui lance tous les scanners (Semgrep, SonarQube, Grype, DepScan, ClamAV) en parallèle sur du code Python et Java classé sur trois niveaux (clean, normal, élevé), dans un runner Kubernetes isolé.
-→ Résultat : les rapports arrivent dans DefectDojo avec le nom et la date de chaque analyse. Projet mené de A à Z en sprints de deux semaines (Jira).`,
+    description: `→ Conçu un pipeline GitLab qui lance en parallèle les scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV) sur du code Python et Java volontairement vulnérable, classé en trois niveaux (clean, normal, élevé), pour vérifier qu'ils détectent les vraies failles sans fausses alertes.
+→ Mis en place un runner Kubernetes dédié pour exécuter ce code sans risque, séparé des autres pipelines.
+→ Centralisé les rapports dans DefectDojo, avec le nom et la date de chaque analyse, à l'usage des équipes Cyber et DevOps.`,
     url_demo: null,
     url_github: null,
     url_image: null,
@@ -218,8 +229,9 @@ export const djagaProjectsFR: Project[] = [
     id: "proj-portfolia",
     user_id: "user-djaga",
     name: "Auditeur Fonctionnel - Projet Portfolia.fr · Janvier - Mars 2026",
-    description: `→ Audit de la plateforme SaaS Portfolia.fr en équipe de 5 étudiants, sur 11 points de contrôle (ISO 27017 et OWASP ASVS). Mon rôle d'auditeur fonctionnel : conduire les entretiens avec le responsable de la plateforme et formuler les constats de terrain.
-→ Principaux constats : 3 vulnérabilités critiques (absence de MFA sur les accès administrateur, jetons JWT stockés dans le localStorage, absence de limitation des tentatives de connexion) et 3 élevées (pipeline CI/CD sans scan de sécurité, dépendances obsolètes, journaux non centralisés).`,
+    description: `→ Audité la plateforme SaaS Portfolia.fr en équipe de 5 étudiants, sur 11 points de contrôle (ISO 27017 et OWASP ASVS).
+→ Mené les entretiens avec le responsable de la plateforme et formulé les constats de terrain, en tant qu'auditeur fonctionnel.
+→ Relevé en équipe 3 vulnérabilités critiques (pas de MFA sur les accès administrateur, jetons JWT dans le localStorage, pas de limitation des tentatives de connexion) et 3 élevées (pipeline CI/CD sans scan de sécurité, dépendances obsolètes, journaux non centralisés).`,
     url_demo: "https://portfolia.fr",
     url_github: null,
     url_image: null,
@@ -234,8 +246,8 @@ export const djagaProjectsFR: Project[] = [
     id: "proj-mimirian",
     user_id: "user-djaga",
     name: "Chef de Projet - Plateforme Mimirian · Octobre 2025 - Février 2026",
-    description: `→ Le besoin : centraliser les enquêtes dans un seul outil, comme alternative française à Palantir, pour garder les données sensibles à l'abri des lois extraterritoriales.
-→ Mon rôle de chef de projet : définir le besoin, préparer la stratégie de lancement et démarcher des partenaires institutionnels jusqu'à la soutenance.`,
+    description: `→ Piloté la conception de Mimirian, une plateforme qui centralise les enquêtes dans un seul outil, comme alternative française à Palantir.
+→ Défini le besoin autour de la souveraineté des données sensibles (lois extraterritoriales), préparé la stratégie de lancement et démarché des partenaires institutionnels jusqu'à la soutenance.`,
     url_demo: null,
     url_github: null,
     url_image: null,

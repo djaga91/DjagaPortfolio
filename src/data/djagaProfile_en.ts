@@ -45,38 +45,49 @@ export const djagaExperiencesEN: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `DevSecOps and security pipelines
+    description: `Securing the team's environment
 
-- Faulty Projects: I designed a GitLab CI/CD pipeline that tests how reliable the team's security scanners are (Semgrep, SonarQube, Grype, DepScan, ClamAV). It runs them in parallel on intentionally vulnerable Python and Java code sorted into three tiers (clean, standard, high) to catch false positives and false negatives.
+- Took charge of the DevOps team's security, including monitoring alerts, pipeline hardening, accreditations and any topic that touched security in any way.
 
-- Isolated environment: the tests run on a dedicated Kubernetes runner, kept away from the internal network. I started from an existing template and adapted it.
 
-- DefectDojo: co-deployed through GitLab CI/CD. Reports land there with the name and date of each scan, and the Cyber and DevOps teams use it to spot critical and high-severity issues first.
+DevSecOps and security pipelines
+
+- Designed "Faulty Projects," a GitLab CI/CD pipeline that checks how reliable the team's security scanners are (Semgrep, SonarQube, Grype, DepScan, ClamAV). It runs them in parallel on intentionally vulnerable code (Python and Java), sorted into three tiers (clean, standard, high), to see whether they miss real flaws or raise false alarms.
+
+- Set up a dedicated GitLab runner on Kubernetes, separate from the team's other pipelines, to run that vulnerable code safely. I started from an existing runner template and adapted it.
+
+- Co-deployed DefectDojo through GitLab CI/CD. Each scan is recorded with its name and date, and the Cyber and DevOps teams triage critical and high-severity findings first.
+
+- Automated antivirus scanning of an Artifactory repository with a GitLab pipeline that lists and downloads the files, scans them with ClamAV, then sends the report to DefectDojo.
+
+- Configured Grafana email alerts on the Velero backups of the team's Kubernetes clusters (controller down, failed or partial backups) to meet an ISO 27001 requirement.
 
 
 Cloud and access reviews
 
-- On-demand Azure inventory: I designed a pipeline that queries Azure (ARM and MS Graph APIs) and publishes a dashboard on GitLab Pages. It tracks costs (FinOps) and shows which assets exist during security audits.
+- Designed an on-demand Python pipeline that queries Azure (ARM and MS Graph APIs) and publishes a browsable inventory on GitLab Pages (resources, users, groups, DBaaS databases, clusters and landing zones). It tracks costs (FinOps) and supplies inventory evidence to security audits.
 
-- GitLab token review: a script exports the team's 100+ tokens to Excel (owner, origin group, creation and expiry dates) to find out where they come from and whether they are still used.
+- Designed a Python pipeline that lists the team's 100+ GitLab access tokens and exports them to Excel (owner, origin group, creation and expiry dates), to find out where they come from and whether they are still used.
 
 
 Security and compliance
 
-- ISO 27001 gap analysis (A.5 and A.8): carried out with a senior engineer, using technical interviews, a maturity scale and audit evidence collection.
+- Ran ISO 27001 gap analyses on controls A.5 (organizational) and A.8 (technological) with a senior engineer. I ran technical interviews with the teams, scored each control on a maturity scale and collected audit evidence.
 
-- Risk analysis: attack scenarios for the team's tools modeled in Agile Risk Manager (EBIOS RM, MITRE ATT&CK).
+- Modeled attack scenarios against the team's tools in Agile Risk Manager, using EBIOS RM and the MITRE ATT&CK framework to describe attacker techniques.
 
-- Linux hardening: virtual machines secured with OpenSCAP and Ansible against the DISA STIG baseline.
+- Hardened Linux virtual machines with OpenSCAP. I picked a DISA STIG profile, measured the gap with the real configuration, then applied the fixes automatically with Ansible.
 
-- Authentication: SSO / Active Directory flows drawn on the Confluence and SonarQube architecture diagrams, which the architect presented to Corporate IT.
+- Mapped SSO / Active Directory authentication flows (user, application, directory) on the Confluence and SonarQube architecture diagrams. The architect used them to get access approved by Corporate IT.
+
+- Helped the team with its security accreditation process.
 
 
 Agile project management
 
-- End to end: Faulty Projects and the Azure inventory run on my own, in two-week sprints like the rest of the team.
+- Delivered Faulty Projects and the Azure inventory end to end, from the idea to going live.
 
-- Tracking: Epics and User Stories in Jira, documentation kept up to date in Confluence.`,
+- Broke each project into Epics and User Stories in Jira, tracked at the pace of the team's sprints, and kept the documentation up to date in Confluence.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -201,9 +212,9 @@ export const djagaProjectsEN: Project[] = [
     id: "proj-faulty-thales",
     user_id: "user-djaga",
     name: "DevSecOps Initiative - Faulty Projects (Thales) · January – August 2026",
-    description: `→ The need: prove to the Cybersecurity division that the team's scanners catch real flaws without false alarms.
-→ My answer: a GitLab pipeline that runs all the scanners (Semgrep, SonarQube, Grype, DepScan, ClamAV) in parallel on Python and Java code sorted into three tiers (clean, standard, high), inside an isolated Kubernetes runner.
-→ Result: reports land in DefectDojo with the name and date of each scan. Delivered end to end in two-week sprints (Jira).`,
+    description: `→ Designed a GitLab pipeline that runs the team's security scanners (Semgrep, SonarQube, Grype, DepScan, ClamAV) in parallel on intentionally vulnerable Python and Java code sorted into three tiers (clean, standard, high), to check that they catch real flaws without false alarms.
+→ Set up a dedicated Kubernetes runner to run that code safely, separate from the other pipelines.
+→ Centralized the reports in DefectDojo, with the name and date of each scan, for the Cyber and DevOps teams.`,
     url_demo: null,
     url_github: null,
     url_image: null,
@@ -218,8 +229,9 @@ export const djagaProjectsEN: Project[] = [
     id: "proj-portfolia",
     user_id: "user-djaga",
     name: "Functional Auditor - Portfolia.fr · January – March 2026",
-    description: `→ Audited the SaaS platform Portfolia.fr in a team of five students across 11 control points (ISO 27017 and OWASP ASVS). As functional auditor, I ran the interviews with the platform owner and wrote up the field findings.
-→ Key findings: 3 critical vulnerabilities (no MFA on admin accounts, JWT stored in localStorage, no login rate limiting) and 3 high-severity ones (CI/CD pipeline without security scans, outdated dependencies, no centralized logs).`,
+    description: `→ Audited the SaaS platform Portfolia.fr in a team of five students across 11 control points (ISO 27017 and OWASP ASVS).
+→ Ran the interviews with the platform owner and wrote up the field findings, as functional auditor.
+→ Found, as a team, 3 critical vulnerabilities (no MFA on admin accounts, JWT stored in localStorage, no login rate limiting) and 3 high-severity ones (CI/CD pipeline without security scans, outdated dependencies, no centralized logs).`,
     url_demo: "https://portfolia.fr",
     url_github: null,
     url_image: null,
@@ -234,8 +246,8 @@ export const djagaProjectsEN: Project[] = [
     id: "proj-mimirian",
     user_id: "user-djaga",
     name: "Project Manager - Mimirian Platform · October 2025 – February 2026",
-    description: `→ The need: put investigations in one single tool, as a French alternative to Palantir, keeping sensitive data out of reach of extraterritorial laws.
-→ My role as project manager: defining the need, preparing the launch strategy and approaching institutional partners up to the final defense.`,
+    description: `→ Led the design of Mimirian, a platform that puts investigations in one single tool, as a French alternative to Palantir.
+→ Defined the need around the sovereignty of sensitive data (extraterritorial laws), prepared the launch strategy and approached institutional partners up to the final defense.`,
     url_demo: null,
     url_github: null,
     url_image: null,

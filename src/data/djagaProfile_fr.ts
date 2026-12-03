@@ -55,7 +55,7 @@ export const djagaExperiencesFR: Experience[] = [
 
 - Fait valider chaque projet par mon supérieur et présenté les résultats à mon tuteur, à la division Cyber et à l'équipe, avec des points d'avancement réguliers.
 
-- Expliqué les travaux liés aux normes (ISO 27001 chez Thales, audit de Portfolia.fr, projet Mimirian) pour que leur résultat soit compris et accepté.
+- Expliqué le travail réalisé sur la norme ISO 27001 (analyses d'écarts) pour que ses résultats soient compris et validés.
 
 
 Sécurité de l'environnement de l'équipe

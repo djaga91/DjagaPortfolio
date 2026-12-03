@@ -55,7 +55,7 @@ export const djagaExperiencesEN: Experience[] = [
 
 - Got each project approved by my manager and presented the results to my tutor, the Cyber division and the team, with regular progress updates.
 
-- Explained the standards-related work (ISO 27001 at Thales, the Portfolia.fr audit, the Mimirian project) so that its outcome was understood and accepted.
+- Explained the work done on the ISO 27001 standard (gap analyses) so that its results were understood and approved.
 
 
 Securing the team's environment

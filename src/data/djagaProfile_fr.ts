@@ -18,11 +18,11 @@ export const djagaUserFR: User = {
 export const djagaProfileFR: Profile = {
   id: "profile-djaga",
   user_id: "user-djaga",
-  bio: `Ingénieur en cybersécurité (Efrei Paris), je fais le lien entre les équipes techniques et les exigences de gouvernance, de risque et de conformité.
+  bio: `Ingénieur en cybersécurité diplômé de l'Efrei Paris, j'associe des compétences techniques à une approche structurée de gestion de projet.
 
-Trois ans d'alternance chez Thales LAS m'ont appris à aligner les exigences de sécurité du groupe avec les contraintes d'une équipe DevOps, des pipelines GitLab CI/CD aux analyses d'écarts ISO 27001.
+Pendant mes trois années d'alternance chez Thales LAS, j'ai intégré une équipe DevOps. J'ai pris en charge les sujets de sécurité et assuré le lien quotidien entre les développeurs, l'architecte et la division Cybersécurité, pour aligner les exigences de sécurité du groupe avec les contraintes opérationnelles de l'équipe.
 
-J'aime piloter un projet de l'idée à la livraison et traduire des failles techniques en risques sur lesquels la direction peut arbitrer, comme sur l'audit de Portfolia.fr, le projet Mimirian ou la recherche sur la gouvernance de l'IA publiée à ICONI 2025.`,
+J'aime piloter un projet de l'idée initiale jusqu'à la livraison. En parallèle de mon alternance, j'ai coordonné l'audit fonctionnel de la plateforme Portfolia.fr et dirigé la conception de l'outil d'investigation souverain Mimirian. J'ai aussi effectué un stage de recherche en Malaisie sur la gouvernance de l'IA, conclu par une publication à la conférence ICONI 2025.`,
   title: "Ingénieur en Cybersécurité",
   location: "Paris, France",
   phone: "",
@@ -45,18 +45,7 @@ export const djagaExperiencesFR: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `Sécurité, Gouvernance et Conformité (GRC)
-
-- Gap Analysis ISO 27001 (A.5 et A.8) : analyses d'écarts menées avec un ingénieur senior, avec entretiens techniques, évaluation sur échelle de maturité et collecte des preuves d'audit.
-
-- Analyse de risques EBIOS RM / MITRE ATT&CK : modélisation des scénarios d'attaque sur les outils de l'équipe dans Agile Risk Manager.
-
-- Hardening Linux automatisé : durcissement de machines virtuelles avec OpenSCAP et Ansible selon des référentiels stricts comme le DISA STIG.
-
-- Flux d'authentification SSO / Active Directory : modélisation sur les schémas d'architecture de Confluence et SonarQube pour appuyer leur validation par la DSI.
-
-
-DevSecOps et Sécurisation des Pipelines
+    description: `DevSecOps et Sécurisation des Pipelines
 
 - Faulty Projects : pipeline GitLab CI/CD de contrôle qualité qui vérifie la fiabilité des scanners de sécurité (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) et limite les faux positifs et faux négatifs.
 
@@ -69,7 +58,18 @@ Cloud, Automatisation et Revue d'accès
 
 - Inventaire Azure à la demande : pipeline Python (API Azure ARM et MS Graph) qui génère un tableau de bord GitLab Pages (ressources Cloud, coûts FinOps) et fournit les preuves d'inventaire aux audits ISO.
 
-- Revue des accès GitLab : script Python qui exporte la centaine de tokens d'accès de l'équipe vers Excel (créateur, groupe d'origine, dates de validité) pour faciliter les revues d'habilitations et supprimer les accès inutilisés.
+- Revue des accès GitLab : script Python qui exporte la centaine de tokens d'accès de l'équipe vers Excel (créateur, groupe d'origine, dates de validité) pour identifier l'origine et l'utilité de chaque token lors des revues d'habilitations.
+
+
+Sécurité, Gouvernance et Conformité (GRC)
+
+- Gap Analysis ISO 27001 (A.5 et A.8) : analyses d'écarts menées avec un ingénieur senior, avec entretiens techniques, évaluation sur échelle de maturité et collecte des preuves d'audit.
+
+- Analyse de risques EBIOS RM / MITRE ATT&CK : modélisation des scénarios d'attaque sur les outils de l'équipe dans Agile Risk Manager.
+
+- Hardening Linux automatisé : durcissement de machines virtuelles avec OpenSCAP et Ansible selon des référentiels stricts comme le DISA STIG.
+
+- Flux d'authentification SSO / Active Directory : modélisation sur les schémas d'architecture de Confluence et SonarQube pour appuyer leur validation par la DSI.
 
 
 Gestion de projet Agile
@@ -441,10 +441,10 @@ export const djagaConfigFR: PortfolioConfig = {
   ],
   metadata: { version: 1 },
   templateOverrides: {
-    hero_bio: "DevSecOps, GRC et pilotage de projet. Je traduis les risques techniques en décisions business.",
+    hero_bio: "DevSecOps, sécurité Cloud et pilotage de projet. Je sécurise les pipelines et je fais le lien entre développeurs, architectes et cybersécurité.",
     hero_badge_visible: true,
-    hero_badge_text: "Disponible pour un CDI · Conseil GRC & avant-vente",
-    about_headline: "Là où la sécurité technique rencontre la décision business",
+    hero_badge_text: "Disponible pour un CDI · DevSecOps & Sécurité Cloud",
+    about_headline: "Là où la sécurité technique rencontre la livraison de projet",
     hero_stats: [
       { value: "3", label: "Ans en alternance", sublabel: "Thales LAS" },
       { value: "20", label: "Failles identifiées" }

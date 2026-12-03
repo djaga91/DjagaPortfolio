@@ -18,11 +18,11 @@ export const djagaUserEN: User = {
 export const djagaProfileEN: Profile = {
   id: "profile-djaga",
   user_id: "user-djaga",
-  bio: `I am a cybersecurity engineer (Efrei Paris) who connects technical teams with governance, risk and compliance requirements.
+  bio: `I am a cybersecurity engineer graduated from Efrei Paris. I combine hands-on technical skills with structured project management.
 
-Three years of work-study at Thales LAS taught me to align group security requirements with the constraints of a DevOps team, from GitLab CI/CD pipelines to ISO 27001 gap analyses.
+During my three-year work-study program at Thales LAS, I joined a DevOps team. I took ownership of security topics and served as the daily link between developers, the solutions architect and the Cybersecurity Division, aligning the group's security requirements with the team's operational needs.
 
-I enjoy leading a project from idea to delivery and turning technical flaws into risks leadership can act on, as on the Portfolia.fr audit, the Mimirian project and my AI governance research published at ICONI 2025.`,
+I enjoy leading projects from the initial idea to final delivery. Alongside my work-study, I coordinated the functional audit of the Portfolia.fr platform and led the design of Mimirian, a sovereign digital investigation tool. I also completed an AI governance research internship in Malaysia, which resulted in a paper at the ICONI 2025 conference.`,
   title: "Cybersecurity Engineer",
   location: "Paris, France",
   phone: "",
@@ -45,18 +45,7 @@ export const djagaExperiencesEN: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `Governance, Risk, and Compliance (GRC)
-
-- ISO 27001 gap analysis (Annex A.5 and A.8): conducted alongside a senior engineer through technical interviews, maturity scoring and audit evidence collection.
-
-- EBIOS RM / MITRE ATT&CK risk analysis: modeled attack scenarios for the team's tools in Agile Risk Manager.
-
-- Automated Linux hardening: hardened virtual machines with OpenSCAP and Ansible against strict baselines such as DISA STIG.
-
-- SSO / Active Directory authentication flows: mapped them on the Confluence and SonarQube architecture diagrams to support security approval by Corporate IT.
-
-
-DevSecOps & Pipeline Security
+    description: `DevSecOps & Pipeline Security
 
 - Faulty Projects: a quality-assurance GitLab CI/CD pipeline that tests the reliability of security scanners (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) and limits false positives and false negatives.
 
@@ -69,7 +58,18 @@ Cloud, Automation & Access Reviews
 
 - On-demand Azure inventory: Python pipeline (Azure ARM and MS Graph APIs) that builds a GitLab Pages dashboard of cloud assets and FinOps costs, and provides inventory evidence for ISO audits.
 
-- GitLab access review: Python script that exports the team's 100+ access tokens to Excel (owner, origin group, expiration dates) to simplify access reviews and revoke unused credentials.
+- GitLab access review: Python script that exports the team's 100+ access tokens to Excel (owner, origin group, expiration dates) to trace the origin and usefulness of each token during access reviews.
+
+
+Governance, Risk, and Compliance (GRC)
+
+- ISO 27001 gap analysis (Annex A.5 and A.8): conducted alongside a senior engineer through technical interviews, maturity scoring and audit evidence collection.
+
+- EBIOS RM / MITRE ATT&CK risk analysis: modeled attack scenarios for the team's tools in Agile Risk Manager.
+
+- Automated Linux hardening: hardened virtual machines with OpenSCAP and Ansible against strict baselines such as DISA STIG.
+
+- SSO / Active Directory authentication flows: mapped them on the Confluence and SonarQube architecture diagrams to support security approval by Corporate IT.
 
 
 Agile Project Management
@@ -440,10 +440,10 @@ export const djagaConfigEN: PortfolioConfig = {
   ],
   metadata: { version: 1 },
   templateOverrides: {
-    hero_bio: "DevSecOps, GRC and project leadership. I turn technical risk into business decisions.",
+    hero_bio: "DevSecOps, cloud security and project leadership. I secure pipelines and bridge developers, architects and cybersecurity teams.",
     hero_badge_visible: true,
-    hero_badge_text: "Open to full-time roles · GRC consulting & pre-sales",
-    about_headline: "Where technical security meets business decisions",
+    hero_badge_text: "Open to full-time roles · DevSecOps & Cloud Security",
+    about_headline: "Where technical security meets project delivery",
     hero_stats: [
       { value: "3", label: "Years work-study", sublabel: "Thales LAS" },
       { value: "20", label: "Flaws found" }

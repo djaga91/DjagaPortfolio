@@ -72,7 +72,7 @@ const tname = (t: Tool, lang: Lang) => (typeof t.n === "string" ? t.n : t.n[lang
 const GEO = {
   // Une graine par thème : chaque région est la zone la plus proche de sa graine.
   site: {
-    grc: [190, 190], dev: [470, 160], cloud: [750, 200],
+    grc: [190, 235], dev: [470, 160], cloud: [750, 200],
     mgmt: [215, 440], ia: [490, 410], biz: [760, 440],
   } as Record<string, number[]>,
   lab: {
@@ -81,7 +81,7 @@ const GEO = {
   } as Record<string, number[]>,
   tint: { grc: 0, dev: 1, cloud: 2, mgmt: 2, ia: 3, biz: 0 } as Record<string, number>,
   city: {
-    gap: [195, 205, "r"], tok: [350, 160, "r"], audit: [225, 338, "r"], faulty: [560, 262, "r"],
+    gap: [195, 205, "r"], tok: [350, 160, "r"], audit: [225, 322, "r"], faulty: [560, 262, "r"],
     dojo: [290, 238, "r"], azure: [690, 312, "r"], warisan: [480, 400, "r"],
     mimirian: [600, 470, "l"], vel: [790, 455, "l"],
   } as Record<string, [number, number, Side]>,
@@ -89,9 +89,9 @@ const GEO = {
     gitlab: [470, 195, "r"], k8s: [655, 190, "r"], semgrep: [585, 222, "l"],
     sonar: [585, 243, "l"], grype: [590, 172, "l"], clam: [590, 148, "l"],
     dd: [440, 262, "l"], arm: [850, 232, "l"], graph: [850, 256, "l"],
-    py: [640, 345, "r"], finops: [770, 350, "r"], iso: [300, 285, "l"],
+    py: [740, 290, "r"], finops: [770, 350, "r"], iso: [300, 285, "l"],
     ebios: [130, 262, "r"], mitre: [130, 236, "r"],
-    oscap: [140, 152, "r"], ansible: [230, 140, "r"], asvs: [120, 385, "r"],
+    oscap: [140, 152, "r"], ansible: [230, 140, "r"], asvs: [120, 305, "r"],
     jira: [150, 440, "r"], scrum: [150, 465, "r"], confluence: [150, 415, "r"],
     iso42: [420, 448, "l"], nist: [445, 448, "r"], red: [540, 352, "l"],
     sov: [700, 505, "l"], aws: [775, 176, "r"], storm: [725, 205, "r"],

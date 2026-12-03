@@ -300,7 +300,7 @@ export const djagaSkillsEN: Skill[] = [
 
   // Systems and networks
   { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systems and networks" },
-  { id: "skill-n5", user_id: "user-djaga", name: "Networking", category: "Systems and networks" },
+  { id: "skill-n5", user_id: "user-djaga", name: "Networking (basics)", category: "Systems and networks" },
 
   // CI/CD pipelines
   { id: "skill-n6", user_id: "user-djaga", name: "GitLab CI/CD", category: "CI/CD pipelines" },
@@ -321,18 +321,18 @@ export const djagaSkillsEN: Skill[] = [
   { id: "skill-n18", user_id: "user-djaga", name: "OWASP ASVS", category: "Standards and risk analysis" },
 
   // Systems security
-  { id: "skill-n19", user_id: "user-djaga", name: "OpenSCAP hardening", category: "Systems security" },
-  { id: "skill-n20", user_id: "user-djaga", name: "DISA STIG baseline", category: "Systems security" },
+  { id: "skill-n19", user_id: "user-djaga", name: "OpenSCAP hardening (basics)", category: "Systems security" },
   { id: "skill-n21", user_id: "user-djaga", name: "Malware analysis (sandbox)", category: "Systems security" },
 
   // Scripting and automation
   { id: "skill-n22", user_id: "user-djaga", name: "Python", category: "Scripting and automation" },
   { id: "skill-n23", user_id: "user-djaga", name: "Bash", category: "Scripting and automation" },
-  { id: "skill-n24", user_id: "user-djaga", name: "Ansible", category: "Scripting and automation" },
+  { id: "skill-n24", user_id: "user-djaga", name: "Ansible (basics)", category: "Scripting and automation" },
 
   // AI
   { id: "skill-n25", user_id: "user-djaga", name: "Machine Learning", category: "AI" },
   { id: "skill-n26", user_id: "user-djaga", name: "Prompt engineering", category: "AI" },
+  { id: "skill-n91", user_id: "user-djaga", name: "Scientific research", category: "AI" },
 
   // Agile and project management
   { id: "skill-n27", user_id: "user-djaga", name: "Agile / Scrum", category: "Agile and project management" },

@@ -300,7 +300,7 @@ export const djagaSkillsFR: Skill[] = [
 
   // Systèmes et réseaux
   { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systèmes et réseaux" },
-  { id: "skill-n5", user_id: "user-djaga", name: "Réseaux", category: "Systèmes et réseaux" },
+  { id: "skill-n5", user_id: "user-djaga", name: "Réseaux (notions)", category: "Systèmes et réseaux" },
 
   // Pipelines CI/CD
   { id: "skill-n6", user_id: "user-djaga", name: "GitLab CI/CD", category: "Pipelines CI/CD" },
@@ -321,18 +321,18 @@ export const djagaSkillsFR: Skill[] = [
   { id: "skill-n18", user_id: "user-djaga", name: "OWASP ASVS", category: "Normes et analyse de risques" },
 
   // Sécurité des systèmes
-  { id: "skill-n19", user_id: "user-djaga", name: "Hardening OpenSCAP", category: "Sécurité des systèmes" },
-  { id: "skill-n20", user_id: "user-djaga", name: "Référentiel DISA STIG", category: "Sécurité des systèmes" },
+  { id: "skill-n19", user_id: "user-djaga", name: "Hardening OpenSCAP (notions)", category: "Sécurité des systèmes" },
   { id: "skill-n21", user_id: "user-djaga", name: "Analyse de malware (sandbox)", category: "Sécurité des systèmes" },
 
   // Scripts et automatisation
   { id: "skill-n22", user_id: "user-djaga", name: "Python", category: "Scripts et automatisation" },
   { id: "skill-n23", user_id: "user-djaga", name: "Bash", category: "Scripts et automatisation" },
-  { id: "skill-n24", user_id: "user-djaga", name: "Ansible", category: "Scripts et automatisation" },
+  { id: "skill-n24", user_id: "user-djaga", name: "Ansible (notions)", category: "Scripts et automatisation" },
 
   // IA
   { id: "skill-n25", user_id: "user-djaga", name: "Machine Learning", category: "IA" },
   { id: "skill-n26", user_id: "user-djaga", name: "Prompt engineering", category: "IA" },
+  { id: "skill-n91", user_id: "user-djaga", name: "Recherche scientifique", category: "IA" },
 
   // Agile et gestion de projet
   { id: "skill-n27", user_id: "user-djaga", name: "Agile / Scrum", category: "Agile et gestion de projet" },

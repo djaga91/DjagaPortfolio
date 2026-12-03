@@ -15,7 +15,7 @@ type L10n = { fr: string; en: string };
 type Side = "l" | "r";
 
 const THEMES: Record<string, L10n> = {
-  grc: { fr: "Gouvernance et conformité", en: "Governance and compliance" },
+  grc: { fr: "Sécurité et normes", en: "Security and standards" },
   dev: { fr: "DevSecOps et CI/CD", en: "DevSecOps and CI/CD" },
   cloud: { fr: "Cloud et automatisation", en: "Cloud and automation" },
   mgmt: { fr: "Pilotage et Agile", en: "Leadership and Agile" },
@@ -25,7 +25,7 @@ const THEMES: Record<string, L10n> = {
 
 const PROJECTS: Record<string, { name: L10n; themes: string[]; match?: RegExp }> = {
   tok: { name: { fr: "Tokens GitLab", en: "GitLab tokens" }, themes: ["dev", "grc"] },
-  gap: { name: { fr: "Missions GRC", en: "GRC missions" }, themes: ["grc"] },
+  gap: { name: { fr: "Gap analysis ISO 27001", en: "ISO 27001 gap analysis" }, themes: ["grc"] },
   audit: { name: { fr: "Audit Portfolia.fr", en: "Portfolia.fr audit" }, themes: ["grc", "mgmt"], match: /portfolia/i },
   faulty: { name: { fr: "Faulty Projects", en: "Faulty Projects" }, themes: ["dev", "cloud"], match: /faulty/i },
   dojo: { name: { fr: "Déploiement DefectDojo", en: "DefectDojo rollout" }, themes: ["dev"] },

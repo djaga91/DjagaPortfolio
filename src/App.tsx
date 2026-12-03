@@ -51,16 +51,16 @@ function App() {
         {/* Language Switcher - Bottom on mobile, top-right on desktop */}
         <div className="fixed bottom-4 right-4 sm:bottom-auto sm:top-4 sm:right-4 z-50 flex items-center gap-1 sm:gap-2 bg-theme-card dark:bg-[#1a1c23] border border-theme-border rounded-full p-0.5 sm:p-1 shadow-lg">
           <button 
-            onClick={() => setLang('fr')} 
+            onClick={() => setLang('fr')} aria-label="Français" 
             className={`px-2.5 sm:px-4 py-1 sm:py-1.5 text-xs sm:text-sm font-bold rounded-full transition-colors ${lang === 'fr' ? 'bg-blue-600 text-white' : 'text-theme-text-secondary hover:bg-theme-bg-secondary'}`}
           >
             FR 🇫🇷
           </button>
           <button 
-            onClick={() => setLang('en')} 
+            onClick={() => setLang('en')} aria-label="English" 
             className={`px-2.5 sm:px-4 py-1 sm:py-1.5 text-xs sm:text-sm font-bold rounded-full transition-colors ${lang === 'en' ? 'bg-blue-600 text-white' : 'text-theme-text-secondary hover:bg-theme-bg-secondary'}`}
           >
-            EN 🇬🇧
+            EN 🌐
           </button>
         </div>
 

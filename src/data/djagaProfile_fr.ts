@@ -293,13 +293,13 @@ export const djagaProjectsFR: Project[] = [
 ];
 
 export const djagaSkillsFR: Skill[] = [
-  // Cloud
-  { id: "skill-n1", user_id: "user-djaga", name: "Azure", category: "Cloud" },
-  { id: "skill-n2", user_id: "user-djaga", name: "AWS", category: "Cloud" },
+  // Cloud et conteneurs
+  { id: "skill-n1", user_id: "user-djaga", name: "Azure", category: "Cloud et conteneurs" },
+  { id: "skill-n2", user_id: "user-djaga", name: "AWS", category: "Cloud et conteneurs" },
+  { id: "skill-n4", user_id: "user-djaga", name: "Kubernetes (notions)", category: "Cloud et conteneurs" },
 
   // Systèmes et réseaux
   { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systèmes et réseaux" },
-  { id: "skill-n4", user_id: "user-djaga", name: "Kubernetes (notions)", category: "Systèmes et réseaux" },
   { id: "skill-n5", user_id: "user-djaga", name: "Réseaux", category: "Systèmes et réseaux" },
 
   // Pipelines CI/CD

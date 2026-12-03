@@ -65,7 +65,7 @@ DevSecOps and security pipelines
 
 Cloud and access reviews
 
-- Designed an on-demand GitLab CI/CD pipeline in YAML that runs Python scripts querying Azure (ARM and MS Graph APIs) and publishes a browsable inventory on GitLab Pages (resources, users, groups, DBaaS databases, clusters and landing zones). It tracks costs (FinOps) and supplies inventory evidence to security audits.
+- Designed an on-demand GitLab CI/CD pipeline in YAML that runs Python scripts querying Azure (ARM and MS Graph APIs) and publishes a browsable inventory on GitLab Pages (resources, users, groups, DBaaS databases, clusters and landing zones). I deployed the infrastructure hosting this pipeline with Terraform, and the images it uses are pulled from Artifactory. The inventory tracks costs (FinOps) and supplies inventory evidence to security audits.
 
 - Designed a GitLab CI/CD pipeline in YAML that runs a Python script listing the team's 100+ GitLab access tokens and exports them to Excel (owner, origin group, creation and expiry dates), to find out where they come from and whether they are still used.
 

@@ -296,14 +296,13 @@ export const djagaSkillsFR: Skill[] = [
   { id: "skill-n95", user_id: "user-djaga", name: "Terraform", category: "Cloud et conteneurs" },
   { id: "skill-n4", user_id: "user-djaga", name: "Kubernetes", category: "Cloud et conteneurs" },
 
-  // Systèmes et réseaux
-  { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systèmes et réseaux" },
-  { id: "skill-n100", user_id: "user-djaga", name: "Ubuntu Server", category: "Systèmes et réseaux" },
-  { id: "skill-n101", user_id: "user-djaga", name: "Debian", category: "Systèmes et réseaux" },
-  { id: "skill-n102", user_id: "user-djaga", name: "Apache", category: "Systèmes et réseaux" },
-  { id: "skill-n92", user_id: "user-djaga", name: "VMware", category: "Systèmes et réseaux" },
-  { id: "skill-n93", user_id: "user-djaga", name: "VirtualBox", category: "Systèmes et réseaux" },
-  { id: "skill-n5", user_id: "user-djaga", name: "Réseaux", category: "Systèmes et réseaux" },
+  // Systèmes et virtualisation
+  { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systèmes et virtualisation" },
+  { id: "skill-n100", user_id: "user-djaga", name: "Ubuntu Server", category: "Systèmes et virtualisation" },
+  { id: "skill-n101", user_id: "user-djaga", name: "Debian", category: "Systèmes et virtualisation" },
+  { id: "skill-n102", user_id: "user-djaga", name: "Apache", category: "Systèmes et virtualisation" },
+  { id: "skill-n92", user_id: "user-djaga", name: "VMware", category: "Systèmes et virtualisation" },
+  { id: "skill-n93", user_id: "user-djaga", name: "VirtualBox", category: "Systèmes et virtualisation" },
 
   // Pipelines CI/CD
   { id: "skill-n6", user_id: "user-djaga", name: "GitLab CI/CD", category: "Pipelines CI/CD" },

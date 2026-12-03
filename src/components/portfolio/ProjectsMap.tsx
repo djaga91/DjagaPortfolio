@@ -418,7 +418,7 @@ export const ProjectsMap: React.FC<ProjectsMapProps> = ({ isDark, lang = "fr", o
   const strong = isDark ? "text-slate-100" : "text-slate-900";
 
   return (
-    <div className="mb-12 sm:mb-20">
+    <div className="mb-12 sm:mb-20 flex flex-col">
       <style>{CSS}</style>
       <div className="text-center mb-8 sm:mb-10">
         <p className={`text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] mb-2 ${isDark ? "text-blue-400" : "text-blue-600"}`}>
@@ -434,8 +434,8 @@ export const ProjectsMap: React.FC<ProjectsMapProps> = ({ isDark, lang = "fr", o
         </p>
       </div>
 
-      {/* Mobile : liste (la carte est trop dense pour un petit écran) */}
-      <ul className="md:hidden space-y-3">
+      {/* Mobile : liste de secours sous la carte */}
+      <ul className="order-2 md:hidden space-y-3 mt-6">
         {Object.keys(PROJECTS).map((pk) => (
           <li key={pk} className={`rounded-xl border p-4 ${isDark ? "border-slate-700 bg-slate-800/40" : "border-slate-200 bg-white"}`}>
             <p className={`font-semibold ${strong}`}>{PROJECTS[pk].name[lang]}</p>
@@ -449,7 +449,10 @@ export const ProjectsMap: React.FC<ProjectsMapProps> = ({ isDark, lang = "fr", o
         ))}
       </ul>
 
-      <div className="hidden md:block">
+      <div className="order-1">
+        <p className={`md:hidden text-center text-xs mb-2 ${isDark ? "text-slate-400" : "text-slate-500"}`}>
+          {fr ? "Fais glisser la carte pour l'explorer, touche un projet pour voir ses outils." : "Drag the map to explore it, tap a project to see its tools."}
+        </p>
         <div ref={boxRef} className="pmap" style={vars}>
           <div className="pmap-inner" dangerouslySetInnerHTML={{ __html: svg }} />
         </div>

@@ -45,35 +45,18 @@ export const djagaExperiencesFR: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `Pilotage de projet et analyse du besoin
+    description: `Sécurité de l'environnement de l'équipe
 
-- Transformé des besoins exprimés simplement par l'équipe (« nous avons besoin de ça ») en solutions complètes pour Faulty Projects et l'inventaire Azure, dont j'ai mené seul le cadrage, la conception et la mise en service. Pour le recensement des tokens GitLab, j'ai défini ce qu'il fallait collecter à partir du livrable attendu (l'export Excel).
-
-- Testé et comparé plusieurs solutions possibles avant de choisir, pour limiter les risques avant la mise en production (notamment sur Faulty Projects).
-
-- Découpé chaque projet en Epics et User Stories dans Jira, suivis au rythme des sprints de l'équipe, et tenu la documentation à jour dans Confluence.
-
-- Fait valider chaque projet par mon supérieur et présenté les résultats à mon tuteur, à la division Cyber et à l'équipe, avec des points d'avancement réguliers.
-
-- Expliqué le travail réalisé sur la norme ISO 27001 (analyses d'écarts) pour que ses résultats soient compris et validés.
-
-
-Sécurité de l'environnement de l'équipe
-
-- Pris en charge la sécurité de l'équipe DevOps, dont les alertes de supervision, la sécurisation des pipelines, les homologations et tout sujet qui touchait de près ou de loin à la sécurité.
+- Assuré la sécurité de l'équipe DevOps, dont les alertes de supervision, la sécurisation des pipelines et tout sujet qui touchait de près ou de loin à la sécurité, et accompagné l'équipe lors de l'homologation de sécurité de l'environnement complet en collectant les preuves demandées et en répondant aux questions des personnes chargées de la validation.
 
 
 DevSecOps et pipelines de sécurité
 
-- Conçu « Faulty Projects », un pipeline GitLab CI/CD qui vérifie la fiabilité des scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV). Il les lance en parallèle sur du code volontairement vulnérable (Python et Java), classé en trois niveaux (clean, normal, élevé), pour voir s'ils laissent passer de vraies failles ou lèvent de fausses alertes.
-
-- Mis en place un runner GitLab dédié sur Kubernetes, séparé des autres pipelines de l'équipe, pour exécuter ce code vulnérable sans risque. J'ai déployé cette infrastructure dans Azure avec Terraform, en partant d'un modèle de runner existant que j'ai adapté, et les images nécessaires sont récupérées depuis Artifactory.
+- Conçu « Faulty Projects », un pipeline GitLab CI/CD qui vérifie la fiabilité des scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV). Il les lance en parallèle sur du code volontairement vulnérable (Python et Java), classé en trois niveaux (clean, normal, élevé), pour voir s'ils laissent passer de vraies failles ou lèvent de fausses alertes. Il s'exécute sur un runner GitLab dédié sur Kubernetes, séparé des autres pipelines de l'équipe, que j'ai déployé dans Azure avec Terraform à partir d'un modèle existant, en récupérant les images depuis Artifactory.
 
 - Déployé DefectDojo en binôme via GitLab CI/CD. Chaque analyse y est enregistrée avec son nom et sa date, et les équipes Cyber et DevOps y trient les failles critiques et élevées en premier.
 
 - Automatisé l'analyse antivirus d'un dépôt Artifactory avec un pipeline GitLab qui liste et télécharge les fichiers, les scanne avec ClamAV, puis envoie le rapport dans DefectDojo.
-
-- Configuré des alertes Grafana par e-mail sur les sauvegardes Velero des clusters Kubernetes de l'équipe (contrôleur arrêté, sauvegardes en échec ou partielles), pour répondre à une exigence ISO 27001.
 
 
 Cloud et revue d'accès
@@ -93,7 +76,16 @@ Sécurité et conformité
 
 - Représenté les flux d'authentification SSO / Active Directory (utilisateur, application, annuaire) sur les schémas d'architecture de Confluence et SonarQube. L'architecte s'en est servi pour faire valider les accès par la DSI.
 
-- Accompagné l'équipe lors de l'homologation de sécurité de l'environnement complet : collecte des preuves demandées et réponses aux questions des personnes chargées de la validation.`,
+- Configuré des alertes Grafana par e-mail sur les sauvegardes Velero des clusters Kubernetes de l'équipe (contrôleur arrêté, sauvegardes en échec ou partielles), pour répondre à une exigence ISO 27001.
+
+
+Pilotage de projet et analyse du besoin
+
+- Transformé des besoins exprimés simplement par l'équipe (« nous avons besoin de ça ») en solutions complètes pour Faulty Projects et l'inventaire Azure, dont j'ai mené seul le cadrage, la conception et la mise en service. Pour le recensement des tokens GitLab, j'ai défini ce qu'il fallait collecter à partir du livrable attendu (l'export Excel).
+
+- Testé et comparé plusieurs solutions possibles avant de choisir, pour limiter les risques avant la mise en production, puis découpé chaque projet en Epics et User Stories dans Jira, suivis au rythme des sprints de l'équipe, avec la documentation dans Confluence.
+
+- Présenté les résultats de chaque projet à mon tuteur, à la division Cyber et à l'équipe, avec des points d'avancement réguliers, et obtenu la validation de mon supérieur. J'ai notamment expliqué le travail d'analyse d'écarts ISO 27001 pour qu'il soit compris et validé.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -109,13 +101,11 @@ Sécurité et conformité
     start_date: "2025-07-01",
     end_date: "2025-10-31",
     is_current: false,
-    description: `- Cadre d'évaluation de 12 critères : co-rédaction d'un cadre théorique pour évaluer la qualité, la sécurité et la fiabilité du futur modèle de langage malaisien Al Warisan.
+    description: `- Co-rédigé un cadre théorique de 12 critères pour évaluer la qualité, la sécurité et la fiabilité du futur modèle de langage malaisien Al Warisan, organisé en quatre axes (capacités de base, sécurité et alignement, transparence, performance opérationnelle) et appuyé sur les normes ISO 42001 et NIST AI RMF.
 
-- Grille en quatre axes : capacités de base, sécurité et alignement, transparence, performance opérationnelle, appuyée sur les normes ISO 42001 et NIST AI RMF.
+- Défini en anglais, avec une équipe de chercheurs locaux, les tests de sécurité du modèle (Red Teaming, résistance aux injections de prompts, audit des API).
 
-- Tests de sécurité : Red Teaming, résistance aux injections de prompts et audit des API, définis en anglais avec une équipe de chercheurs locaux.
-
-- Publication : co-auteur dans les actes de la conférence internationale ICONI 2025 (Okinawa, Japon).`,
+- Co-signé un article dans les actes de la conférence internationale ICONI 2025 (Okinawa, Japon).`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/ukm.png",
@@ -131,7 +121,7 @@ Sécurité et conformité
     start_date: "2023-06-01",
     end_date: "2023-08-31",
     is_current: false,
-    description: `- Gestion de la boutique au quotidien : suivi du chiffre d'affaires, caisse, plannings d'équipe et stocks pour limiter les ruptures, avec surveillance de l'espace de vente.`,
+    description: `- Géré la boutique au quotidien en suivant le chiffre d'affaires, la caisse, les plannings d'équipe et les stocks pour limiter les ruptures, avec surveillance de l'espace de vente.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/pallavi.webp",
@@ -147,7 +137,7 @@ Sécurité et conformité
     start_date: "2022-06-01",
     end_date: "2022-09-30",
     is_current: false,
-    description: `- Contrôle de conformité documentaire sur plus de 1 000 dossiers d'assurance : vérification des signatures, des dates et des pièces justificatives, avec relance des clients pour régulariser les dossiers.`,
+    description: `- Contrôlé la conformité documentaire de plus de 1 000 dossiers d'assurance (signatures, dates, pièces justificatives) et relancé les clients pour régulariser les dossiers.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/mutex.jpg",
@@ -163,7 +153,7 @@ Sécurité et conformité
     start_date: "2020-06-01",
     end_date: "2021-08-31",
     is_current: false,
-    description: `- Organisation d'événements municipaux pour enfants : logistique, coordination des intervenants, respect du budget alloué et animation d'ateliers thématiques.`,
+    description: `- Organisé des événements municipaux pour enfants en assurant la logistique, la coordination des intervenants et le respect du budget alloué, et animé des ateliers thématiques.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/amandier.jpg",

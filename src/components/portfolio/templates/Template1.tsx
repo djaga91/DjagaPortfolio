@@ -209,6 +209,11 @@ function heroImageUrl(url: string | null | undefined): string | null {
   return `${API_URL}${url.startsWith("/") ? "" : "/"}${url}`;
 }
 
+const boldFirstWord = (text: string, cls: string) => {
+  const m = text.match(/^(\S+)(\s[\s\S]*)$/);
+  return m ? (<><span className={cls}>{m[1]}</span>{m[2]}</>) : text;
+};
+
 export const Template1: React.FC<Template1Props> = ({
   user,
   profile,
@@ -2223,16 +2228,7 @@ export const Template1: React.FC<Template1Props> = ({
                                         >
                                           <span className={`w-1.5 h-1.5 rounded-full mt-2 flex-shrink-0 ${isDark ? "bg-slate-500" : "bg-slate-400"}`} />
                                           <span className="leading-relaxed text-sm opacity-90">
-                                            {(cleanItem.includes(" : ") || cleanItem.includes(": ")) ? (
-                                              <>
-                                                <span className={`font-bold ${isDark ? "text-slate-300" : "text-slate-700"}`}>
-                                                  {cleanItem.split(":")[0]}:
-                                                </span>
-                                                {cleanItem.split(":").slice(1).join(":")}
-                                              </>
-                                            ) : (
-                                              cleanItem
-                                            )}
+                                            {boldFirstWord(cleanItem, `font-bold ${isDark ? "text-slate-300" : "text-slate-700"}`)}
                                           </span>
                                         </li>
                                       );
@@ -2249,16 +2245,7 @@ export const Template1: React.FC<Template1Props> = ({
                                           aria-hidden
                                         />
                                         <span className="leading-relaxed">
-                                          {(cleanItem.includes(" : ") || cleanItem.includes(": ")) ? (
-                                            <>
-                                              <span className={`font-bold ${isDark ? "text-slate-200" : "text-slate-800"}`}>
-                                                {cleanItem.split(":")[0]}:
-                                              </span>
-                                              {cleanItem.split(":").slice(1).join(":")}
-                                            </>
-                                          ) : (
-                                            cleanItem
-                                          )}
+                                          {boldFirstWord(cleanItem, `font-bold ${isDark ? "text-slate-200" : "text-slate-800"}`)}
                                         </span>
                                       </li>
                                     );

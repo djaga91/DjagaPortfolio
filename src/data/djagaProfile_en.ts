@@ -45,35 +45,18 @@ export const djagaExperiencesEN: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `Project leadership and requirements analysis
+    description: `Securing the team's environment
 
-- Turned needs the team expressed simply ("we need this") into complete solutions for Faulty Projects and the Azure inventory, which I scoped, designed and took live on my own. For the GitLab tokens review, I defined what had to be collected from the expected deliverable (the Excel export).
-
-- Tested and compared several possible solutions before choosing, to limit risk before going live (notably on Faulty Projects).
-
-- Broke each project into Epics and User Stories in Jira, tracked at the pace of the team's sprints, and kept the documentation up to date in Confluence.
-
-- Got each project approved by my manager and presented the results to my tutor, the Cyber division and the team, with regular progress updates.
-
-- Explained the work done on the ISO 27001 standard (gap analyses) so that its results were understood and approved.
-
-
-Securing the team's environment
-
-- Took charge of the DevOps team's security, including monitoring alerts, pipeline hardening, accreditations and any topic that touched security in any way.
+- Handled the security of the DevOps team, including monitoring alerts, pipeline hardening and any topic that touched on security, and supported the team through the security accreditation of its entire environment by collecting the required evidence and answering the questions of the people in charge of the approval.
 
 
 DevSecOps and security pipelines
 
-- Designed "Faulty Projects," a GitLab CI/CD pipeline that checks how reliable the team's security scanners are (Semgrep, SonarQube, Grype, DepScan, ClamAV). It runs them in parallel on intentionally vulnerable code (Python and Java), sorted into three tiers (clean, standard, high), to see whether they miss real flaws or raise false alarms.
-
-- Set up a dedicated GitLab runner on Kubernetes, separate from the team's other pipelines, to run that vulnerable code safely. I deployed this infrastructure in Azure with Terraform, starting from an existing runner template that I adapted, and the required images are pulled from Artifactory.
+- Designed "Faulty Projects," a GitLab CI/CD pipeline that checks how reliable the team's security scanners are (Semgrep, SonarQube, Grype, DepScan, ClamAV). It runs them in parallel on intentionally vulnerable code (Python and Java), sorted into three tiers (clean, standard, high), to see whether they miss real flaws or raise false alarms. It runs on a dedicated GitLab runner on Kubernetes, separate from the team's other pipelines, which I deployed in Azure with Terraform from an existing template, pulling the images from Artifactory.
 
 - Co-deployed DefectDojo through GitLab CI/CD. Each scan is recorded with its name and date, and the Cyber and DevOps teams triage critical and high-severity findings first.
 
 - Automated antivirus scanning of an Artifactory repository with a GitLab pipeline that lists and downloads the files, scans them with ClamAV, then sends the report to DefectDojo.
-
-- Configured Grafana email alerts on the Velero backups of the team's Kubernetes clusters (controller down, failed or partial backups) to meet an ISO 27001 requirement.
 
 
 Cloud and access reviews
@@ -93,7 +76,16 @@ Security and compliance
 
 - Mapped SSO / Active Directory authentication flows (user, application, directory) on the Confluence and SonarQube architecture diagrams. The architect used them to get access approved by Corporate IT.
 
-- Supported the team through the security accreditation of its entire environment, collecting the required evidence and answering the questions of the people in charge of the approval.`,
+- Configured Grafana email alerts on the Velero backups of the team's Kubernetes clusters (controller down, failed or partial backups) to meet an ISO 27001 requirement.
+
+
+Project leadership and requirements analysis
+
+- Turned needs the team expressed simply ("we need this") into complete solutions for Faulty Projects and the Azure inventory, which I scoped, designed and took live on my own. For the GitLab tokens review, I defined what had to be collected from the expected deliverable (the Excel export).
+
+- Tested and compared several possible solutions before choosing, to limit risk before going live, then broke each project into Epics and User Stories in Jira, tracked at the pace of the team's sprints, with the documentation in Confluence.
+
+- Presented the results of each project to my tutor, the Cyber division and the team, with regular progress updates, and obtained my manager's approval. I notably explained the ISO 27001 gap analysis work so that it was understood and approved.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -109,13 +101,11 @@ Security and compliance
     start_date: "2025-07-01",
     end_date: "2025-10-31",
     is_current: false,
-    description: `- 12-criterion evaluation framework: co-authored a theoretical framework to assess the quality, security and reliability of AI-Warisan, a sovereign Malay large language model.
+    description: `- Co-authored a theoretical framework of 12 criteria to assess the quality, security and reliability of the future Malaysian language model Al Warisan, organized in four dimensions (core capabilities, safety and alignment, transparency, operational performance) and based on ISO/IEC 42001 and NIST AI RMF.
 
-- Four-dimension grid: core capabilities, safety and alignment, transparency and monitoring, operational performance, based on ISO/IEC 42001 and NIST AI RMF.
+- Defined, in English and with a team of local researchers, the model's security tests (Red Teaming, prompt injection resistance, API audits).
 
-- Security testing: defined Red Teaming, prompt injection resistance and API security audits, working in English with local researchers.
-
-- Publication: co-author in the proceedings of the ICONI 2025 international conference (Okinawa, Japan).`,
+- Co-signed a paper in the proceedings of the ICONI 2025 international conference (Okinawa, Japan).`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/ukm.png",
@@ -131,7 +121,7 @@ Security and compliance
     start_date: "2023-06-01",
     end_date: "2023-08-31",
     is_current: false,
-    description: `- Daily store management: revenue tracking, cash register, staff scheduling and inventory to prevent stockouts, with active monitoring of the sales floor.`,
+    description: `- Managed the store day to day by tracking revenue, the cash register, staff schedules and inventory to prevent stockouts, while monitoring the sales floor.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/pallavi.webp",
@@ -147,7 +137,7 @@ Security and compliance
     start_date: "2022-06-01",
     end_date: "2022-09-30",
     is_current: false,
-    description: `- Documentary compliance checks on 1,000+ insurance files: verified signatures, dates and supporting records, and followed up with policyholders to resolve non-compliant files.`,
+    description: `- Checked the documentary compliance of 1,000+ insurance files (signatures, dates, supporting records) and followed up with policyholders to resolve non-compliant files.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/mutex.jpg",
@@ -163,7 +153,7 @@ Security and compliance
     start_date: "2020-06-01",
     end_date: "2021-08-31",
     is_current: false,
-    description: `- Municipal events for children: logistics, vendor coordination, allocated budget and design of educational workshops.`,
+    description: `- Organized municipal events for children by handling logistics, vendor coordination and the allocated budget, and led educational workshops.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/amandier.jpg",

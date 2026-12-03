@@ -310,6 +310,7 @@ export const djagaSkillsFR: Skill[] = [
   { id: "skill-n10", user_id: "user-djaga", name: "ISO 27001 / 27017", category: "Sécurité et Normes" },
   { id: "skill-n11", user_id: "user-djaga", name: "EBIOS RM · MITRE ATT&CK · Threat Modeling", category: "Sécurité et Normes" },
   { id: "skill-n12", user_id: "user-djaga", name: "OWASP ASVS", category: "Sécurité et Normes" },
+  { id: "skill-n90", user_id: "user-djaga", name: "Analyse de malware (sandbox)", category: "Sécurité et Normes" },
 
   // Scripts et Automatisation
   { id: "skill-n13", user_id: "user-djaga", name: "Python · Bash (scripts d'automatisation)", category: "Scripts et Automatisation" },

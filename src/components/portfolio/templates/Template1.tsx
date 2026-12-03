@@ -57,6 +57,7 @@ import { HeroEditHint } from "./HeroEditHint";
 import { ProjectImageIconEditor } from "../ProjectImageIconEditor";
 import { CVButton } from "../CVButton";
 import { ProjectsMap } from "../ProjectsMap";
+import { CareerTimeline } from "../CareerTimeline";
 import { HeroBackgroundLayer } from "../HeroBackgroundLayer";
 import * as LucideIcons from "lucide-react";
 import { API_URL } from "../../../services/api";
@@ -1096,6 +1097,7 @@ export const Template1: React.FC<Template1Props> = ({
               </a>
             )}
           </div>
+          <CareerTimeline lang={lang} isDark={isDark} onNavigate={scrollTo} />
           <div
             onClick={() => scrollTo("about")}
             className={`animate-bounce-slow mt-8 cursor-pointer ${isDark ? "text-blue-500/50" : "text-slate-400"}`}

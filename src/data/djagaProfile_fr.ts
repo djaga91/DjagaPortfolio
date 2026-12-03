@@ -296,15 +296,19 @@ export const djagaSkillsFR: Skill[] = [
   // Cloud et conteneurs
   { id: "skill-n1", user_id: "user-djaga", name: "Azure", category: "Cloud et conteneurs" },
   { id: "skill-n2", user_id: "user-djaga", name: "AWS", category: "Cloud et conteneurs" },
-  { id: "skill-n4", user_id: "user-djaga", name: "Kubernetes (notions)", category: "Cloud et conteneurs" },
+  { id: "skill-n94", user_id: "user-djaga", name: "Docker", category: "Cloud et conteneurs" },
+  { id: "skill-n95", user_id: "user-djaga", name: "Terraform", category: "Cloud et conteneurs" },
+  { id: "skill-n4", user_id: "user-djaga", name: "Kubernetes", category: "Cloud et conteneurs" },
 
   // Systèmes et réseaux
-  { id: "skill-n3", user_id: "user-djaga", name: "Linux (utilisation)", category: "Systèmes et réseaux" },
-  { id: "skill-n92", user_id: "user-djaga", name: "Machines virtuelles", category: "Systèmes et réseaux" },
-  { id: "skill-n5", user_id: "user-djaga", name: "Réseaux (notions)", category: "Systèmes et réseaux" },
+  { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systèmes et réseaux" },
+  { id: "skill-n92", user_id: "user-djaga", name: "VMware", category: "Systèmes et réseaux" },
+  { id: "skill-n93", user_id: "user-djaga", name: "VirtualBox", category: "Systèmes et réseaux" },
+  { id: "skill-n5", user_id: "user-djaga", name: "Réseaux", category: "Systèmes et réseaux" },
 
   // Pipelines CI/CD
   { id: "skill-n6", user_id: "user-djaga", name: "GitLab CI/CD", category: "Pipelines CI/CD" },
+  { id: "skill-n96", user_id: "user-djaga", name: "Artifactory", category: "Pipelines CI/CD" },
 
   // Outils de sécurité applicative
   { id: "skill-n7", user_id: "user-djaga", name: "DefectDojo", category: "Outils de sécurité applicative" },
@@ -322,13 +326,13 @@ export const djagaSkillsFR: Skill[] = [
   { id: "skill-n18", user_id: "user-djaga", name: "OWASP ASVS", category: "Normes et analyse de risques" },
 
   // Sécurité des systèmes
-  { id: "skill-n19", user_id: "user-djaga", name: "Hardening OpenSCAP (notions)", category: "Sécurité des systèmes" },
+  { id: "skill-n19", user_id: "user-djaga", name: "Hardening OpenSCAP", category: "Sécurité des systèmes" },
   { id: "skill-n21", user_id: "user-djaga", name: "Analyse de malware (sandbox)", category: "Sécurité des systèmes" },
 
   // Scripts et automatisation
   { id: "skill-n22", user_id: "user-djaga", name: "Python", category: "Scripts et automatisation" },
   { id: "skill-n23", user_id: "user-djaga", name: "Bash", category: "Scripts et automatisation" },
-  { id: "skill-n24", user_id: "user-djaga", name: "Ansible (notions)", category: "Scripts et automatisation" },
+  { id: "skill-n24", user_id: "user-djaga", name: "Ansible", category: "Scripts et automatisation" },
 
   // IA
   { id: "skill-n25", user_id: "user-djaga", name: "Machine Learning", category: "IA" },

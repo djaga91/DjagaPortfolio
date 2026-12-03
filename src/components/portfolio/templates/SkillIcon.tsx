@@ -24,6 +24,23 @@ interface SkillConfig {
 // Chaque entrée : [ [patterns à chercher dans le nom], config ]
 // ─────────────────────────────────────────────────────────────
 const SKILL_CONFIGS: Array<[string[], SkillConfig]> = [
+  // ── Logos officiels ajoutés (Simple Icons / images locales) ─
+  [["dependency scanning"], { icon: "PackageSearch", color: "#fc6d26" }],
+  [["ubuntu"],              { icon: "Terminal",   color: "#e95420", svgFile: "ubuntu.svg" }],
+  [["debian"],              { icon: "Terminal",   color: "#a81d33", svgFile: "debian.svg" }],
+  [["apache"],              { icon: "Server",     color: "#d22128", svgFile: "apache.svg" }],
+  [["vmware"],              { icon: "Monitor",    color: "#607078", svgFile: "vmware.svg" }],
+  [["virtualbox"],          { icon: "Monitor",    color: "#2f61b4", svgFile: "virtualbox.svg" }],
+  [["artifactory"],         { icon: "Package",    color: "#40be46", svgFile: "artifactory.svg" }],
+  [["burp"],                { icon: "Bug",        color: "#ff6633", svgFile: "burpsuite.svg" }],
+  [["owasp"],               { icon: "ShieldAlert",color: "#6b7280", svgFile: "owasp.svg" }],
+  [["defectdojo"],          { icon: "Bug",        color: "#ef4444", svgFile: "DefectDojo.jpg" }],
+  [["semgrep"],             { icon: "Search",     color: "#f97316", svgFile: "Semgrep.webp" }],
+  [["grype"],               { icon: "ScanLine",   color: "#ef4444", svgFile: "Grype.png" }],
+  [["ebios"],               { icon: "ClipboardList", color: "#f59e0b" }],
+  [["openscap", "hardening"], { icon: "Lock",     color: "#22c55e" }],
+  [["machine learning"],    { icon: "Brain",      color: "#a855f7" }],
+  [["recherche scientifique", "scientific research"], { icon: "FlaskConical", color: "#14b8a6" }],
   // ── SVG officiels disponibles ──────────────────────────────
   [["python"],              { icon: "Code",        color: "#3776ab", svgFile: "python.svg" }],
   [["docker"],              { icon: "Box",         color: "#0db7ed", svgFile: "docker.svg" }],

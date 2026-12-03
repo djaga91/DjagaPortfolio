@@ -1913,6 +1913,24 @@ export const Template1: React.FC<Template1Props> = ({
                   </div>
                 </RevealOnScroll>
 
+                <RevealOnScroll>
+                  <ProjectsMap
+                    isDark={isDark}
+                    lang={lang === "en" ? "en" : "fr"}
+                    onOpenProject={(re) => {
+                      const pr: any = formattedProjects.find((x: any) => re.test(`${x.title} ${x.name || ""}`));
+                      if (pr)
+                        setProjectModal({
+                          title: pr.title,
+                          category: pr.category,
+                          description: pr.description || (lang === "en" ? "No description available." : "Aucune description."),
+                          link: pr.link,
+                          github: pr.github,
+                        });
+                    }}
+                  />
+                </RevealOnScroll>
+
                 {isEditable && onItemOrderChange ? (
                   <DragAndDropList
                     items={formattedProjects}
@@ -1939,24 +1957,6 @@ export const Template1: React.FC<Template1Props> = ({
                     )}
                   </div>
                 )}
-
-                <RevealOnScroll>
-                  <ProjectsMap
-                    isDark={isDark}
-                    lang={lang === "en" ? "en" : "fr"}
-                    onOpenProject={(re) => {
-                      const pr: any = formattedProjects.find((x: any) => re.test(`${x.title} ${x.name || ""}`));
-                      if (pr)
-                        setProjectModal({
-                          title: pr.title,
-                          category: pr.category,
-                          description: pr.description || (lang === "en" ? "No description available." : "Aucune description."),
-                          link: pr.link,
-                          github: pr.github,
-                        });
-                    }}
-                  />
-                </RevealOnScroll>
               </div>
 
               {/* Modal projet : description complète + liens */}

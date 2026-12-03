@@ -82,7 +82,7 @@ const GEO = {
     py: [640, 345, "r"], finops: [770, 350, "r"], iso: [300, 285, "l"],
     ebios: [150, 258, "r"], oscap: [140, 152, "r"], asvs: [120, 385, "r"],
     jira: [400, 332, "r"], iso42: [420, 448, "l"], red: [540, 352, "l"],
-    sov: [700, 505, "l"], aws: [715, 172, "r"], storm: [725, 214, "r"], mkt: [800, 410, "l"],
+    sov: [700, 505, "l"], aws: [775, 176, "r"], storm: [725, 214, "r"], mkt: [800, 410, "l"],
   } as Record<string, [number, number, Side]>,
 };
 
@@ -404,7 +404,7 @@ export const ProjectsMap: React.FC<ProjectsMapProps> = ({ isDark, lang = "fr", o
   const strong = isDark ? "text-slate-100" : "text-slate-900";
 
   return (
-    <div className="mt-16 sm:mt-24">
+    <div className="mb-12 sm:mb-20">
       <style>{CSS}</style>
       <div className="text-center mb-8 sm:mb-10">
         <p className={`text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] mb-2 ${isDark ? "text-blue-400" : "text-blue-600"}`}>

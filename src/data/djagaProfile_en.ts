@@ -18,11 +18,11 @@ export const djagaUserEN: User = {
 export const djagaProfileEN: Profile = {
   id: "profile-djaga",
   user_id: "user-djaga",
-  bio: `I am a cybersecurity engineer graduated from Efrei Paris. I combine hands-on technical skills with structured project management.
+  bio: `I am a cybersecurity engineer (Efrei Paris) who enjoys problems where technology and organization meet: figuring out what blocks a team, then building what unblocks it.
 
-During my three-year work-study program at Thales LAS, I joined a DevOps team. I took ownership of security topics and served as the daily link between developers, the solutions architect and the Cybersecurity Division, aligning the group's security requirements with the team's operational needs.
+Over three years of work-study at Thales LAS, I took charge of the security of a DevOps team: pipelines that test security scanners, an on-demand Azure inventory, monitoring alerts, machine hardening. I was the daily link between the developers, the architect and the Cybersecurity division.
 
-I enjoy leading projects from the initial idea to final delivery. Alongside my work-study, I took part, as functional auditor, in the audit of the Portfolia.fr platform and led the design of Mimirian, a sovereign digital investigation tool. I also completed an AI governance research internship in Malaysia, which resulted in a paper at the ICONI 2025 conference.`,
+Outside the company, I took part in the audit of the Portfolia.fr platform as functional auditor, led the design of Mimirian, a French alternative to Palantir, and co-authored a paper at the ICONI 2025 conference after a research internship on AI governance in Malaysia. I am looking for a full-time role where I can keep building, securing and coordinating.`,
   title: "Cybersecurity Engineer",
   location: "Paris, France",
   phone: "",
@@ -440,9 +440,9 @@ export const djagaConfigEN: PortfolioConfig = {
   layout: [
     { id: "hero", type: "hero", visible: true, order: 0 },
     { id: "about", type: "about", visible: true, order: 1 },
-    { id: "experiences", type: "experiences", visible: true, order: 2 },
-    { id: "education", type: "education", visible: true, order: 3 },
-    { id: "projects", type: "projects", visible: true, order: 4 },
+    { id: "projects", type: "projects", visible: true, order: 2 },
+    { id: "experiences", type: "experiences", visible: true, order: 3 },
+    { id: "education", type: "education", visible: true, order: 4 },
     { id: "skills", type: "skills", visible: true, order: 5 },
     { id: "languages", type: "languages", visible: true, order: 6 },
     { id: "certifications", type: "certifications", visible: true, order: 7 },
@@ -451,10 +451,10 @@ export const djagaConfigEN: PortfolioConfig = {
   ],
   metadata: { version: 1 },
   templateOverrides: {
-    hero_bio: "DevSecOps, cloud security and project leadership. I secure pipelines and bridge developers, architects and cybersecurity teams.",
+    hero_bio: "I secure the pipelines and cloud of a DevOps team, and I run my projects from the first idea to going live.",
     hero_badge_visible: true,
-    hero_badge_text: "Open to full-time roles · DevSecOps & Cloud Security",
-    about_headline: "Where technical security meets project delivery",
+    hero_badge_text: "Open to full-time roles · Cybersecurity, Cloud & project management",
+    about_headline: "I help teams ship fast, and ship safely",
     hero_stats: [
       { value: "3", label: "Years at Thales LAS", sublabel: "Work-study" },
       { value: "1", label: "International publication", sublabel: "ICONI 2025" }

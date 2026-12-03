@@ -18,11 +18,11 @@ export const djagaUserFR: User = {
 export const djagaProfileFR: Profile = {
   id: "profile-djaga",
   user_id: "user-djaga",
-  bio: `Ingénieur en cybersécurité diplômé de l'Efrei Paris, j'associe des compétences techniques à une approche structurée de gestion de projet.
+  bio: `Ingénieur en cybersécurité (Efrei Paris), j'aime les problèmes où la technique et l'organisation se rencontrent : comprendre ce qui bloque une équipe, puis construire ce qui la débloque.
 
-Pendant mes trois années d'alternance chez Thales LAS, j'ai intégré une équipe DevOps. J'ai pris en charge les sujets de sécurité et assuré le lien quotidien entre les développeurs, l'architecte et la division Cybersécurité, pour aligner les exigences de sécurité du groupe avec les contraintes opérationnelles de l'équipe.
+Pendant trois ans d'alternance chez Thales LAS, j'ai pris en charge la sécurité d'une équipe DevOps : des pipelines qui testent les scanners de sécurité, un inventaire Azure à la demande, des alertes de supervision, le durcissement des machines. Je faisais le lien entre les développeurs, l'architecte et la division Cybersécurité.
 
-J'aime piloter un projet de l'idée initiale jusqu'à la livraison. En parallèle de mon alternance, j'ai participé, comme auditeur fonctionnel, à l'audit de la plateforme Portfolia.fr et dirigé la conception de l'outil d'investigation souverain Mimirian. J'ai aussi effectué un stage de recherche en Malaisie sur la gouvernance de l'IA, conclu par une publication à la conférence ICONI 2025.`,
+En dehors de l'entreprise, j'ai participé à l'audit de la plateforme Portfolia.fr comme auditeur fonctionnel, piloté la conception de Mimirian, une alternative française à Palantir, et co-signé une publication à la conférence ICONI 2025 après un stage de recherche en gouvernance de l'IA en Malaisie. Je cherche un CDI où continuer à construire, sécuriser et coordonner.`,
   title: "Ingénieur en Cybersécurité",
   location: "Paris, France",
   phone: "",
@@ -441,9 +441,9 @@ export const djagaConfigFR: PortfolioConfig = {
   layout: [
     { id: "hero", type: "hero", visible: true, order: 0 },
     { id: "about", type: "about", visible: true, order: 1 },
-    { id: "experiences", type: "experiences", visible: true, order: 2 },
-    { id: "education", type: "education", visible: true, order: 3 },
-    { id: "projects", type: "projects", visible: true, order: 4 },
+    { id: "projects", type: "projects", visible: true, order: 2 },
+    { id: "experiences", type: "experiences", visible: true, order: 3 },
+    { id: "education", type: "education", visible: true, order: 4 },
     { id: "skills", type: "skills", visible: true, order: 5 },
     { id: "languages", type: "languages", visible: true, order: 6 },
     { id: "certifications", type: "certifications", visible: true, order: 7 },
@@ -452,10 +452,10 @@ export const djagaConfigFR: PortfolioConfig = {
   ],
   metadata: { version: 1 },
   templateOverrides: {
-    hero_bio: "DevSecOps, sécurité Cloud et pilotage de projet. Je sécurise les pipelines et je fais le lien entre développeurs, architectes et cybersécurité.",
+    hero_bio: "Je sécurise les pipelines et le Cloud d'une équipe DevOps, et je pilote mes projets de l'idée à la mise en service.",
     hero_badge_visible: true,
-    hero_badge_text: "Disponible pour un CDI · DevSecOps & Sécurité Cloud",
-    about_headline: "Là où la sécurité technique rencontre la livraison de projet",
+    hero_badge_text: "Disponible pour un CDI · Cybersécurité, Cloud & gestion de projet",
+    about_headline: "Je fais en sorte que les équipes livrent vite, et en sécurité",
     hero_stats: [
       { value: "3", label: "Ans chez Thales LAS", sublabel: "Alternance" },
       { value: "1", label: "Publication internationale", sublabel: "ICONI 2025" }

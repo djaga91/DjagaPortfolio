@@ -315,7 +315,6 @@ export const djagaSkillsFR: Skill[] = [
 
   // Normes et analyse de risques
   { id: "skill-n13", user_id: "user-djaga", name: "ISO 27001", category: "Normes et analyse de risques" },
-  { id: "skill-n14", user_id: "user-djaga", name: "ISO 27017", category: "Normes et analyse de risques" },
   { id: "skill-n15", user_id: "user-djaga", name: "EBIOS RM", category: "Normes et analyse de risques" },
   { id: "skill-n16", user_id: "user-djaga", name: "MITRE ATT&CK", category: "Normes et analyse de risques" },
   { id: "skill-n17", user_id: "user-djaga", name: "Threat Modeling", category: "Normes et analyse de risques" },

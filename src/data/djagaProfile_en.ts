@@ -298,6 +298,9 @@ export const djagaSkillsEN: Skill[] = [
 
   // Systems and networks
   { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systems and networks" },
+  { id: "skill-n100", user_id: "user-djaga", name: "Ubuntu Server", category: "Systems and networks" },
+  { id: "skill-n101", user_id: "user-djaga", name: "Debian", category: "Systems and networks" },
+  { id: "skill-n102", user_id: "user-djaga", name: "Apache", category: "Systems and networks" },
   { id: "skill-n92", user_id: "user-djaga", name: "VMware", category: "Systems and networks" },
   { id: "skill-n93", user_id: "user-djaga", name: "VirtualBox", category: "Systems and networks" },
   { id: "skill-n5", user_id: "user-djaga", name: "Networking", category: "Systems and networks" },
@@ -313,6 +316,7 @@ export const djagaSkillsEN: Skill[] = [
   { id: "skill-n10", user_id: "user-djaga", name: "Grype", category: "Application security tools" },
   { id: "skill-n11", user_id: "user-djaga", name: "GitLab Dependency Scanning", category: "Application security tools" },
   { id: "skill-n12", user_id: "user-djaga", name: "ClamAV", category: "Application security tools" },
+  { id: "skill-n110", user_id: "user-djaga", name: "Burp Suite", category: "Application security tools" },
 
   // Standards and risk analysis
   { id: "skill-n13", user_id: "user-djaga", name: "ISO 27001", category: "Standards and risk analysis" },

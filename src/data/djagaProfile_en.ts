@@ -81,7 +81,7 @@ Security and compliance
 
 Project leadership and requirements analysis
 
-- Turned needs the team expressed simply ("we need this") into complete solutions for Faulty Projects and the Azure inventory, which I scoped, designed and took live on my own. For the GitLab tokens review, I defined what had to be collected from the expected deliverable (the Excel export).
+- Scoped, designed and took live on my own two tools meeting a need the team expressed: a test bench for the team's security scanners (Faulty Projects) and an inventory of the resources in the Microsoft Azure cloud. For the GitLab tokens review, I defined what had to be collected from the expected deliverable (the Excel export).
 
 - Tested and compared several possible solutions before choosing, to limit risk before going live, then broke each project into Epics and User Stories in Jira, tracked at the pace of the team's sprints, with the documentation in Confluence.
 

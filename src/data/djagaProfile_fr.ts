@@ -81,7 +81,7 @@ Sécurité et conformité
 
 Pilotage de projet et analyse du besoin
 
-- Transformé des besoins exprimés simplement par l'équipe (« nous avons besoin de ça ») en solutions complètes pour Faulty Projects et l'inventaire Azure, dont j'ai mené seul le cadrage, la conception et la mise en service. Pour le recensement des tokens GitLab, j'ai défini ce qu'il fallait collecter à partir du livrable attendu (l'export Excel).
+- Cadré, conçu et mis en service seul deux outils répondant à un besoin exprimé par l'équipe : un banc d'essai des scanners de sécurité (Faulty Projects) et un inventaire des ressources du cloud Microsoft Azure. Pour le recensement des tokens GitLab, j'ai défini ce qu'il fallait collecter à partir du livrable attendu (l'export Excel).
 
 - Testé et comparé plusieurs solutions possibles avant de choisir, pour limiter les risques avant la mise en production, puis découpé chaque projet en Epics et User Stories dans Jira, suivis au rythme des sprints de l'équipe, avec la documentation dans Confluence.
 

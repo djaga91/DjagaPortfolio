@@ -45,7 +45,20 @@ export const djagaExperiencesEN: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `Securing the team's environment
+    description: `Project leadership and requirements analysis
+
+- Turned needs the team expressed simply ("we need this") into complete solutions for Faulty Projects and the Azure inventory. I ran scoping, design and go-live on my own.
+
+- Tested and compared several possible solutions before choosing, to limit risk before going live (notably on Faulty Projects).
+
+- Broke each project into Epics and User Stories in Jira, tracked at the pace of the team's sprints, and kept the documentation up to date in Confluence.
+
+- Got each project approved by my manager and presented the results to my tutor, the Cyber division and the team, with regular progress updates.
+
+- Explained the standards-related work (ISO 27001 at Thales, the Portfolia.fr audit, the Mimirian project) so that its outcome was understood and accepted.
+
+
+Securing the team's environment
 
 - Took charge of the DevOps team's security, including monitoring alerts, pipeline hardening, accreditations and any topic that touched security in any way.
 
@@ -80,14 +93,7 @@ Security and compliance
 
 - Mapped SSO / Active Directory authentication flows (user, application, directory) on the Confluence and SonarQube architecture diagrams. The architect used them to get access approved by Corporate IT.
 
-- Supported the team through the security accreditation of its entire environment, collecting the required evidence and answering the questions of the people in charge of the approval.
-
-
-Agile project management
-
-- Delivered Faulty Projects and the Azure inventory end to end, from the idea to going live.
-
-- Broke each project into Epics and User Stories in Jira, tracked at the pace of the team's sprints, and kept the documentation up to date in Confluence.`,
+- Supported the team through the security accreditation of its entire environment, collecting the required evidence and answering the questions of the people in charge of the approval.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -471,8 +477,8 @@ export const djagaConfigEN: PortfolioConfig = {
   templateOverrides: {
     hero_bio: "I lead technical projects from scoping to go-live, with a solid foundation in cloud and security.",
     hero_badge_visible: true,
-    hero_badge_text: "Open to full-time roles · Cybersecurity, Cloud & project management",
-    about_headline: "I help teams ship fast, and ship safely",
+    hero_badge_text: "Open to full-time roles · Business Analyst, technical projects & Cloud",
+    about_headline: "I turn a need into a technical solution that is tested and delivered",
     hero_stats: [
       { value: "3", label: "Years at Thales LAS", sublabel: "Work-study" },
       { value: "1", label: "International publication", sublabel: "ICONI 2025" }

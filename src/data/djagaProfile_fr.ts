@@ -45,7 +45,20 @@ export const djagaExperiencesFR: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `Sécurité de l'environnement de l'équipe
+    description: `Pilotage de projet et analyse du besoin
+
+- Transformé des besoins exprimés simplement par l'équipe (« nous avons besoin de ça ») en solutions complètes pour Faulty Projects et l'inventaire Azure. J'ai mené seul le cadrage, la conception et la mise en service.
+
+- Testé et comparé plusieurs solutions possibles avant de choisir, pour limiter les risques avant la mise en production (notamment sur Faulty Projects).
+
+- Découpé chaque projet en Epics et User Stories dans Jira, suivis au rythme des sprints de l'équipe, et tenu la documentation à jour dans Confluence.
+
+- Fait valider chaque projet par mon supérieur et présenté les résultats à mon tuteur, à la division Cyber et à l'équipe, avec des points d'avancement réguliers.
+
+- Expliqué les travaux liés aux normes (ISO 27001 chez Thales, audit de Portfolia.fr, projet Mimirian) pour que leur résultat soit compris et accepté.
+
+
+Sécurité de l'environnement de l'équipe
 
 - Pris en charge la sécurité de l'équipe DevOps, dont les alertes de supervision, la sécurisation des pipelines, les homologations et tout sujet qui touchait de près ou de loin à la sécurité.
 
@@ -80,14 +93,7 @@ Sécurité et conformité
 
 - Représenté les flux d'authentification SSO / Active Directory (utilisateur, application, annuaire) sur les schémas d'architecture de Confluence et SonarQube. L'architecte s'en est servi pour faire valider les accès par la DSI.
 
-- Accompagné l'équipe lors de l'homologation de sécurité de l'environnement complet : collecte des preuves demandées et réponses aux questions des personnes chargées de la validation.
-
-
-Gestion de projet Agile
-
-- Mené Faulty Projects et l'inventaire Azure de A à Z, de l'idée à la mise en service.
-
-- Découpé chaque projet en Epics et User Stories dans Jira, suivis au rythme des sprints de l'équipe, et tenu la documentation à jour dans Confluence.`,
+- Accompagné l'équipe lors de l'homologation de sécurité de l'environnement complet : collecte des preuves demandées et réponses aux questions des personnes chargées de la validation.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -472,8 +478,8 @@ export const djagaConfigFR: PortfolioConfig = {
   templateOverrides: {
     hero_bio: "Je pilote des projets techniques du cadrage à la mise en service, avec une base solide en cloud et en sécurité.",
     hero_badge_visible: true,
-    hero_badge_text: "Disponible pour un CDI · Cybersécurité, Cloud & gestion de projet",
-    about_headline: "Je fais en sorte que les équipes livrent vite, et en sécurité",
+    hero_badge_text: "Disponible pour un CDI · Business Analyst, projet technique & Cloud",
+    about_headline: "Je transforme un besoin en solution technique, testée et livrée",
     hero_stats: [
       { value: "3", label: "Ans chez Thales LAS", sublabel: "Alternance" },
       { value: "1", label: "Publication internationale", sublabel: "ICONI 2025" }

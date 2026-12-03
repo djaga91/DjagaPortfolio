@@ -293,38 +293,57 @@ export const djagaProjectsFR: Project[] = [
 ];
 
 export const djagaSkillsFR: Skill[] = [
-  // Cloud et Systèmes
-  { id: "skill-n1", user_id: "user-djaga", name: "Azure", category: "Cloud et Systèmes" },
-  { id: "skill-n2", user_id: "user-djaga", name: "AWS", category: "Cloud et Systèmes" },
-  { id: "skill-n3", user_id: "user-djaga", name: "Linux (administration, hardening OpenSCAP)", category: "Cloud et Systèmes" },
-  { id: "skill-n4", user_id: "user-djaga", name: "Kubernetes (notions)", category: "Cloud et Systèmes" },
-  { id: "skill-n5", user_id: "user-djaga", name: "Réseaux", category: "Cloud et Systèmes" },
+  // Cloud
+  { id: "skill-n1", user_id: "user-djaga", name: "Azure", category: "Cloud" },
+  { id: "skill-n2", user_id: "user-djaga", name: "AWS", category: "Cloud" },
 
-  // Pipelines et Outils de sécurité
-  { id: "skill-n6", user_id: "user-djaga", name: "GitLab CI/CD", category: "Pipelines et Outils de sécurité" },
-  { id: "skill-n7", user_id: "user-djaga", name: "DefectDojo", category: "Pipelines et Outils de sécurité" },
-  { id: "skill-n8", user_id: "user-djaga", name: "Semgrep · SonarQube", category: "Pipelines et Outils de sécurité" },
-  { id: "skill-n9", user_id: "user-djaga", name: "Grype · GitLab DepScan · ClamAV", category: "Pipelines et Outils de sécurité" },
+  // Systèmes et réseaux
+  { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systèmes et réseaux" },
+  { id: "skill-n4", user_id: "user-djaga", name: "Kubernetes (notions)", category: "Systèmes et réseaux" },
+  { id: "skill-n5", user_id: "user-djaga", name: "Réseaux", category: "Systèmes et réseaux" },
 
-  // Sécurité et Normes
-  { id: "skill-n10", user_id: "user-djaga", name: "ISO 27001 / 27017", category: "Sécurité et Normes" },
-  { id: "skill-n11", user_id: "user-djaga", name: "EBIOS RM · MITRE ATT&CK · Threat Modeling", category: "Sécurité et Normes" },
-  { id: "skill-n12", user_id: "user-djaga", name: "OWASP ASVS", category: "Sécurité et Normes" },
-  { id: "skill-n90", user_id: "user-djaga", name: "Analyse de malware (sandbox)", category: "Sécurité et Normes" },
+  // Pipelines CI/CD
+  { id: "skill-n6", user_id: "user-djaga", name: "GitLab CI/CD", category: "Pipelines CI/CD" },
 
-  // Scripts et Automatisation
-  { id: "skill-n13", user_id: "user-djaga", name: "Python · Bash (scripts d'automatisation)", category: "Scripts et Automatisation" },
-  { id: "skill-n14", user_id: "user-djaga", name: "IA appliquée (ML, prompt engineering)", category: "Scripts et Automatisation" },
+  // Outils de sécurité applicative
+  { id: "skill-n7", user_id: "user-djaga", name: "DefectDojo", category: "Outils de sécurité applicative" },
+  { id: "skill-n8", user_id: "user-djaga", name: "SonarQube", category: "Outils de sécurité applicative" },
+  { id: "skill-n9", user_id: "user-djaga", name: "Semgrep", category: "Outils de sécurité applicative" },
+  { id: "skill-n10", user_id: "user-djaga", name: "Grype", category: "Outils de sécurité applicative" },
+  { id: "skill-n11", user_id: "user-djaga", name: "GitLab Dependency Scanning", category: "Outils de sécurité applicative" },
+  { id: "skill-n12", user_id: "user-djaga", name: "ClamAV", category: "Outils de sécurité applicative" },
 
-  // Agile et Gestion de projet
-  { id: "skill-n15", user_id: "user-djaga", name: "Agile / Scrum", category: "Agile et Gestion de projet" },
-  { id: "skill-n16", user_id: "user-djaga", name: "Jira (Epics et User Stories)", category: "Agile et Gestion de projet" },
-  { id: "skill-n17", user_id: "user-djaga", name: "Confluence (documentation)", category: "Agile et Gestion de projet" },
+  // Normes et analyse de risques
+  { id: "skill-n13", user_id: "user-djaga", name: "ISO 27001", category: "Normes et analyse de risques" },
+  { id: "skill-n14", user_id: "user-djaga", name: "ISO 27017", category: "Normes et analyse de risques" },
+  { id: "skill-n15", user_id: "user-djaga", name: "EBIOS RM", category: "Normes et analyse de risques" },
+  { id: "skill-n16", user_id: "user-djaga", name: "MITRE ATT&CK", category: "Normes et analyse de risques" },
+  { id: "skill-n17", user_id: "user-djaga", name: "Threat Modeling", category: "Normes et analyse de risques" },
+  { id: "skill-n18", user_id: "user-djaga", name: "OWASP ASVS", category: "Normes et analyse de risques" },
 
-  // Soft Skills
-  { id: "skill-n18", user_id: "user-djaga", name: "Vulgarisation technique", category: "Soft Skills" },
-  { id: "skill-n19", user_id: "user-djaga", name: "Coordination d'équipe", category: "Soft Skills" },
-  { id: "skill-n20", user_id: "user-djaga", name: "Adaptabilité interculturelle", category: "Soft Skills" },
+  // Sécurité des systèmes
+  { id: "skill-n19", user_id: "user-djaga", name: "Hardening OpenSCAP", category: "Sécurité des systèmes" },
+  { id: "skill-n20", user_id: "user-djaga", name: "Référentiel DISA STIG", category: "Sécurité des systèmes" },
+  { id: "skill-n21", user_id: "user-djaga", name: "Analyse de malware (sandbox)", category: "Sécurité des systèmes" },
+
+  // Scripts et automatisation
+  { id: "skill-n22", user_id: "user-djaga", name: "Python", category: "Scripts et automatisation" },
+  { id: "skill-n23", user_id: "user-djaga", name: "Bash", category: "Scripts et automatisation" },
+  { id: "skill-n24", user_id: "user-djaga", name: "Ansible", category: "Scripts et automatisation" },
+
+  // IA
+  { id: "skill-n25", user_id: "user-djaga", name: "Machine Learning", category: "IA" },
+  { id: "skill-n26", user_id: "user-djaga", name: "Prompt engineering", category: "IA" },
+
+  // Agile et gestion de projet
+  { id: "skill-n27", user_id: "user-djaga", name: "Agile / Scrum", category: "Agile et gestion de projet" },
+  { id: "skill-n28", user_id: "user-djaga", name: "Jira", category: "Agile et gestion de projet" },
+  { id: "skill-n29", user_id: "user-djaga", name: "Confluence", category: "Agile et gestion de projet" },
+
+  // Soft skills
+  { id: "skill-n30", user_id: "user-djaga", name: "Vulgarisation technique", category: "Soft skills" },
+  { id: "skill-n31", user_id: "user-djaga", name: "Coordination d'équipe", category: "Soft skills" },
+  { id: "skill-n32", user_id: "user-djaga", name: "Adaptabilité interculturelle", category: "Soft skills" },
 ];
 
 

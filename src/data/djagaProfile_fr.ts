@@ -266,7 +266,7 @@ export const djagaProjectsFR: Project[] = [
     id: "proj-entrepreneuriat",
     user_id: "user-djaga",
     name: "Entrepreneuriat & Commerce Digital · 2019 & 2022",
-    description: `→ Création et gestion autonome de deux activités commerciales : une boutique de bijoux en ligne (500 € de chiffre d'affaires) et le service de restauration à la demande Vel Express (1 000 € de chiffre d'affaires).
+    description: `→ Création et gestion autonome de deux activités commerciales : une boutique de bijoux en ligne et le service de restauration à la demande Vel Express (environ 850 € de chiffre d'affaires cumulé).
 → Ce que j'en retiens : suivre un budget, gérer approvisionnements et logistique, tenir la relation client.`,
     url_demo: "/docs/projects/menu-vel-express.pdf",
     url_github: null,

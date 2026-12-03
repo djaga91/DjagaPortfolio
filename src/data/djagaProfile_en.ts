@@ -266,7 +266,7 @@ export const djagaProjectsEN: Project[] = [
     id: "proj-entrepreneuriat",
     user_id: "user-djaga",
     name: "Entrepreneurship & Digital Commerce · 2019 & 2022",
-    description: `→ Created and independently ran two businesses: an online jewelry store (€500 in revenue) and the on-demand catering service Vel Express (€1,000 in revenue).
+    description: `→ Created and independently ran two businesses: an online jewelry store and the on-demand catering service Vel Express (about €850 in combined revenue).
 → What I took from it: tracking a budget, managing supply and logistics, owning the customer relationship.`,
     url_demo: "/docs/projects/menu-vel-express.pdf",
     url_github: null,

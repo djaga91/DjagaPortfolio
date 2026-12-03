@@ -468,7 +468,7 @@ export const djagaConfigFR: PortfolioConfig = {
   templateOverrides: {
     hero_bio: "Je pilote des projets techniques du cadrage à la mise en service, avec une base solide en cloud et en sécurité.",
     hero_badge_visible: true,
-    hero_badge_text: "Disponible pour un CDI · Business Analyst, projet technique & Cloud",
+    hero_badge_text: "Disponible pour un CDI · Business Analyst, Sécurité, Cloud & gestion de projet",
     about_headline: "Je transforme un besoin en solution technique, testée et livrée",
     hero_stats: [
       { value: "3", label: "Ans chez Thales LAS", sublabel: "Alternance" },

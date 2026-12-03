@@ -299,7 +299,8 @@ export const djagaSkillsFR: Skill[] = [
   { id: "skill-n4", user_id: "user-djaga", name: "Kubernetes (notions)", category: "Cloud et conteneurs" },
 
   // Systèmes et réseaux
-  { id: "skill-n3", user_id: "user-djaga", name: "Linux", category: "Systèmes et réseaux" },
+  { id: "skill-n3", user_id: "user-djaga", name: "Linux (utilisation)", category: "Systèmes et réseaux" },
+  { id: "skill-n92", user_id: "user-djaga", name: "Machines virtuelles", category: "Systèmes et réseaux" },
   { id: "skill-n5", user_id: "user-djaga", name: "Réseaux (notions)", category: "Systèmes et réseaux" },
 
   // Pipelines CI/CD

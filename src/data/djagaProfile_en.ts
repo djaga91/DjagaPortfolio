@@ -80,7 +80,7 @@ Security and compliance
 
 - Mapped SSO / Active Directory authentication flows (user, application, directory) on the Confluence and SonarQube architecture diagrams. The architect used them to get access approved by Corporate IT.
 
-- Helped the team with its security accreditation process.
+- Supported the team through the security accreditation of its entire environment, collecting the required evidence and answering the questions of the people in charge of the approval.
 
 
 Agile project management

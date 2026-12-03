@@ -80,7 +80,7 @@ Sécurité et conformité
 
 - Représenté les flux d'authentification SSO / Active Directory (utilisateur, application, annuaire) sur les schémas d'architecture de Confluence et SonarQube. L'architecte s'en est servi pour faire valider les accès par la DSI.
 
-- Aidé l'équipe dans ses démarches d'homologation de sécurité.
+- Accompagné l'équipe lors de l'homologation de sécurité de l'environnement complet : collecte des preuves demandées et réponses aux questions des personnes chargées de la validation.
 
 
 Gestion de projet Agile

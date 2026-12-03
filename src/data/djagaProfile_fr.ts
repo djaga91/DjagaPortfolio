@@ -45,38 +45,38 @@ export const djagaExperiencesFR: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `DevSecOps et Sécurisation des Pipelines
+    description: `DevSecOps et pipelines de sécurité
 
-- Faulty Projects : pipeline GitLab CI/CD de contrôle qualité qui vérifie la fiabilité des scanners de sécurité (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) et limite les faux positifs et faux négatifs.
+- Faulty Projects : j'ai conçu un pipeline GitLab CI/CD qui teste la fiabilité des scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV). Il les lance en parallèle sur du code volontairement vulnérable, en Python et en Java, classé sur trois niveaux (clean, normal, élevé), pour repérer les faux positifs et les faux négatifs.
 
-- Secure Runner isolé sur Kubernetes : exécution sans risque de code vulnérable (Python et Java) classé sur trois niveaux de gravité (clean, normal, élevé), avec envoi des rapports vers DefectDojo.
+- Environnement isolé : les tests tournent sur un runner dédié sur Kubernetes, à l'écart du réseau interne. Je suis parti d'un modèle existant que j'ai adapté.
 
-- DefectDojo : déploiement en binôme via GitLab CI/CD pour centraliser les alertes de sécurité et aider les équipes DevOps et Cyber à prioriser les failles critiques et élevées.
-
-
-Cloud, Automatisation et Revue d'accès
-
-- Inventaire Azure à la demande : pipeline Python (API Azure ARM et MS Graph) qui génère un tableau de bord GitLab Pages (ressources Cloud, coûts FinOps) et fournit les preuves d'inventaire aux audits ISO.
-
-- Revue des accès GitLab : script Python qui exporte la centaine de tokens d'accès de l'équipe vers Excel (créateur, groupe d'origine, dates de validité) pour identifier l'origine et l'utilité de chaque token lors des revues d'habilitations.
+- DefectDojo : déployé en binôme via GitLab CI/CD. Les rapports y arrivent avec le nom et la date de chaque analyse, et les équipes Cyber et DevOps y repèrent en priorité les failles critiques et élevées.
 
 
-Sécurité, Gouvernance et Conformité (GRC)
+Cloud et revue d'accès
 
-- Gap Analysis ISO 27001 (A.5 et A.8) : analyses d'écarts menées avec un ingénieur senior, avec entretiens techniques, évaluation sur échelle de maturité et collecte des preuves d'audit.
+- Inventaire Azure à la demande : j'ai conçu un pipeline qui interroge Azure (API ARM et MS Graph) et publie un tableau de bord sur GitLab Pages. Il sert à suivre les coûts (FinOps) et à prouver quels actifs existent lors des audits de sécurité.
 
-- Analyse de risques EBIOS RM / MITRE ATT&CK : modélisation des scénarios d'attaque sur les outils de l'équipe dans Agile Risk Manager.
+- Revue des tokens GitLab : un script exporte la centaine de tokens de l'équipe vers Excel (créateur, groupe d'origine, dates de création et de péremption) pour savoir d'où ils viennent et s'ils servent encore.
 
-- Hardening Linux automatisé : durcissement de machines virtuelles avec OpenSCAP et Ansible selon des référentiels stricts comme le DISA STIG.
 
-- Flux d'authentification SSO / Active Directory : modélisation sur les schémas d'architecture de Confluence et SonarQube pour appuyer leur validation par la DSI.
+Sécurité et conformité
+
+- Gap analysis ISO 27001 (A.5 et A.8) : menée avec un ingénieur senior, avec des entretiens techniques, une échelle de maturité et la collecte de preuves d'audit.
+
+- Analyse de risques : scénarios d'attaque des outils de l'équipe modélisés dans Agile Risk Manager (EBIOS RM, MITRE ATT&CK).
+
+- Durcissement Linux : machines virtuelles sécurisées avec OpenSCAP et Ansible, selon le référentiel DISA STIG.
+
+- Authentification : flux SSO / Active Directory représentés sur les schémas d'architecture de Confluence et SonarQube, que l'architecte a présentés à la DSI.
 
 
 Gestion de projet Agile
 
-- Pilotage de bout en bout : Faulty Projects et inventaire Azure menés en sprints de deux semaines, selon le rythme Agile de l'équipe.
+- De A à Z : Faulty Projects et l'inventaire Azure menés en autonomie, en sprints de deux semaines comme le reste de l'équipe.
 
-- Documentation : Epics et User Stories rédigés sur Jira, documentation technique tenue à jour sur Confluence.`,
+- Suivi : Epics et User Stories dans Jira, documentation tenue à jour dans Confluence.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -201,9 +201,9 @@ export const djagaProjectsFR: Project[] = [
     id: "proj-faulty-thales",
     user_id: "user-djaga",
     name: "Initiative DevSecOps - Faulty Projects (Thales) · Janvier - Août 2026",
-    description: `→ Pilotage de bout en bout en méthode Agile (Jira, sprints de 2 semaines) d'un pipeline de test conçu pour valider la fiabilité des scanners de sécurité de l'équipe.
-→ Isolation des analyses dans un Secure Runner dédié sur Kubernetes pour tester du code Python et Java classé sur trois niveaux de vulnérabilité (clean, normal, élevé).
-→ Exécution simultanée des scanners (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) avec centralisation des rapports sur DefectDojo afin d'éviter les faux positifs et les faux négatifs.`,
+    description: `→ Le besoin : prouver à la division Cybersécurité que les scanners de l'équipe détectent les vraies failles sans fausses alertes.
+→ Ma réponse : un pipeline GitLab qui lance tous les scanners (Semgrep, SonarQube, Grype, DepScan, ClamAV) en parallèle sur du code Python et Java classé sur trois niveaux (clean, normal, élevé), dans un runner Kubernetes isolé.
+→ Résultat : les rapports arrivent dans DefectDojo avec le nom et la date de chaque analyse. Projet mené de A à Z en sprints de deux semaines (Jira).`,
     url_demo: null,
     url_github: null,
     url_image: null,
@@ -234,8 +234,8 @@ export const djagaProjectsFR: Project[] = [
     id: "proj-mimirian",
     user_id: "user-djaga",
     name: "Chef de Projet - Plateforme Mimirian · Octobre 2025 - Février 2026",
-    description: `→ Pilotage de la conception de Mimirian, une plateforme destinée à centraliser les données des services d'enquête comme alternative française à Palantir.
-→ Définition du besoin produit autour des enjeux de souveraineté numérique (protection des données sensibles face aux lois extraterritoriales), stratégie de lancement et recherche de partenaires.`,
+    description: `→ Le besoin : centraliser les enquêtes dans un seul outil, comme alternative française à Palantir, pour garder les données sensibles à l'abri des lois extraterritoriales.
+→ Mon rôle de chef de projet : définir le besoin, préparer la stratégie de lancement et démarcher des partenaires institutionnels jusqu'à la soutenance.`,
     url_demo: null,
     url_github: null,
     url_image: null,

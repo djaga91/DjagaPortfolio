@@ -45,38 +45,38 @@ export const djagaExperiencesEN: Experience[] = [
     start_date: "2023-09-01",
     end_date: "2026-09-01",
     is_current: false,
-    description: `DevSecOps & Pipeline Security
+    description: `DevSecOps and security pipelines
 
-- Faulty Projects: a quality-assurance GitLab CI/CD pipeline that tests the reliability of security scanners (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) and limits false positives and false negatives.
+- Faulty Projects: I designed a GitLab CI/CD pipeline that tests how reliable the team's security scanners are (Semgrep, SonarQube, Grype, DepScan, ClamAV). It runs them in parallel on intentionally vulnerable Python and Java code sorted into three tiers (clean, standard, high) to catch false positives and false negatives.
 
-- Isolated Secure Runner on Kubernetes: safely runs intentionally vulnerable Python and Java code across three severity tiers (clean, standard, high) and forwards results to DefectDojo.
+- Isolated environment: the tests run on a dedicated Kubernetes runner, kept away from the internal network. I started from an existing template and adapted it.
 
-- DefectDojo: co-deployed via GitLab CI/CD to centralize security alerts and help DevOps and InfoSec teams prioritize critical and high-severity vulnerabilities.
-
-
-Cloud, Automation & Access Reviews
-
-- On-demand Azure inventory: Python pipeline (Azure ARM and MS Graph APIs) that builds a GitLab Pages dashboard of cloud assets and FinOps costs, and provides inventory evidence for ISO audits.
-
-- GitLab access review: Python script that exports the team's 100+ access tokens to Excel (owner, origin group, expiration dates) to trace the origin and usefulness of each token during access reviews.
+- DefectDojo: co-deployed through GitLab CI/CD. Reports land there with the name and date of each scan, and the Cyber and DevOps teams use it to spot critical and high-severity issues first.
 
 
-Governance, Risk, and Compliance (GRC)
+Cloud and access reviews
 
-- ISO 27001 gap analysis (Annex A.5 and A.8): conducted alongside a senior engineer through technical interviews, maturity scoring and audit evidence collection.
+- On-demand Azure inventory: I designed a pipeline that queries Azure (ARM and MS Graph APIs) and publishes a dashboard on GitLab Pages. It tracks costs (FinOps) and shows which assets exist during security audits.
 
-- EBIOS RM / MITRE ATT&CK risk analysis: modeled attack scenarios for the team's tools in Agile Risk Manager.
-
-- Automated Linux hardening: hardened virtual machines with OpenSCAP and Ansible against strict baselines such as DISA STIG.
-
-- SSO / Active Directory authentication flows: mapped them on the Confluence and SonarQube architecture diagrams to support security approval by Corporate IT.
+- GitLab token review: a script exports the team's 100+ tokens to Excel (owner, origin group, creation and expiry dates) to find out where they come from and whether they are still used.
 
 
-Agile Project Management
+Security and compliance
 
-- End-to-end delivery: Faulty Projects and the Azure inventory run in the team's two-week Scrum sprints.
+- ISO 27001 gap analysis (A.5 and A.8): carried out with a senior engineer, using technical interviews, a maturity scale and audit evidence collection.
 
-- Documentation: Epics and User Stories written in Jira, technical documentation kept up to date in Confluence.`,
+- Risk analysis: attack scenarios for the team's tools modeled in Agile Risk Manager (EBIOS RM, MITRE ATT&CK).
+
+- Linux hardening: virtual machines secured with OpenSCAP and Ansible against the DISA STIG baseline.
+
+- Authentication: SSO / Active Directory flows drawn on the Confluence and SonarQube architecture diagrams, which the architect presented to Corporate IT.
+
+
+Agile project management
+
+- End to end: Faulty Projects and the Azure inventory run on my own, in two-week sprints like the rest of the team.
+
+- Tracking: Epics and User Stories in Jira, documentation kept up to date in Confluence.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -201,9 +201,9 @@ export const djagaProjectsEN: Project[] = [
     id: "proj-faulty-thales",
     user_id: "user-djaga",
     name: "DevSecOps Initiative - Faulty Projects (Thales) · January – August 2026",
-    description: `→ Led an Agile test pipeline (Jira, two-week sprints) from end to end to verify the accuracy of the team's security scanners.
-→ Isolated test runs inside a dedicated Kubernetes Secure Runner to evaluate Python and Java code across three vulnerability tiers (clean, standard, high).
-→ Triggered parallel scans (Semgrep, SonarQube, Grype, GitLab DepScan, ClamAV) and centralized results in DefectDojo to eliminate false positives and false negatives.`,
+    description: `→ The need: prove to the Cybersecurity division that the team's scanners catch real flaws without false alarms.
+→ My answer: a GitLab pipeline that runs all the scanners (Semgrep, SonarQube, Grype, DepScan, ClamAV) in parallel on Python and Java code sorted into three tiers (clean, standard, high), inside an isolated Kubernetes runner.
+→ Result: reports land in DefectDojo with the name and date of each scan. Delivered end to end in two-week sprints (Jira).`,
     url_demo: null,
     url_github: null,
     url_image: null,
@@ -234,8 +234,8 @@ export const djagaProjectsEN: Project[] = [
     id: "proj-mimirian",
     user_id: "user-djaga",
     name: "Project Manager - Mimirian Platform · October 2025 – February 2026",
-    description: `→ Led the product design of Mimirian, a platform built to centralize investigation data for law enforcement as a French alternative to Palantir.
-→ Defined the product roadmap around digital sovereignty (protecting sensitive data from extraterritorial laws), go-to-market strategy, and institutional partnerships.`,
+    description: `→ The need: put investigations in one single tool, as a French alternative to Palantir, keeping sensitive data out of reach of extraterritorial laws.
+→ My role as project manager: defining the need, preparing the launch strategy and approaching institutional partners up to the final defense.`,
     url_demo: null,
     url_github: null,
     url_image: null,

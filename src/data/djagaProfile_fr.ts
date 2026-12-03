@@ -65,9 +65,9 @@ DevSecOps et pipelines de sécurité
 
 Cloud et revue d'accès
 
-- Conçu un pipeline Python lancé à la demande qui interroge Azure (API ARM et MS Graph) et publie sur GitLab Pages un inventaire consultable (ressources, utilisateurs, groupes, bases de données DBaaS, clusters et landing zones). Il sert au suivi des coûts (FinOps) et fournit les preuves d'inventaire aux audits de sécurité.
+- Conçu un pipeline GitLab CI/CD en YAML, lancé à la demande, qui exécute des scripts Python interrogeant Azure (API ARM et MS Graph) et publie sur GitLab Pages un inventaire consultable (ressources, utilisateurs, groupes, bases de données DBaaS, clusters et landing zones). Il sert au suivi des coûts (FinOps) et fournit les preuves d'inventaire aux audits de sécurité.
 
-- Conçu un pipeline Python qui recense la centaine de tokens d'accès GitLab de l'équipe et les exporte vers Excel (créateur, groupe d'origine, dates de création et de péremption), pour savoir d'où ils viennent et s'ils servent encore.
+- Conçu un pipeline GitLab CI/CD en YAML qui exécute un script Python recensant la centaine de tokens d'accès GitLab de l'équipe et les exporte vers Excel (créateur, groupe d'origine, dates de création et de péremption), pour savoir d'où ils viennent et s'ils servent encore.
 
 
 Sécurité et conformité

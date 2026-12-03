@@ -61,8 +61,6 @@ const TOOLS: Tool[] = [
   { id: "nist", n: "NIST AI RMF", p: ["warisan"] },
   { id: "red", n: "Red Teaming LLM", p: ["warisan"] },
   { id: "sov", n: { fr: "Souveraineté numérique", en: "Digital sovereignty" }, p: ["mimirian"] },
-  { id: "aws", n: "AWS", p: [] },
-  { id: "storm", n: "Stormshield", p: [] },
   { id: "mkt", n: "Marketing", p: ["vel"] },
   { id: "log", n: { fr: "Logistique", en: "Logistics" }, p: ["vel"] },
 ];
@@ -94,7 +92,7 @@ const GEO = {
     oscap: [140, 152, "r"], ansible: [230, 140, "r"], asvs: [120, 305, "r"],
     jira: [150, 440, "r"], scrum: [150, 465, "r"], confluence: [150, 415, "r"],
     iso42: [420, 448, "l"], nist: [445, 448, "r"], red: [540, 352, "l"],
-    sov: [700, 505, "l"], aws: [775, 176, "r"], storm: [725, 205, "r"],
+    sov: [700, 505, "l"],
     mkt: [800, 410, "l"], log: [800, 386, "l"],
   } as Record<string, [number, number, Side]>,
 };

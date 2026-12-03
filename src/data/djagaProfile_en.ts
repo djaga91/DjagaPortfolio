@@ -469,7 +469,7 @@ export const djagaConfigEN: PortfolioConfig = {
   ],
   metadata: { version: 1 },
   templateOverrides: {
-    hero_bio: "I build the pipelines, the Azure infrastructure and the security checks that let a DevOps team ship fast and safely.",
+    hero_bio: "I lead technical projects from scoping to go-live, with a solid foundation in cloud and security.",
     hero_badge_visible: true,
     hero_badge_text: "Open to full-time roles · Cybersecurity, Cloud & project management",
     about_headline: "I help teams ship fast, and ship safely",

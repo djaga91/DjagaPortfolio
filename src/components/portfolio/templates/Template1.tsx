@@ -1017,13 +1017,13 @@ export const Template1: React.FC<Template1Props> = ({
                 </div>
                 <div className="text-left min-w-0">
                   <p
-                    className={`text-[9px] sm:text-[10px] uppercase font-bold tracking-[0.15em] sm:tracking-[0.2em] ${isDark ? "text-blue-400/80" : "text-blue-600/80"} truncate`}
+                    className={`text-xs sm:text-sm font-bold ${isDark ? "text-white" : "text-slate-900"} truncate`}
                   >
                     {templateOverrides?.hero_stats?.[0]?.label ??
                       (lang === "en" ? "Professional" : "Expériences")}
                   </p>
                   <p
-                    className={`text-xs sm:text-sm font-bold ${isDark ? "text-white" : "text-slate-900"} truncate`}
+                    className={`text-[9px] sm:text-[10px] uppercase font-semibold tracking-[0.15em] ${isDark ? "text-blue-300" : "text-blue-700"} truncate`}
                   >
                     {templateOverrides?.hero_stats?.[0]?.sublabel ??
                       (lang === "en" ? "Experience" : "Pro")}
@@ -1035,19 +1035,24 @@ export const Template1: React.FC<Template1Props> = ({
                 onClick={() => scrollTo("projects")}
                 className={`absolute -top-3 sm:-top-6 -right-4 sm:-right-10 glass-premium ${isDark ? "" : "!bg-white/95"} p-2 sm:p-4 rounded-xl sm:rounded-2xl shadow-2xl flex items-center gap-2 sm:gap-4 animate-float hero-delay-700 hover-glow group cursor-pointer`}
               >
-                <div className="text-left">
+                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-xs sm:text-sm font-black text-white shadow-lg group-hover:scale-110 transition-transform flex-shrink-0">
+                  {templateOverrides?.hero_stats?.[1]?.value ??
+                    `${projects.length > 0 ? projects.length : "0"}+`}
+                </div>
+                <div className="text-left min-w-0">
                   <p
-                    className={`text-base sm:text-lg font-black bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-indigo-500`}
-                  >
-                    {templateOverrides?.hero_stats?.[1]?.value ??
-                      `${projects.length > 0 ? projects.length : "0"}+`}
-                  </p>
-                  <p
-                    className={`text-[9px] sm:text-[10px] uppercase font-bold tracking-[0.15em] sm:tracking-[0.2em] ${isDark ? "text-slate-400" : "text-slate-500"}`}
+                    className={`text-xs sm:text-sm font-bold ${isDark ? "text-white" : "text-slate-900"}`}
                   >
                     {templateOverrides?.hero_stats?.[1]?.label ??
                       (lang === "en" ? "Projects" : "Projets")}
                   </p>
+                  {templateOverrides?.hero_stats?.[1]?.sublabel && (
+                    <p
+                      className={`text-[9px] sm:text-[10px] uppercase font-semibold tracking-[0.15em] ${isDark ? "text-blue-300" : "text-blue-700"}`}
+                    >
+                      {templateOverrides.hero_stats[1].sublabel}
+                    </p>
+                  )}
                 </div>
               </div>
             </div>

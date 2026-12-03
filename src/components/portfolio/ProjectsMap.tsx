@@ -39,23 +39,33 @@ type Tool = { id: string; n: string | L10n; p: string[] };
 const TOOLS: Tool[] = [
   { id: "gitlab", n: "GitLab CI/CD", p: ["faulty", "dojo", "azure", "tok"] },
   { id: "k8s", n: "Kubernetes", p: ["faulty"] },
-  { id: "semgrep", n: "Semgrep · SonarQube", p: ["faulty"] },
-  { id: "grype", n: "Grype · ClamAV", p: ["faulty"] },
+  { id: "semgrep", n: "Semgrep", p: ["faulty"] },
+  { id: "sonar", n: "SonarQube", p: ["faulty"] },
+  { id: "grype", n: "Grype", p: ["faulty"] },
+  { id: "clam", n: "ClamAV", p: ["faulty"] },
   { id: "dd", n: "DefectDojo", p: ["faulty", "dojo"] },
-  { id: "arm", n: "Azure ARM · MS Graph", p: ["azure"] },
-  { id: "py", n: "Python", p: ["azure"] },
+  { id: "arm", n: "Azure ARM", p: ["azure"] },
+  { id: "graph", n: "MS Graph", p: ["azure"] },
+  { id: "py", n: "Python", p: ["azure", "tok"] },
   { id: "finops", n: "FinOps", p: ["azure"] },
-  { id: "iso", n: "ISO 27001 / 27017", p: ["gap", "audit"] },
-  { id: "ebios", n: "EBIOS RM · MITRE", p: ["gap"] },
-  { id: "oscap", n: "OpenSCAP · Ansible", p: ["gap"] },
+  { id: "iso", n: "ISO 27001", p: ["gap", "audit"] },
+  { id: "iso27017", n: "ISO 27017", p: ["gap"] },
+  { id: "ebios", n: "EBIOS RM", p: ["gap"] },
+  { id: "mitre", n: "MITRE ATT&CK", p: ["gap"] },
+  { id: "oscap", n: "OpenSCAP", p: ["gap"] },
+  { id: "ansible", n: "Ansible", p: ["gap"] },
   { id: "asvs", n: "OWASP ASVS", p: ["audit"] },
-  { id: "jira", n: "Jira · Scrum", p: ["faulty", "azure"] },
-  { id: "iso42", n: "ISO 42001 · NIST AI RMF", p: ["warisan"] },
+  { id: "jira", n: "Jira", p: ["faulty", "azure"] },
+  { id: "scrum", n: "Scrum", p: ["faulty", "azure"] },
+  { id: "confluence", n: "Confluence", p: ["faulty", "azure"] },
+  { id: "iso42", n: "ISO 42001", p: ["warisan"] },
+  { id: "nist", n: "NIST AI RMF", p: ["warisan"] },
   { id: "red", n: "Red Teaming LLM", p: ["warisan"] },
   { id: "sov", n: { fr: "Souveraineté numérique", en: "Digital sovereignty" }, p: ["mimirian"] },
   { id: "aws", n: "AWS", p: [] },
   { id: "storm", n: "Stormshield", p: [] },
-  { id: "mkt", n: { fr: "Marketing · Logistique", en: "Marketing · Logistics" }, p: ["vel"] },
+  { id: "mkt", n: "Marketing", p: ["vel"] },
+  { id: "log", n: { fr: "Logistique", en: "Logistics" }, p: ["vel"] },
 ];
 
 const tname = (t: Tool, lang: Lang) => (typeof t.n === "string" ? t.n : t.n[lang]);
@@ -77,12 +87,16 @@ const GEO = {
     mimirian: [600, 470, "l"], vel: [790, 455, "l"],
   } as Record<string, [number, number, Side]>,
   vil: {
-    gitlab: [470, 195, "r"], k8s: [655, 190, "r"], semgrep: [440, 302, "r"],
-    grype: [600, 165, "r"], dd: [440, 262, "l"], arm: [850, 232, "l"],
+    gitlab: [470, 195, "r"], k8s: [655, 190, "r"], semgrep: [585, 222, "l"],
+    sonar: [585, 243, "l"], grype: [590, 172, "l"], clam: [590, 148, "l"],
+    dd: [440, 262, "l"], arm: [850, 232, "l"], graph: [850, 256, "l"],
     py: [640, 345, "r"], finops: [770, 350, "r"], iso: [300, 285, "l"],
-    ebios: [150, 258, "r"], oscap: [140, 152, "r"], asvs: [120, 385, "r"],
-    jira: [400, 332, "r"], iso42: [420, 448, "l"], red: [540, 352, "l"],
-    sov: [700, 505, "l"], aws: [775, 176, "r"], storm: [725, 214, "r"], mkt: [800, 410, "l"],
+    iso27017: [300, 262, "l"], ebios: [130, 262, "r"], mitre: [130, 236, "r"],
+    oscap: [140, 152, "r"], ansible: [230, 140, "r"], asvs: [120, 385, "r"],
+    jira: [150, 440, "r"], scrum: [150, 465, "r"], confluence: [150, 415, "r"],
+    iso42: [420, 448, "l"], nist: [445, 448, "r"], red: [540, 352, "l"],
+    sov: [700, 505, "l"], aws: [775, 176, "r"], storm: [725, 205, "r"],
+    mkt: [800, 410, "l"], log: [800, 386, "l"],
   } as Record<string, [number, number, Side]>,
 };
 
@@ -219,7 +233,7 @@ function buildSvg(lang: Lang): string {
 
   // Cartouche.
   s += `<g class="deco"><rect class="cart" x="22" y="22" width="262" height="62"/><rect class="cart-in" x="26" y="26" width="254" height="54"/>`;
-  s += `<text class="cart-t" x="153" y="52" text-anchor="middle">${fr ? "Carte des compétences" : "Map of my skills"}</text>`;
+  s += `<text class="cart-t" x="153" y="52" text-anchor="middle">${fr ? "Carte des projets" : "Map of my projects"}</text>`;
   s += `<text class="cart-s" x="153" y="70" text-anchor="middle">DJAGANADANE MOUROUGAYANE · MMXXVI</text></g>`;
 
   // Rose des vents.

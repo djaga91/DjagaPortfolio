@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 
 /**
  * Frise linéaire du parcours (hero) : chaque nœud est une étape cliquable
@@ -41,6 +41,27 @@ export function CareerTimeline({
   onNavigate: (id: string) => void;
 }) {
   const t = (v: L10n) => v[lang];
+  // L'animation démarre quand la frise entre à l'écran (le héros est haut).
+  const ref = useRef<HTMLDivElement>(null);
+  const [seen, setSeen] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      setSeen(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setSeen(true);
+          io.disconnect();
+        }
+      },
+      { threshold: 0.35 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
   const main = STEPS.slice(0, -1);
   const last = STEPS[STEPS.length - 1];
   const prev = main[main.length - 1];
@@ -48,11 +69,41 @@ export function CareerTimeline({
   const txt = isDark ? "text-white" : "text-slate-900";
   const sub = isDark ? "text-slate-400" : "text-slate-600";
 
+  // Animation : tracé progressif de la ligne, apparition des nœuds, puis un point
+  // lumineux qui parcourt le chemin en boucle.
+  const DRAW = 2.4; // secondes
+  const x0 = STEPS[0].x;
+  const span = last.x - x0;
+  const dotFrames = STEPS.map((s) => {
+    const pct = (80 * (s.x - x0)) / span;
+    return `${pct.toFixed(1)}%{left:${s.x}%;top:${yOf(s)}%}`;
+  }).join("");
+  const css = `
+    @keyframes ct-draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+    @keyframes ct-pop{0%{transform:scale(0);opacity:0}70%{transform:scale(1.35);opacity:1}100%{transform:scale(1);opacity:1}}
+    @keyframes ct-fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+    @keyframes ct-ring{0%{box-shadow:0 0 0 0 ${line}99}100%{box-shadow:0 0 0 14px ${line}00}}
+    @keyframes ct-dot{0%{opacity:0;left:${x0}%;top:${yOf(STEPS[0])}%}2%{opacity:1}${dotFrames}82%{opacity:0;left:${last.x}%;top:${yOf(last)}%}100%{opacity:0;left:${x0}%;top:${yOf(STEPS[0])}%}}
+    @keyframes ct-slide{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+    .ct-wait *{animation-play-state:paused !important}
+    .ct-line{animation:ct-draw ${DRAW}s cubic-bezier(.4,0,.2,1) both}
+    .ct-node{animation:ct-pop .5s ease-out backwards}
+    .ct-label{animation:ct-fade .5s ease-out backwards}
+    .ct-last{animation:ct-ring 1.8s ease-out infinite}
+    .ct-dot{animation:ct-dot 6s linear ${DRAW + 0.6}s infinite;opacity:0}
+    .ct-item{animation:ct-slide .5s ease-out both}
+    @media (prefers-reduced-motion: reduce){
+      .ct-line,.ct-node,.ct-label,.ct-last,.ct-item{animation:none}
+      .ct-dot{display:none}
+    }`;
+  const delayOf = (s: Step) => ((s.x - x0) / span) * DRAW;
+
   return (
-    <div className="w-full max-w-4xl mx-auto px-4 mt-4 sm:mt-8">
+    <div ref={ref} className={`w-full max-w-4xl mx-auto px-4 mt-4 sm:mt-8 ${seen ? "" : "ct-wait"}`}>
+      <style>{css}</style>
       {/* Bureau : frise en zigzag */}
       <div className="relative hidden sm:block w-full" style={{ height: 200 }}>
-        <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
+        <svg className="ct-line absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
           <polyline
             points={main.map((s) => `${s.x},${yOf(s)}`).join(" ")}
             fill="none"
@@ -72,6 +123,11 @@ export function CareerTimeline({
             vectorEffect="non-scaling-stroke" opacity="0.8"
           />
         </svg>
+        <span
+          aria-hidden
+          className="ct-dot pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full"
+          style={{ background: line, boxShadow: `0 0 12px 4px ${line}` }}
+        />
         {STEPS.map((s) => (
           <button
             key={s.id}
@@ -82,7 +138,8 @@ export function CareerTimeline({
             style={{ left: `${s.x}%`, top: `${yOf(s)}%` }}
           >
             <span
-              className={`block w-5 h-5 rounded-full border-2 transition-transform group-hover:scale-125 group-focus-visible:scale-125 ${
+              style={{ animationDelay: `${delayOf(s)}s` }}
+              className={`ct-node ${s.last ? "ct-last" : ""} block w-5 h-5 rounded-full border-2 transition-transform group-hover:scale-125 group-focus-visible:scale-125 ${
                 s.last
                   ? "border-dashed animate-pulse " + (isDark ? "border-sky-300 bg-transparent" : "border-blue-600 bg-transparent")
                   : isDark
@@ -91,7 +148,8 @@ export function CareerTimeline({
               }`}
             />
             <span
-              className={`absolute w-44 text-center left-1/2 -translate-x-1/2 ${
+              style={{ animationDelay: `${delayOf(s) + 0.15}s` }}
+              className={`ct-label absolute w-44 text-center left-1/2 -ml-[5.5rem] ${
                 s.top ? "bottom-full mb-3" : "top-full mt-3"
               }`}
             >
@@ -104,8 +162,8 @@ export function CareerTimeline({
 
       {/* Mobile : frise verticale */}
       <ol className="sm:hidden relative ml-3 pl-6 border-l-2 space-y-5" style={{ borderColor: line }}>
-        {STEPS.map((s) => (
-          <li key={s.id} className="relative">
+        {STEPS.map((s, i) => (
+          <li key={s.id} className="ct-item relative" style={{ animationDelay: `${i * 0.35}s` }}>
             <button
               type="button"
               onClick={() => onNavigate(s.target)}

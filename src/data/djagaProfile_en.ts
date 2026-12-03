@@ -47,7 +47,7 @@ export const djagaExperiencesEN: Experience[] = [
     is_current: false,
     description: `Project leadership and requirements analysis
 
-- Turned needs the team expressed simply ("we need this") into complete solutions for Faulty Projects and the Azure inventory. I ran scoping, design and go-live on my own.
+- Turned needs the team expressed simply ("we need this") into complete solutions for Faulty Projects and the Azure inventory, which I scoped, designed and took live on my own. For the GitLab tokens review, I defined what had to be collected from the expected deliverable (the Excel export).
 
 - Tested and compared several possible solutions before choosing, to limit risk before going live (notably on Faulty Projects).
 

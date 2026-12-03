@@ -72,7 +72,7 @@ Cloud et revue d'accès
 
 Sécurité et conformité
 
-- Mené des analyses d'écarts ISO 27001 sur les mesures A.5 (organisationnelles) et A.8 (technologiques) avec un ingénieur senior. J'ai conduit des entretiens techniques avec les équipes, noté chaque mesure sur une échelle de maturité et collecté les preuves d'audit.
+- Mené des analyses d'écarts ISO 27001 sur les mesures A.5 (organisationnelles) et A.8 (technologiques) avec un ingénieur senior. Conduit des entretiens techniques avec les équipes, noté chaque mesure sur une échelle de maturité et collecté les preuves d'audit.
 
 - Modélisé les scénarios d'attaque contre les outils de l'équipe dans Agile Risk Manager, avec la méthode EBIOS RM et le référentiel MITRE ATT&CK pour décrire les techniques des attaquants.
 

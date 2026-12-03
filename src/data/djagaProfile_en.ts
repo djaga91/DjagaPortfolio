@@ -72,7 +72,7 @@ Cloud and access reviews
 
 Security and compliance
 
-- Ran ISO 27001 gap analyses on controls A.5 (organizational) and A.8 (technological) with a senior engineer. I ran technical interviews with the teams, scored each control on a maturity scale and collected audit evidence.
+- Ran ISO 27001 gap analyses on controls A.5 (organizational) and A.8 (technological) with a senior engineer. Ran technical interviews with the teams, scored each control on a maturity scale and collected audit evidence.
 
 - Modeled attack scenarios against the team's tools in Agile Risk Manager, using EBIOS RM and the MITRE ATT&CK framework to describe attacker techniques.
 

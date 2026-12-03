@@ -469,6 +469,7 @@ export const djagaConfigEN: PortfolioConfig = {
   ],
   metadata: { version: 1 },
   templateOverrides: {
+    cv_url: "/docs/cv/CV_Djaganadane_Mourougayane_EN.pdf",
     hero_bio: "I lead technical projects from scoping to go-live, with a solid foundation in cloud and security.",
     hero_badge_visible: true,
     hero_badge_text: "Open to full-time roles · Business Analyst, Security, Cloud & project management",

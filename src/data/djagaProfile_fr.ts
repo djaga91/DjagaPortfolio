@@ -470,6 +470,7 @@ export const djagaConfigFR: PortfolioConfig = {
   ],
   metadata: { version: 1 },
   templateOverrides: {
+    cv_url: "/docs/cv/CV_Djaganadane_Mourougayane_FR.pdf",
     hero_bio: "Je pilote des projets techniques du cadrage à la mise en service, avec une base solide en cloud et en sécurité.",
     hero_badge_visible: true,
     hero_badge_text: "Disponible pour un CDI · Business Analyst, Sécurité, Cloud & gestion de projet",

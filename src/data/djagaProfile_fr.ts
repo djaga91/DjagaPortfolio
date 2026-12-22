@@ -383,7 +383,7 @@ export const djagaCertificationsFR: Certification[] = [
     user_id: "user-djaga",
     name: "MOOC GdP - Gestion de Projet",
     issuer: "MOOC GdP",
-    date_obtained: "2023",
+    date_obtained: "2024",
     url: "/docs/certifications/Attestation de réussite MOOC GdP-Djaganadane.pdf",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
@@ -393,7 +393,7 @@ export const djagaCertificationsFR: Certification[] = [
     user_id: "user-djaga",
     name: "Prévention Sup",
     issuer: "Prévention Sup",
-    date_obtained: "2023",
+    date_obtained: "2024",
     url: "/docs/certifications/Certification_Prevention_Sup.pdf",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()

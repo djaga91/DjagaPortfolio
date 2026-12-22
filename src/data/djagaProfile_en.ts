@@ -471,7 +471,7 @@ export const djagaConfigEN: PortfolioConfig = {
     cv_url: "/docs/cv/CV_Djaganadane_Mourougayane_EN.pdf",
     hero_bio: "I lead technical projects from scoping to go-live, with a solid foundation in cloud and security.",
     hero_badge_visible: true,
-    hero_badge_text: "Open to full-time roles · Business Analyst, Security, Cloud & project management",
+    hero_badge_text: "Open to a permanent role",
     about_headline: "I turn a need into a technical solution that is tested and delivered",
     hero_stats: [
       { value: "3", label: "Years at Thales LAS", sublabel: "Work-study" },

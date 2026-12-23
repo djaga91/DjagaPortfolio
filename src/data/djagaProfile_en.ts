@@ -47,43 +47,43 @@ export const djagaExperiencesEN: Experience[] = [
     is_current: false,
     description: `Securing the team's environment
 
-- Handled the security of the DevOps team, including monitoring alerts, pipeline hardening and any topic that touched on security, and supported the team through the security accreditation of its entire environment by collecting the required evidence and answering the questions of the people in charge of the approval.
+- Handled the security of the DevOps team, including monitoring alerts, pipeline hardening and any topic that touched on security, and supported the team through the security accreditation of its entire environment, which was granted, by collecting the required evidence and answering the questions of the people in charge of the approval.
 
 
 DevSecOps and security pipelines
 
-- Designed "Faulty Projects," a GitLab CI/CD pipeline that checks how reliable the team's security scanners are (Semgrep, SonarQube, Grype, DepScan, ClamAV). It runs them in parallel on intentionally vulnerable code (Python and Java), sorted into three tiers (clean, standard, high), to see whether they miss real flaws or raise false alarms. It runs on a dedicated GitLab runner on Kubernetes, separate from the team's other pipelines, which I deployed in Azure with Terraform from an existing template, pulling the images from Artifactory.
+- Designed "Faulty Projects," a GitLab CI/CD pipeline that checks how reliable the team's security scanners are (Semgrep, SonarQube, Grype, DepScan, ClamAV). It runs the 5 scanners in parallel on 30 intentionally vulnerable projects (6 per scanner, in Python and Java), sorted into three tiers (clean, standard, high), to see whether they miss real flaws or raise false alarms. It runs on a dedicated GitLab runner on Kubernetes, separate from the team's other pipelines, which I deployed in Azure with Terraform from an existing template, pulling the images from Artifactory.
 
-- Co-deployed DefectDojo through GitLab CI/CD. Each scan is recorded with its name and date, and the Cyber and DevOps teams triage critical and high-severity findings first.
+- Co-deployed DefectDojo through GitLab CI/CD. Each scan is recorded with its name and date, and hundreds of GitLab projects send their results to it. The Cyber division uses it to check security, and the DevOps teams and developers fix the critical and high-severity findings first.
 
 - Automated antivirus scanning of an Artifactory repository with a GitLab pipeline that lists and downloads the files, scans them with ClamAV, then sends the report to DefectDojo.
 
 
 Cloud and access reviews
 
-- Designed an on-demand GitLab CI/CD pipeline in YAML that runs Python scripts querying Azure (ARM and MS Graph APIs) and publishes a browsable inventory on GitLab Pages (resources, users, groups, DBaaS databases, clusters and landing zones). I deployed the infrastructure hosting this pipeline with Terraform, and the images it uses are pulled from Artifactory. The inventory tracks costs (FinOps) and supplies inventory evidence to security audits.
+- Designed an on-demand GitLab CI/CD pipeline in YAML that runs Python scripts querying Azure (ARM and MS Graph APIs) and publishes a browsable inventory of thousands of resources on GitLab Pages (users, groups, DBaaS databases, clusters and landing zones), generated in 5 minutes instead of several days. I deployed the infrastructure hosting this pipeline with Terraform, and the images it uses are pulled from Artifactory. The inventory serves security and cost tracking (FinOps), and supplies inventory evidence to security audits.
 
 - Designed a GitLab CI/CD pipeline in YAML that runs a Python script listing the team's 100+ GitLab access tokens and exports them to Excel (owner, origin group, creation and expiry dates), to find out where they come from and whether they are still used.
 
 
 Security and compliance
 
-- Ran ISO 27001 gap analyses on controls A.5 (organizational) and A.8 (technological) with a senior engineer. Ran technical interviews with the teams, scored each control on a maturity scale and collected audit evidence.
+- Ran ISO 27001 gap analyses on 6 controls from categories A.5 (organizational) and A.8 (technological) with a senior engineer. Ran 5 technical interviews with the teams, scored each control on a maturity scale and collected audit evidence.
 
 - Modeled attack scenarios against the team's tools in Agile Risk Manager, using EBIOS RM and the MITRE ATT&CK framework to describe attacker techniques.
 
-- Hardened Linux virtual machines with OpenSCAP. I picked a DISA STIG profile, measured the gap with the real configuration, then applied the fixes automatically with Ansible.
+- Hardened about ten Linux virtual machines with OpenSCAP. I picked a DISA STIG profile, measured the gap with the real configuration, then applied the fixes automatically with Ansible.
 
 - Mapped SSO / Active Directory authentication flows (user, application, directory) on the Confluence and SonarQube architecture diagrams. The architect used them to get access approved by Corporate IT.
 
-- Configured Grafana email alerts on the Velero backups of the team's Kubernetes clusters (controller down, failed or partial backups) to meet an ISO 27001 requirement.
+- Configured Grafana email alerts on the Velero backups of the team's 12 Kubernetes clusters in Azure (controller down, failed or partial backups) to meet an ISO 27001 requirement.
 
 
 Project leadership and requirements analysis
 
 - Scoped, designed and took live on my own two tools meeting a need the team expressed: a test bench for the team's security scanners (Faulty Projects) and an inventory of the resources in the Microsoft Azure cloud. For the GitLab tokens review, I defined what had to be collected from the expected deliverable (the Excel export).
 
-- Tested and compared several possible solutions before choosing, to limit risk before going live, then broke each project into Epics and User Stories in Jira, tracked at the pace of the team's sprints, with the documentation in Confluence.
+- Tested and compared several possible solutions before choosing, to limit risk before going live, then, working in Agile throughout the 3 years, broke each assignment into Epics and User Stories in Jira, tracked at the pace of the team's sprints, with the documentation in Confluence.
 
 - Presented the results of each project to my tutor, the Cyber division and the team, with regular progress updates, and obtained my manager's approval. I notably explained the ISO 27001 gap analysis work so that it was understood and approved.`,
     achievements: null,
@@ -208,7 +208,7 @@ export const djagaProjectsEN: Project[] = [
     id: "proj-faulty-thales",
     user_id: "user-djaga",
     name: "DevSecOps Initiative - Faulty Projects (Thales) · January – August 2026",
-    description: `→ Designed a GitLab pipeline that runs the team's security scanners (Semgrep, SonarQube, Grype, DepScan, ClamAV) in parallel on intentionally vulnerable Python and Java code sorted into three tiers (clean, standard, high), to check that they catch real flaws without false alarms.
+    description: `→ Designed a GitLab pipeline that runs the team's 5 security scanners (Semgrep, SonarQube, Grype, DepScan, ClamAV) in parallel on 30 intentionally vulnerable projects (6 per scanner, in Python and Java) sorted into three tiers (clean, standard, high), to check that they catch real flaws without false alarms.
 → Set up a dedicated Kubernetes runner, deployed in Azure with Terraform, to run that code safely, separate from the other pipelines. Images are pulled from Artifactory.
 → Centralized the reports in DefectDojo, with the name and date of each scan, for the Cyber and DevOps teams.`,
     url_demo: null,

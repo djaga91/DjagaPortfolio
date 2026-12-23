@@ -47,43 +47,43 @@ export const djagaExperiencesFR: Experience[] = [
     is_current: false,
     description: `Sécurité de l'environnement de l'équipe
 
-- Assuré la sécurité de l'équipe DevOps, dont les alertes de supervision, la sécurisation des pipelines et tout sujet qui touchait de près ou de loin à la sécurité, et accompagné l'équipe lors de l'homologation de sécurité de l'environnement complet en collectant les preuves demandées et en répondant aux questions des personnes chargées de la validation.
+- Assuré la sécurité de l'équipe DevOps, dont les alertes de supervision, la sécurisation des pipelines et tout sujet qui touchait de près ou de loin à la sécurité, et accompagné l'équipe lors de l'homologation de sécurité de l'environnement complet, obtenue, en collectant les preuves demandées et en répondant aux questions des personnes chargées de la validation.
 
 
 DevSecOps et pipelines de sécurité
 
-- Conçu « Faulty Projects », un pipeline GitLab CI/CD qui vérifie la fiabilité des scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV). Il les lance en parallèle sur du code volontairement vulnérable (Python et Java), classé en trois niveaux (clean, normal, élevé), pour voir s'ils laissent passer de vraies failles ou lèvent de fausses alertes. Il s'exécute sur un runner GitLab dédié sur Kubernetes, séparé des autres pipelines de l'équipe, que j'ai déployé dans Azure avec Terraform à partir d'un modèle existant, en récupérant les images depuis Artifactory.
+- Conçu « Faulty Projects », un pipeline GitLab CI/CD qui vérifie la fiabilité des scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV). Il lance les 5 scanners en parallèle sur 30 projets volontairement vulnérables (6 par scanner, en Python et Java), classés en trois niveaux (clean, normal, élevé), pour voir s'ils laissent passer de vraies failles ou lèvent de fausses alertes. Il s'exécute sur un runner GitLab dédié sur Kubernetes, séparé des autres pipelines de l'équipe, que j'ai déployé dans Azure avec Terraform à partir d'un modèle existant, en récupérant les images depuis Artifactory.
 
-- Déployé DefectDojo en binôme via GitLab CI/CD. Chaque analyse y est enregistrée avec son nom et sa date, et les équipes Cyber et DevOps y trient les failles critiques et élevées en premier.
+- Déployé DefectDojo en binôme via GitLab CI/CD. Chaque analyse y est enregistrée avec son nom et sa date, et des centaines de projets GitLab y envoient leurs résultats. La division Cyber s'en sert pour contrôler la sécurité, et les équipes DevOps et les développeurs corrigent d'abord les failles critiques et élevées.
 
 - Automatisé l'analyse antivirus d'un dépôt Artifactory avec un pipeline GitLab qui liste et télécharge les fichiers, les scanne avec ClamAV, puis envoie le rapport dans DefectDojo.
 
 
 Cloud et revue d'accès
 
-- Conçu un pipeline GitLab CI/CD en YAML, lancé à la demande, qui exécute des scripts Python interrogeant Azure (API ARM et MS Graph) et publie sur GitLab Pages un inventaire consultable (ressources, utilisateurs, groupes, bases de données DBaaS, clusters et landing zones). J'ai déployé avec Terraform l'infrastructure qui héberge ce pipeline, et les images utilisées sont récupérées depuis Artifactory. L'inventaire sert au suivi des coûts (FinOps) et fournit les preuves d'inventaire aux audits de sécurité.
+- Conçu un pipeline GitLab CI/CD en YAML, lancé à la demande, qui exécute des scripts Python interrogeant Azure (API ARM et MS Graph) et publie sur GitLab Pages un inventaire de milliers de ressources (utilisateurs, groupes, bases de données DBaaS, clusters et landing zones), généré en 5 minutes contre plusieurs jours auparavant. J'ai déployé avec Terraform l'infrastructure qui héberge ce pipeline, et les images utilisées sont récupérées depuis Artifactory. L'inventaire sert à la sécurité et au suivi des coûts (FinOps), et fournit les preuves d'inventaire aux audits de sécurité.
 
 - Conçu un pipeline GitLab CI/CD en YAML qui exécute un script Python recensant la centaine de tokens d'accès GitLab de l'équipe et les exporte vers Excel (créateur, groupe d'origine, dates de création et de péremption), pour savoir d'où ils viennent et s'ils servent encore.
 
 
 Sécurité et conformité
 
-- Mené des analyses d'écarts ISO 27001 sur les mesures A.5 (organisationnelles) et A.8 (technologiques) avec un ingénieur senior. Conduit des entretiens techniques avec les équipes, noté chaque mesure sur une échelle de maturité et collecté les preuves d'audit.
+- Mené des analyses d'écarts ISO 27001 sur 6 mesures des catégories A.5 (organisationnelles) et A.8 (technologiques) avec un ingénieur senior. Conduit 5 entretiens techniques avec les équipes, noté chaque mesure sur une échelle de maturité et collecté les preuves d'audit.
 
 - Modélisé les scénarios d'attaque contre les outils de l'équipe dans Agile Risk Manager, avec la méthode EBIOS RM et le référentiel MITRE ATT&CK pour décrire les techniques des attaquants.
 
-- Durci des machines virtuelles Linux avec OpenSCAP. J'ai choisi un profil du référentiel DISA STIG, mesuré l'écart avec la configuration réelle, puis appliqué automatiquement les corrections avec Ansible.
+- Durci une dizaine de machines virtuelles Linux avec OpenSCAP. J'ai choisi un profil du référentiel DISA STIG, mesuré l'écart avec la configuration réelle, puis appliqué automatiquement les corrections avec Ansible.
 
 - Représenté les flux d'authentification SSO / Active Directory (utilisateur, application, annuaire) sur les schémas d'architecture de Confluence et SonarQube. L'architecte s'en est servi pour faire valider les accès par la DSI.
 
-- Configuré des alertes Grafana par e-mail sur les sauvegardes Velero des clusters Kubernetes de l'équipe (contrôleur arrêté, sauvegardes en échec ou partielles), pour répondre à une exigence ISO 27001.
+- Configuré des alertes Grafana par e-mail sur les sauvegardes Velero des 12 clusters Kubernetes de l'équipe dans Azure (contrôleur arrêté, sauvegardes en échec ou partielles), pour répondre à une exigence ISO 27001.
 
 
 Pilotage de projet et analyse du besoin
 
 - Cadré, conçu et mis en service seul deux outils répondant à un besoin exprimé par l'équipe : un banc d'essai des scanners de sécurité (Faulty Projects) et un inventaire des ressources du cloud Microsoft Azure. Pour le recensement des tokens GitLab, j'ai défini ce qu'il fallait collecter à partir du livrable attendu (l'export Excel).
 
-- Testé et comparé plusieurs solutions possibles avant de choisir, pour limiter les risques avant la mise en production, puis découpé chaque projet en Epics et User Stories dans Jira, suivis au rythme des sprints de l'équipe, avec la documentation dans Confluence.
+- Testé et comparé plusieurs solutions possibles avant de choisir, pour limiter les risques avant la mise en production, puis, en méthode Agile pendant les 3 ans, découpé chaque mission en Epics et User Stories dans Jira, suivies au rythme des sprints de l'équipe, avec la documentation dans Confluence.
 
 - Présenté les résultats de chaque projet à mon tuteur, à la division Cyber et à l'équipe, avec des points d'avancement réguliers, et obtenu la validation de mon supérieur. J'ai notamment expliqué le travail d'analyse d'écarts ISO 27001 pour qu'il soit compris et validé.`,
     achievements: null,
@@ -208,7 +208,7 @@ export const djagaProjectsFR: Project[] = [
     id: "proj-faulty-thales",
     user_id: "user-djaga",
     name: "Initiative DevSecOps - Faulty Projects (Thales) · Janvier - Août 2026",
-    description: `→ Conçu un pipeline GitLab qui lance en parallèle les scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV) sur du code Python et Java volontairement vulnérable, classé en trois niveaux (clean, normal, élevé), pour vérifier qu'ils détectent les vraies failles sans fausses alertes.
+    description: `→ Conçu un pipeline GitLab qui lance en parallèle les 5 scanners de sécurité de l'équipe (Semgrep, SonarQube, Grype, DepScan, ClamAV) sur 30 projets volontairement vulnérables (6 par scanner, en Python et Java), classés en trois niveaux (clean, normal, élevé), pour vérifier qu'ils détectent les vraies failles sans fausses alertes.
 → Mis en place un runner Kubernetes dédié, déployé dans Azure avec Terraform, pour exécuter ce code sans risque, séparé des autres pipelines ; les images sont récupérées depuis Artifactory.
 → Centralisé les rapports dans DefectDojo, avec le nom et la date de chaque analyse, à l'usage des équipes Cyber et DevOps.`,
     url_demo: null,

@@ -70,11 +70,11 @@ Sécurité et conformité
 
 - Mené des analyses d'écarts ISO 27001 sur 6 mesures des catégories A.5 (organisationnelles) et A.8 (technologiques) avec un ingénieur senior. Conduit 5 entretiens techniques avec les équipes, noté chaque mesure sur une échelle de maturité et collecté les preuves d'audit.
 
-- Modélisé les scénarios d'attaque contre les outils de l'équipe dans Agile Risk Manager, avec la méthode EBIOS RM et le référentiel MITRE ATT&CK pour décrire les techniques des attaquants.
+- Modélisé une dizaine de scénarios d'attaque par outil de l'équipe dans Agile Risk Manager, avec la méthode EBIOS RM et le référentiel MITRE ATT&CK pour décrire les techniques des attaquants.
 
 - Durci une dizaine de machines virtuelles Linux avec OpenSCAP. J'ai choisi un profil du référentiel DISA STIG, mesuré l'écart avec la configuration réelle, puis appliqué automatiquement les corrections avec Ansible.
 
-- Représenté les flux d'authentification SSO / Active Directory (utilisateur, application, annuaire) sur les schémas d'architecture de Confluence et SonarQube. L'architecte s'en est servi pour faire valider les accès par la DSI.
+- Représenté les flux d'authentification SSO / Active Directory (utilisateur, application, annuaire) sur 2 schémas d'architecture, un par application (Confluence et SonarQube). L'architecte s'en est servi pour faire valider les accès par la DSI.
 
 - Configuré des alertes Grafana par e-mail sur les sauvegardes Velero des 12 clusters Kubernetes de l'équipe dans Azure (contrôleur arrêté, sauvegardes en échec ou partielles), pour répondre à une exigence ISO 27001.
 
@@ -85,7 +85,7 @@ Pilotage de projet et analyse du besoin
 
 - Testé et comparé plusieurs solutions possibles avant de choisir, pour limiter les risques avant la mise en production, puis, en méthode Agile pendant les 3 ans, découpé chaque mission en Epics et User Stories dans Jira, suivies au rythme des sprints de l'équipe, avec la documentation dans Confluence.
 
-- Présenté les résultats de chaque projet à mon tuteur, à la division Cyber et à l'équipe, avec des points d'avancement réguliers, et obtenu la validation de mon supérieur. J'ai notamment expliqué le travail d'analyse d'écarts ISO 27001 pour qu'il soit compris et validé.`,
+- Présenté les résultats de chaque projet à mon tuteur, à la division Cyber et à l'équipe, lors de 4 à 5 présentations devant 3 à 5 personnes, avec des points d'avancement réguliers, et obtenu la validation de mon supérieur. J'ai notamment expliqué le travail d'analyse d'écarts ISO 27001 pour qu'il soit compris et validé.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -105,7 +105,7 @@ Pilotage de projet et analyse du besoin
 
 - Défini en anglais, avec une équipe de chercheurs locaux, les tests de sécurité du modèle (Red Teaming, résistance aux injections de prompts, audit des API).
 
-- Co-signé un article dans les actes de la conférence internationale ICONI 2025 (Okinawa, Japon).`,
+- Co-signé un article d'une vingtaine de pages dans les actes de la conférence internationale ICONI 2025 (Okinawa, Japon).`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/ukm.png",
@@ -242,7 +242,7 @@ export const djagaProjectsFR: Project[] = [
     id: "proj-mimirian",
     user_id: "user-djaga",
     name: "Chef de Projet - Plateforme Mimirian · Octobre 2025 - Février 2026",
-    description: `→ Piloté la conception de Mimirian, une plateforme qui centralise les enquêtes dans un seul outil, comme alternative française à Palantir.
+    description: `→ Piloté la conception de Mimirian, une plateforme qui centralise les enquêtes dans un seul outil, comme alternative française à Palantir. Le projet a réussi à centraliser 2 à 3 enquêtes.
 → Défini le besoin autour de la souveraineté des données sensibles (lois extraterritoriales), préparé la stratégie de lancement et démarché des partenaires institutionnels jusqu'à la soutenance.`,
     url_demo: null,
     url_github: null,

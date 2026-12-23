@@ -70,11 +70,11 @@ Security and compliance
 
 - Ran ISO 27001 gap analyses on 6 controls from categories A.5 (organizational) and A.8 (technological) with a senior engineer. Ran 5 technical interviews with the teams, scored each control on a maturity scale and collected audit evidence.
 
-- Modeled attack scenarios against the team's tools in Agile Risk Manager, using EBIOS RM and the MITRE ATT&CK framework to describe attacker techniques.
+- Modeled about ten attack scenarios per team tool in Agile Risk Manager, using EBIOS RM and the MITRE ATT&CK framework to describe attacker techniques.
 
 - Hardened about ten Linux virtual machines with OpenSCAP. I picked a DISA STIG profile, measured the gap with the real configuration, then applied the fixes automatically with Ansible.
 
-- Mapped SSO / Active Directory authentication flows (user, application, directory) on the Confluence and SonarQube architecture diagrams. The architect used them to get access approved by Corporate IT.
+- Mapped SSO / Active Directory authentication flows (user, application, directory) on 2 architecture diagrams, one per application (Confluence and SonarQube). The architect used them to get access approved by Corporate IT.
 
 - Configured Grafana email alerts on the Velero backups of the team's 12 Kubernetes clusters in Azure (controller down, failed or partial backups) to meet an ISO 27001 requirement.
 
@@ -85,7 +85,7 @@ Project leadership and requirements analysis
 
 - Tested and compared several possible solutions before choosing, to limit risk before going live, then, working in Agile throughout the 3 years, broke each assignment into Epics and User Stories in Jira, tracked at the pace of the team's sprints, with the documentation in Confluence.
 
-- Presented the results of each project to my tutor, the Cyber division and the team, with regular progress updates, and obtained my manager's approval. I notably explained the ISO 27001 gap analysis work so that it was understood and approved.`,
+- Presented the results of each project to my tutor, the Cyber division and the team, in 4 to 5 presentations to 3 to 5 people, with regular progress updates, and obtained my manager's approval. I notably explained the ISO 27001 gap analysis work so that it was understood and approved.`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/thales.png",
@@ -105,7 +105,7 @@ Project leadership and requirements analysis
 
 - Defined, in English and with a team of local researchers, the model's security tests (Red Teaming, prompt injection resistance, API audits).
 
-- Co-signed a paper in the proceedings of the ICONI 2025 international conference (Okinawa, Japan).`,
+- Co-signed a twenty-page paper in the proceedings of the ICONI 2025 international conference (Okinawa, Japan).`,
     achievements: null,
     technologies: null,
     logo_url: "images/logos/ukm.png",
@@ -242,7 +242,7 @@ export const djagaProjectsEN: Project[] = [
     id: "proj-mimirian",
     user_id: "user-djaga",
     name: "Project Manager - Mimirian Platform · October 2025 – February 2026",
-    description: `→ Led the design of Mimirian, a platform that puts investigations in one single tool, as a French alternative to Palantir.
+    description: `→ Led the design of Mimirian, a platform that puts investigations in one single tool, as a French alternative to Palantir. The project managed to centralize 2 to 3 investigations.
 → Defined the need around the sovereignty of sensitive data (extraterritorial laws), prepared the launch strategy and approached institutional partners up to the final defense.`,
     url_demo: null,
     url_github: null,

@@ -51,6 +51,7 @@ const SKILL_CONFIGS: Array<[string[], SkillConfig]> = [
   [["terraform"],           { icon: "Layers",      color: "#7b42bc", svgFile: "terraform.svg" }],
   [["gitlab"],              { icon: "GitBranch",   color: "#fc6d26", svgFile: "gitlab.svg" }],
   [["ansible"],             { icon: "Terminal",    color: "#e00",    svgFile: "ansible.svg" }],
+  [["grafana"],             { icon: "Activity",    color: "#f46800", svgFile: "grafana.svg" }],
   [["linux"],               { icon: "Terminal",    color: "#f9c642", svgFile: "linux.svg" }],
   [["jira"],                { icon: "Trello",      color: "#0052CC", svgFile: "jira.svg" }],
   [["confluence"],          { icon: "BookOpen",    color: "#0052CC", svgFile: "confluence.svg" }],

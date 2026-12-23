@@ -333,6 +333,9 @@ export const djagaSkillsEN: Skill[] = [
   { id: "skill-n23", user_id: "user-djaga", name: "Bash", category: "Scripting and automation" },
   { id: "skill-n24", user_id: "user-djaga", name: "Ansible", category: "Scripting and automation" },
 
+  // Monitoring
+  { id: "skill-n92", user_id: "user-djaga", name: "Grafana", category: "Monitoring" },
+
   // AI
   { id: "skill-n25", user_id: "user-djaga", name: "Machine Learning", category: "AI" },
   { id: "skill-n26", user_id: "user-djaga", name: "Prompt engineering", category: "AI" },
